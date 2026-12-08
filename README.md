@@ -2,7 +2,9 @@
 
 Research code behind the posts at [sciphi.pro/vibelog](https://sciphi.pro/vibelog/): quick experiments, like interactive Jupyter notebooks, but better in certain ways. Rough on purpose; the good ones get promoted up.
 
-Each folder is one post: the scripts that fetch data, run models, and precompute results, plus a README with the method and sources. The interactive pages themselves are served from sciphi.pro.
+VibeLog aims to be a useful source of attention prioritization for [The SciPhi Initiative](https://sciphi.pro): each post gives an accurate, plain-language TL;DR of a paper's actual results (what was done, what was found, where it stops working), plus something interactive, so you can decide whether the paper deserves your time.
+
+Each folder is one post: the scripts that fetch data, run models, and precompute results, plus a README that opens with the same TL;DR, then the method, sources, and how to reproduce. The interactive pages themselves are served from sciphi.pro.
 
 Posts follow a few patterns:
 
