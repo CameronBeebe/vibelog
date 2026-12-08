@@ -1,0 +1,3402 @@
+{
+ "tastes": {
+  "brief": {
+   "label": "Plain and brief",
+   "likes": "short, casual answers",
+   "w": {
+    "short": 2.0,
+    "example": 0.0,
+    "hedged": -0.5,
+    "casual": 1.0
+   }
+  },
+  "concrete": {
+   "label": "Show me an example",
+   "likes": "answers with a concrete example",
+   "w": {
+    "short": -0.5,
+    "example": 2.0,
+    "hedged": -0.5,
+    "casual": 0.5
+   }
+  },
+  "careful": {
+   "label": "Careful and thorough",
+   "likes": "longer, hedged, formal answers",
+   "w": {
+    "short": -1.0,
+    "example": 0.0,
+    "hedged": 2.0,
+    "casual": -1.0
+   }
+  },
+  "decisive": {
+   "label": "Formal and decisive",
+   "likes": "short, confident, formal answers",
+   "w": {
+    "short": 1.0,
+    "example": -0.5,
+    "hedged": -1.5,
+    "casual": -2.0
+   }
+  }
+ },
+ "attrs": [
+  "short",
+  "example",
+  "hedged",
+  "casual"
+ ],
+ "noise_sd": 0.6,
+ "min_hamming_shown": 3,
+ "pairs": [
+  {
+   "id": "q0p0",
+   "q": 0,
+   "question": "Why is the sky blue?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Sunlight contains all colors, but air molecules scatter shorter blue wavelengths far more strongly than longer red ones, much as a fine mesh sieve catches small particles while letting larger ones pass. This Rayleigh scattering causes blue light to reach our eyes from every direction overhead."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, the sky appears blue because molecules in the atmosphere scatter shorter blue wavelengths of sunlight more strongly than longer red ones, though the exact perceived color depends on viewing conditions and observer perception."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": true
+  },
+  {
+   "id": "q0p1",
+   "q": 0,
+   "question": "Why is the sky blue?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, the sky appears blue because of Rayleigh scattering, in which sunlight interacts with gas molecules in the atmosphere. Shorter wavelengths, such as blue and violet, scatter far more strongly than longer red wavelengths, so blue light reaches our eyes from all directions overhead, much as a fine mist scatters light so that a distant car headlight seems to glow bluish. Our eyes are more sensitive to blue than violet, which largely accounts for the perceived color, although the exact impression depends on atmospheric conditions, lighting, and the observer's vision. It should be noted that this explanation is a simplified model, and factors such as aerosols and pollution can alter the apparent color, sometimes producing whiter or grayer skies."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally speaking, the sky looks blue because sunlight scatters off air molecules, and blue light scatters more than red, kind of like how a clear pool looks bluish. It's not totally settled for every sunset, though, since the exact color depends on conditions."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": true
+  },
+  {
+   "id": "q0p2",
+   "q": 0,
+   "question": "Why is the sky blue?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Well, it's mostly down to how sunlight scatters off air molecules. Sunlight contains all the colors, but shorter blue wavelengths bounce around the atmosphere much more than longer red ones, so blue light reaches your eyes from every direction. Think of it like a crowded hallway where smaller people slip through the gaps and get bumped in every direction, while bigger ones mostly pass straight through. That's generally the story, though it depends on conditions: sunsets look red because the light travels through more air, and clouds or dust can change the color you see. Our eyes and brains also play a part, so it's not quite as simple as it sounds."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Sunlight appears white but contains all visible wavelengths of light. As it enters the atmosphere, it collides with gas molecules, primarily nitrogen and oxygen, which are much smaller than the wavelengths involved. This interaction, known as Rayleigh scattering, scatters shorter wavelengths, such as blue, far more efficiently than longer wavelengths like red. Consequently, blue light is dispersed in all directions across the sky, and it reaches an observer's eye from every part of the sky overhead."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": true
+  },
+  {
+   "id": "q1p0",
+   "q": 1,
+   "question": "What is a hash table?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "A hash table is a data structure that generally maps keys to values by computing a hash function over each key to determine its storage index, much like a coat check assigning a numbered ticket to each coat. Lookups are typically fast, though performance can degrade when collisions are frequent, depending on the implementation."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A hash table is a data structure that stores key-value pairs and provides efficient lookup, insertion, and deletion of entries. It operates by passing each key through a hash function, which computes an integer index that determines where the associated value is placed in an underlying array of buckets. Because the index can be computed directly from the key, average-case operations run in constant time, regardless of how many entries the structure contains. When two different keys produce the same index, a collision occurs, and the structure resolves it through techniques such as chaining or open addressing. Hash tables are widely used to implement dictionaries, sets, and caches in modern software systems."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q1p1",
+   "q": 1,
+   "question": "What is a hash table?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "A hash table's a data structure that maps keys to values using a hash function, which turns each key into an index where its value gets stored. That's what makes lookups, inserts, and deletes so fast."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "A hash table is generally a data structure that maps keys to values by computing an index from each key using a hash function. This index determines the storage location, which allows lookups, insertions, and deletions to be performed, on average, in constant time. It depends on the quality of the hash function and the strategy used to handle collisions, since poorly chosen designs can degrade performance toward linear time in the worst case. Although hash tables are widely used, their memory overhead and sensitivity to load factor mean that they may not be the most suitable choice in every situation."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q1p2",
+   "q": 1,
+   "question": "What is a hash table?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "A hash table is a data structure that stores key-value pairs and lets you find, add, or remove values really fast. It works by running each key through a hash function, which turns the key into a number that points to a specific slot in an underlying array. That means you don't have to search through everything to find what you're after, since the hash tells you right where to look. When two keys land in the same slot, which happens sometimes, the table uses a collision strategy like chaining or open addressing to sort it out. Most programming languages build this structure into their core libraries because it's so useful."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A hash table is a data structure that maps keys to values using a hash function to compute an index into an array, so a phone book looking up a name directly to its number exemplifies this principle. Average lookup, insertion, and deletion take constant time."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q2p0",
+   "q": 2,
+   "question": "Should I learn Rust or Go first?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Learn Go first if your goal is rapid productivity and simple concurrency; learn Rust first if you want deep control over memory and systems-level performance. Choose based on the domain you intend to work in."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Go, hands down, if you're a beginner. It's simple, with a small set of features you can learn in a couple of weeks, so you spend your time building things instead of wrestling with the language. Think of it like learning to drive in an automatic car: you get on the road fast and pick up good habits. Once you're comfortable, tackle Rust, which has a steeper climb with its ownership and borrow checker but rewards you with serious control over memory and performance."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q2p1",
+   "q": 2,
+   "question": "Should I learn Rust or Go first?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Go is the easier one to pick up, so it's a solid first language if you want to get productive fast and build confidence. Its syntax is small, the tooling just works, and concurrency is approachable early on. Rust asks more of you up front because its ownership and borrowing model forces you to think hard about memory and lifetimes. That friction is worth it if you're aiming for systems work or performance-critical code, but you'll enjoy it more once you've got some programming basics down. So start with Go, then move to Rust when you're ready for the challenge."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, the better choice depends on your goals and background. Go is often easier to learn quickly, with a small syntax and a fast path to building networked services, so it may suit someone who wants productive results early. Rust, by contrast, enforces strict memory safety through its ownership model, which can feel demanding at first but rewards learners who want close control over performance, such as those writing systems software or game engines. For example, a developer aiming to build cloud microservices might start with Go, while one targeting embedded firmware might find Rust more relevant, though individual experiences vary considerably."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q2p2",
+   "q": 2,
+   "question": "Should I learn Rust or Go first?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Honestly, it depends on what you want to build, but Go is generally the gentler start since it's simpler and quicker to get productive in. Rust's a bit like learning to drive a stick shift, so it's worth it if you're after low-level control."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It really depends on what you want to build and how much patience you have for a steeper learning curve. Generally, Go is easier to pick up and gets you writing useful programs fast, since its syntax is small and the tooling is pretty straightforward. Rust takes longer to get comfortable with, mostly because of its ownership model, but many people find it rewards the effort with strong control over performance and safety. If you're not sure yet, Go is probably the lower-risk starting point, though your specific goals might point the other way."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q3p0",
+   "q": 3,
+   "question": "How does compound interest work?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Compound interest generally works by earning interest not just on your original amount, but also on the interest that's already been added along the way. So each period, the balance grows a little faster than before, and that snowballing effect can add up over time. How much it adds up depends on the interest rate, how often it compounds, and how long the money stays put. Keep in mind that the same mechanism can work against you with debt, since unpaid interest gets added to what you owe."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Basically, you earn interest on your interest, so if you put $100 in an account at 10% a year, you'd have $110 after year one and $121 after year two, though it depends on how often it compounds."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q3p1",
+   "q": 3,
+   "question": "How does compound interest work?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Compound interest is interest calculated on both the original principal and the interest already accumulated. For example, $1,000 at 10% annually grows to $1,100 after year one and $1,210 after year two."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Compound interest is interest that gets calculated on both your original amount and the interest you've already earned. Each time interest is added, your balance grows, so the next round of interest is based on a bigger number. That's why it snowballs over time. The longer your money sits and keeps compounding, the more dramatic the growth becomes. It's basically interest earning interest, and that's what makes it so powerful for savings and investments."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q3p2",
+   "q": 3,
+   "question": "How does compound interest work?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Compound interest is basically interest earning interest. You earn interest on your original amount, and then the next round of interest gets calculated on the bigger total, so your balance grows faster over time. For example, if you put $1,000 in an account paying 5% a year, you'd have about $1,050 after year one, then roughly $1,102.50 after year two, since that second year's 5% applies to the new $1,050. How much it adds up depends on the rate, how often it compounds, and how long you leave the money alone, so the results can vary a bit from bank to bank."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Compound interest means you earn interest on your interest too. Put $100 in an account at 10% a year, and you'll have $110 after year one, then $121 after year two."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q4p0",
+   "q": 4,
+   "question": "What causes inflation?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Inflation generally arises when the overall demand for goods and services outpaces the economy's capacity to supply them, a situation often described as \"too much money chasing too few goods.\" Rapid growth in the money supply, expansive fiscal spending, or supply disruptions, such as a sharp rise in oil prices, can each push prices upward. For example, if a sudden shortage of semiconductors raises the cost of manufacturing vehicles, car prices may climb even when consumer demand remains unchanged. The precise mix of causes, however, depends on the economic context, and economists continue to debate the relative importance of demand-side and supply-side factors."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Inflation usually happens when there's more money chasing the same amount of goods and services, so prices climb. It can also come from rising costs for things like wages, energy, or materials that businesses pass along to customers."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q4p1",
+   "q": 4,
+   "question": "What causes inflation?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Inflation happens when there's more money chasing the same stuff. Think of it like a concert where everyone wants the last ticket, so sellers jack up the price. Demand outruns supply, and prices climb."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Inflation generally happens when there's more money chasing the same amount of stuff, so prices creep up over time. Think of it like a concert where too many fans show up for a fixed number of tickets: the sellers can charge more and still sell out. Other things can kick it off too, like supply shocks when oil or food gets scarce, or wages rising faster than productivity. It depends on the economy, though, and economists still argue about which factor matters most in any given period."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q4p2",
+   "q": 4,
+   "question": "What causes inflation?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Inflation generally arises when demand for goods and services outpaces supply, such as when consumer spending surges while production bottlenecks limit output, though the precise causes often depend on monetary policy, expectations, and economic conditions."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Inflation arises when the overall demand for goods and services outpaces the economy's capacity to supply them, pushing prices upward. Demand-pull inflation occurs when expansionary fiscal or monetary policy, or heightened consumer and business spending, increases aggregate demand beyond productive capacity. Cost-push inflation results from rising input costs, such as wages or raw materials, which firms transfer to consumers through higher prices. Persistent growth in the money supply also erodes the purchasing power of currency, sustaining a general rise in the price level over time."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q5p0",
+   "q": 5,
+   "question": "Why do we sleep?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "We sleep so our brains and bodies can repair themselves, consolidate memories, and clear out waste that builds up while we're awake. It's basically the reset button that keeps everything running smoothly."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Sleep is generally understood to support memory consolidation, metabolic regulation, and physical restoration, though the precise reasons remain incompletely understood and may vary among individuals and species."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q5p1",
+   "q": 5,
+   "question": "Why do we sleep?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Scientists have not reached a full consensus, but sleep generally appears to support memory consolidation, much as a computer defragments its storage overnight; however, its exact functions remain under active investigation."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Honestly, nobody has a single definitive answer, but scientists generally agree sleep does several jobs at once. Your brain seems to use it to clean house, flushing out waste products that build up while you're awake, and it also helps lock in memories, kind of like saving a file after a long day of typing. Think of it like a phone that needs to charge overnight so it can run smoothly the next day. The exact reasons probably vary from person to person and from animal to animal, so it's worth keeping that caveat in mind."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": true
+  },
+  {
+   "id": "q5p2",
+   "q": 5,
+   "question": "Why do we sleep?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Sleep serves several essential biological functions that the body cannot forgo. During sleep, the brain consolidates memories, transferring newly acquired information from short-term storage into long-term networks, much as a librarian files returned books into their proper shelves overnight. Sleep also clears metabolic waste, including beta-amyloid, from the brain through the glymphatic system. In addition, it restores energy reserves, regulates hormones that govern growth and appetite, and supports immune function. Without adequate sleep, these processes degrade, impairing cognition, mood, and physical health."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Sleep is generally understood to serve several overlapping functions, though the precise reasons remain an active area of scientific inquiry and are not fully settled. Current evidence suggests that sleep supports memory consolidation, metabolic regulation, cellular repair, and the restoration of neural processes that become disrupted during waking activity. The relative importance of these functions likely varies depending on the organism, the stage of sleep, and an individual's age and health. It should be noted that many of these conclusions derive from correlational studies and animal models, which may not fully capture the mechanisms operating in humans."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q6p0",
+   "q": 6,
+   "question": "How do vaccines work?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Vaccines train the immune system to recognize a specific pathogen without causing the disease itself. They introduce a harmless form of the target, such as a weakened or inactivated virus, a fragment of its protein, or a genetic blueprint for that protein. The immune system responds by producing antibodies and memory cells, much like a security team that studies a photograph of an intruder before the intruder ever arrives. If the real pathogen later enters the body, these memory cells mount a rapid and effective defense, typically preventing serious illness."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally, vaccines train your immune system to recognize a specific pathogen without causing the full illness, so it can respond faster later. How well they work can vary, though, and it depends on the vaccine and the person."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q6p1",
+   "q": 6,
+   "question": "How do vaccines work?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Vaccines expose the immune system to a harmless piece of a pathogen, such as a viral protein, prompting it to produce antibodies and memory cells. Like a rehearsal for a fire drill, this preparation allows the body to respond rapidly and effectively when the actual pathogen is encountered."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally speaking, vaccines train your immune system to recognize a specific pathogen without making you sick. They usually contain a weakened or inactivated version of the germ, or just a piece of it like a protein, and that's enough to prompt your body to build antibodies and memory cells. If you're exposed to the real thing later, your immune system can often respond faster and more effectively. How well this works really depends on the vaccine, the disease, and the person, and some vaccines need booster doses to keep protection strong."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q6p2",
+   "q": 6,
+   "question": "How do vaccines work?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Vaccines are like a training drill for your immune system: they expose it to a harmless piece of a germ, so it learns the enemy's face and can fight off the real thing fast. It's like showing your body a wanted poster before the criminal ever shows up."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Vaccines generally work by exposing the immune system to a harmless component of a pathogen, such as a weakened or inactivated form, a fragment of its proteins, or genetic instructions for producing one of those proteins. This exposure prompts the body to produce antibodies and memory cells that can recognize the pathogen more quickly if it is encountered later. The precise response, however, depends on the vaccine type, the individual's age, overall health, and prior immunity, so protection is not identical across all recipients. Immunity may also wane over time, which is why some vaccines require booster doses. Vaccines are therefore usually effective but not guaranteed to prevent infection entirely."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q7p0",
+   "q": 7,
+   "question": "What is the difference between a virus and a bacterium?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, the most significant difference between a virus and a bacterium lies in their level of biological complexity. Bacteria are single-celled organisms that possess their own cellular machinery, allowing them to carry out metabolism and reproduce independently. Viruses, by contrast, are much smaller and consist of genetic material enclosed in a protein coat, and they typically require a host cell to replicate. However, whether a particular entity is considered living is a matter of ongoing scientific debate, and the classification may depend on the definition of life being applied."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Bacteria are single-celled living organisms that can reproduce on their own, like tiny independent cities. Viruses are much smaller, not alive, and need to hijack a host cell to multiply, kind of like a hacker sneaking into a computer.\n\nWait, that's two sentences and I should check word count. Let me count: \"Bacteria are single-celled living organisms that can reproduce on their own, like tiny independent cities.\" That's 15 words. \"Viruses are much smaller, not alive, and need to hijack a host cell to multiply, kind of like a hacker sneaking into a computer.\" That's 25 words. Total 40, too long.\n\nHere's a shorter version:\n\nBacteria are tiny living cells that reproduce on their own, while viruses aren't alive and need to hijack your cells, like a hacker sneaking into a computer."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q7p1",
+   "q": 7,
+   "question": "What is the difference between a virus and a bacterium?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally speaking, the big difference is that bacteria are single-celled living organisms, while viruses are much smaller and aren't quite alive by most definitions. A virus is basically genetic material wrapped in a protein coat, and it needs to hijack a host cell to copy itself. Bacteria, on the other hand, can usually reproduce on their own using their own machinery. That said, it's not always a clean line, since some scientists debate how \"alive\" viruses really are, so it depends a bit on how you define life."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, a virus is a noncellular infectious agent that requires a host cell to replicate, whereas a bacterium is a single-celled organism that can typically reproduce independently, though some exceptions and classification nuances may apply."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q7p2",
+   "q": 7,
+   "question": "What is the difference between a virus and a bacterium?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Here's the main difference: bacteria are single-celled living organisms that can grow and reproduce on their own, while viruses aren't really alive in that sense. A virus is just a bit of genetic material wrapped in a protein coat, and it needs to invade a host cell to copy itself. Bacteria have their own machinery for making energy and building new parts, so they don't need a host to survive. That's why antibiotics can target bacteria but don't work on viruses."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Bacteria are single-celled, independent organisms that can reproduce on their own, while viruses are much smaller, acellular particles that require a host cell to replicate."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q8p0",
+   "q": 8,
+   "question": "How should I prepare for a job interview?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Start by researching the company, its products, and recent news so you can talk about them like you already know the place. Practice your answers to common questions out loud, especially \"Tell me about yourself\" and \"Why do you want this job?\" Think of it like a rehearsal before a big show: the more you run through it, the smoother it feels on the day. Prepare two or three questions to ask them, since interviewers love candidates who are curious. Then get a good night's sleep, pick your outfit ahead of time, and walk in ready to have a real conversation."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, it helps to research the organization, review the role's requirements, and prepare thoughtful responses, though the most effective preparation depends on the specific position and interviewer."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q8p1",
+   "q": 8,
+   "question": "How should I prepare for a job interview?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Begin by researching the company's products, recent news, and mission so you can speak to how your skills address its specific needs. Next, review the job description and prepare two or three concrete stories from your past experience, such as a project where you reduced processing time by 20 percent, that demonstrate the qualifications listed. Practice answering common questions aloud, and arrange a mock interview with a colleague or friend to refine your delivery. Finally, confirm the interview logistics, select professional attire, and prepare thoughtful questions for the interviewer to show your genuine interest in the role."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Start by researching the company so you understand what they do, who they serve, and what challenges they face. Next, review the job description and match your past experience to the skills they want, then practice answering common questions out loud so you don't freeze when it counts. Prepare a few thoughtful questions to ask the interviewer, since it shows you're genuinely interested. Finally, plan your outfit, confirm the time and location, and get a good night's sleep so you walk in feeling calm and ready."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q8p2",
+   "q": 8,
+   "question": "How should I prepare for a job interview?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, the most effective preparation begins with researching the company's products, recent news, and mission, since this shows genuine interest. It is also advisable to review the job description and prepare concrete examples from your past work, such as a project where you reduced processing time by twenty percent, using the STAR method to structure your responses. Practicing answers aloud with a friend or recording yourself can help you sound composed, although the ideal amount of rehearsal depends on the role and your experience. Finally, prepare a few thoughtful questions for the interviewer, keeping in mind that some organizations may have limited flexibility to share details before an offer is made."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Research the organization, its products, and its industry, and review the job description to align your experience with the role's requirements. Prepare concise responses to common questions, formulate thoughtful questions for the interviewer, and plan your attire and logistics in advance."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q9p0",
+   "q": 9,
+   "question": "What is overfitting in machine learning?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Overfitting happens when a machine learning model learns the training data too well, including its noise and random quirks, instead of the underlying pattern. The model basically memorizes the specifics of what it's seen, so it looks great on training data but falls apart when it meets new data. You'll usually spot it when training accuracy keeps climbing while performance on a validation set stalls or drops. It's one of the biggest headaches in building models, and it's typically tackled with techniques like regularization, more training data, simpler architectures, or early stopping. The goal is a model that generalizes well, not one that just aces the questions it's already seen."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Overfitting is when a model learns the training data too closely, noise included, so it performs well on that data but generally struggles with new inputs. It's not always bad, though, and it depends on how much you care about generalizing."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q9p1",
+   "q": 9,
+   "question": "What is overfitting in machine learning?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Overfitting occurs when a machine learning model learns the training data too closely, capturing noise and random fluctuations rather than the underlying pattern. As a result, the model performs very well on the data it was trained on but poorly on new, unseen data. For example, a model trained to recognize handwritten digits that memorizes the exact pixel arrangements of each training image may fail when a digit is written slightly differently. Overfitting is typically addressed through techniques such as cross-validation, regularization, pruning, and gathering more training data."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Overfitting's when a model learns the training data too well, including its noise and quirks, so it performs great on that data but poorly on new data it hasn't seen before."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q9p2",
+   "q": 9,
+   "question": "What is overfitting in machine learning?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Overfitting is what happens when a model learns the training data so well that it memorizes the noise and quirks instead of the actual patterns. It's like a student who memorizes last year's exam answers word for word but falls apart when the questions change a little. The model looks amazing on the data it trained on, but it stumbles on new data it hasn't seen before. You'll usually spot it when training accuracy is high while performance on a separate test set is much lower. The usual fixes include getting more data, simplifying the model, or using techniques like regularization and early stopping."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Overfitting generally occurs when a model learns noise and idiosyncrasies in its training data, so it performs well on that data but poorly on unseen data, though the precise threshold depends on model complexity, data volume, and validation methods."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q10p0",
+   "q": 10,
+   "question": "Why do airplanes stay in the air?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Airplanes remain aloft because their wings generate lift, a force that acts perpendicular to the airflow passing over them. As an aircraft moves forward, its wings are shaped and angled so that air flows faster over the upper surface, producing lower pressure there than beneath the wing. This pressure difference pushes the wing upward, counteracting the force of gravity. Thrust from the engines overcomes aerodynamic drag and maintains the forward motion required for lift to continue. Together, lift, thrust, drag, and weight determine whether an aircraft climbs, cruises, or descends."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Mostly it's because their wings push air downward, and the air pushes the wings up, a bit like how you feel a kite tug when it catches the wind. It depends on the plane and its speed, though, and the engines are doing a lot of the work too."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q10p1",
+   "q": 10,
+   "question": "Why do airplanes stay in the air?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Airplanes stay aloft because their wings generate lift, an upward force created as moving air is deflected downward, much like a wing pushing air beneath it. Lift from the wings equals or exceeds the aircraft's weight, which allows sustained flight."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Airplanes generally stay up because their wings push air downward, and the air pushes the wings up in return. The shape of a wing and the angle it meets the air both matter, and it's the flow of air over and under the wing that creates most of that lift. Engines provide the forward thrust that keeps air moving across the wings, though it depends on the plane's design and speed. There's some debate about exactly how to explain the full picture to beginners, so the simple version isn't the whole story. It's a bit more complicated than it sounds, but that's the basic idea."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q10p2",
+   "q": 10,
+   "question": "Why do airplanes stay in the air?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It's generally because the wings create lift as air flows over them, and the engines keep the plane moving fast enough for that lift to work, though the exact details can get pretty complicated."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Airplanes stay up because their wings push air downward, and the air pushes the wings up, like a kite tugging against its string. It's basically physics doing the heavy lifting, and it works great!\n\nWait, that's two sentences and fine on length. Let me check: about 35 words? Count: Airplanes(1) stay(2) up(3) because(4) their(5) wings(6) push(7) air(8) downward(9) and(10) the(11) air(12) pushes(13) the(14) wings(15) up(16) like(17) a(18) kite(19) tugging(20) against(21) its(22) string(23). It's(24) basically(25) physics(26) doing(27) the(28) heavy(29) lifting(30) and(31) it(32) works(33) great(34). Under 35."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q11p0",
+   "q": 11,
+   "question": "What is a good way to learn a new language?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Honestly, there's no single best way, but a mix usually works well. Generally, you'll want to combine a little daily practice with plenty of listening and speaking, since that's what builds real fluency. Think of it like learning to cook: reading recipes helps, but you really get good by making the dish over and over. It depends on your schedule and goals, so what works for a busy commuter might not suit someone who can study for hours, and apps alone often won't get you talking. Try chatting with a native speaker online, even if it feels awkward at first."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Consistent daily practice is the most effective approach to learning a new language. Set aside fifteen to thirty minutes each day to study vocabulary, grammar, and pronunciation, much as a musician builds skill through regular rehearsal rather than occasional marathon sessions. Supplement this study with immersive input, such as listening to podcasts, watching films with subtitles in the target language, and reading graded texts written for learners. Most importantly, speak from the very beginning, even when errors are inevitable, because conversation practice reinforces what you have studied and reveals gaps in your understanding."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q11p1",
+   "q": 11,
+   "question": "What is a good way to learn a new language?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Honestly, the best way is to practice a little every day, mixing listening, speaking, and reading so you're using the language rather than just studying it. Consistency beats cramming, so keep it short and steady."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, a effective approach combines consistent daily practice with regular speaking and listening, though results depend on the learner's goals, schedule, and existing aptitude."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q11p2",
+   "q": 11,
+   "question": "What is a good way to learn a new language?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Honestly, the best way to learn a language is to use it every single day, even if it's just ten minutes. Think of it like learning to cook: you don't get good by reading recipes, you get good by actually making dinner over and over. Try pairing a learning app for basic vocab with a show or podcast in your target language, and don't stress about understanding everything. Speaking out loud, even to yourself, is a game-changer since it builds the muscle memory you'll need in real conversations. You'll be surprised how fast things click once you stick with it."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, the most effective approach to learning a new language combines consistent daily practice with a balance of listening, speaking, reading, and writing, though the ideal mix depends on the learner's goals, schedule, and existing skills. Regular exposure over time tends to produce better retention than intensive but infrequent study sessions. Many learners also benefit from structured instruction early on, since it provides a foundation in grammar and vocabulary that informal exposure may not supply. It is worth noting, however, that individual progress varies considerably, and methods that work well for one person may be less suitable for another. Learners should therefore evaluate their results periodically and adjust their approach accordingly."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q12p0",
+   "q": 12,
+   "question": "How does a blockchain work?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A blockchain is a distributed, append-only ledger in which transactions are grouped into blocks, cryptographically linked to the preceding block by hash, and validated across network participants through a consensus mechanism."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Think of it like a shared notebook that everyone in a group has a copy of. Each new page gets linked to the last one, and when someone tries to change an old entry, everyone's copies show it."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q12p1",
+   "q": 12,
+   "question": "How does a blockchain work?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, a blockchain is a shared, append-only ledger in which each block of transactions is cryptographically linked to the previous one, much like a chain of tamper-evident sealed envelopes. Its security depends on network consensus, so the exact guarantees vary by implementation."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Here's the basic idea: a blockchain is a shared ledger that records transactions in linked groups called blocks. Each block contains a set of transactions, a timestamp, and a cryptographic fingerprint of the block before it, so changing any old record would break every link after it. Copies of the ledger live on many computers in a network, and they all have to agree on what's valid before a new block gets added. That agreement happens through a consensus method, like proof of work or proof of stake, which makes it tough for any single party to cheat. You don't need a middleman to trust the record, because the math and the network do that job for you."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q12p2",
+   "q": 12,
+   "question": "How does a blockchain work?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "So, generally speaking, a blockchain is a shared digital ledger that's copied across many computers in a network, and each computer keeps its own version. Transactions get bundled into blocks, and each block is linked to the one before it using a cryptographic fingerprint, which makes past records hard to change without anyone noticing. New blocks are added after the network agrees on them through a consensus method, like proof of work or proof of stake. It depends on the specific blockchain, though, since some are public and open to anyone while others are private, and the details can vary quite a bit."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A blockchain is a shared, append-only ledger where each block of transactions is cryptographically linked to the previous one, much like a chain of sealed pages in a bound book. Network participants verify and agree on each new block before it is added."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q13p0",
+   "q": 13,
+   "question": "Is it better to rent or buy a home?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Buying is superior for those planning to remain in"
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It really depends on how long you plan to stay put, since buying often only pays off after five-plus years once closing costs and fees are factored in. Think of it like a gym membership you'd use daily versus one you'd barely touch."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q13p1",
+   "q": 13,
+   "question": "Is it better to rent or buy a home?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Neither option is universally superior, as the better choice depends on a household's financial stability, time horizon, and local market conditions. Buying generally becomes advantageous when a buyer plans to remain in the property for at least five to seven years, possesses a stable income, and has sufficient savings for a down payment and reserves. Renting, by contrast, offers flexibility, lower upfront costs, and freedom from maintenance responsibilities, making it preferable for those with uncertain plans or limited liquidity. Ultimately, the decision should rest on a careful comparison of total long-term costs against personal priorities."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Whether renting or buying is better generally depends on your financial situation, how long you plan to stay in one place, and local housing market conditions. For example, a household that expects to remain in a home for at least five to seven years may build equity that offsets transaction costs such as closing fees and agent commissions, whereas someone planning a move within two years may find renting more economical. Buying also carries ongoing expenses like property taxes, insurance, and maintenance that are easy to underestimate. Because circumstances and markets vary considerably, it would be prudent to compare the total costs of each option with a qualified financial advisor before deciding."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q13p2",
+   "q": 13,
+   "question": "Is it better to rent or buy a home?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Honestly, it depends on your situation, but if you'll stay put for at least five years, buying usually wins, kind of like how a $1,500 monthly rent check is money that never comes back to you.\n\nWait, that's not right for the constraints. Let me rewrite:\n\nBuying usually wins if you'll stay put five-plus years, since rent checks are money you never get back, like tossing $1,500 out the window every month."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It generally depends on how long you plan to stay, your finances, and local prices, so there's no universal answer, though buying often pays off over longer stays. Just watch out for hidden costs like maintenance and closing fees."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q14p0",
+   "q": 14,
+   "question": "What is the placebo effect?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "The placebo effect is basically what happens when someone feels better or notices a change in their symptoms after taking something that has no active ingredient, like a sugar pill. It's generally thought to come from the person's expectations, beliefs, and the overall ritual of receiving care, rather than from the treatment itself. That said, how strong it is depends a lot on the condition, since it tends to show up more with things like pain or mood than with measurable physical issues. It's also worth knowing that researchers still don't fully agree on the mechanisms behind it, so the picture isn't completely clear."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "It's when you feel better after taking something with no active ingredient, simply because you believe it'll work. Your mind kicks in and your body follows along."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q14p1",
+   "q": 14,
+   "question": "What is the placebo effect?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "The placebo effect is what happens when someone feels better or notices real changes in their body after taking something that has no active ingredient, like a sugar pill. It's not just in their head, either. The belief that a treatment will work can actually trigger real physical responses, like releasing natural painkillers or easing stress. That's why researchers always compare new drugs against placebos to figure out what's really doing the work. It's a powerful reminder that expectations and the act of treatment can matter just as much as the treatment itself."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "The placebo effect refers to a measurable or perceived improvement in a person's condition that occurs after receiving an inert treatment, such as a sugar pill or a simulated procedure, and that cannot be attributed to the treatment's pharmacological properties. It generally arises from the patient's expectations, beliefs, and the broader context of care, although the precise mechanisms are not fully understood. The size and nature of the effect tend to vary depending on the condition being treated, with subjective symptoms such as pain or nausea typically showing larger responses than objective outcomes. It should be noted that the placebo effect is not a reliable cure for disease, and its apparent influence can be partly explained by natural recovery, measurement bias, or statistical variation."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q14p2",
+   "q": 14,
+   "question": "What is the placebo effect?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "The placebo effect is a genuine improvement in symptoms that generally occurs after a patient receives an inactive treatment, such as a sugar pill, because of expectations or beliefs about recovery, though its magnitude varies."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "The placebo effect is the improvement in a patient's condition that results from their belief in receiving an effective treatment, rather than from the treatment's pharmacological or physiological action."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q15p0",
+   "q": 15,
+   "question": "How do I start running as a beginner?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It generally helps to start with short walk-run intervals a few times a week, but it depends on your fitness and health, so check with a doctor if you've got any concerns."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Start with a walk-run routine: jog for one minute, then walk for two, and repeat that cycle for about 20 minutes, three times a week. Think of it like training wheels for your lungs and legs. You'll be surprised how fast the jogging stretches out. Wear comfy shoes, go at a pace where you can still chat, and don't worry about speed. Your body adapts quicker than you'd expect, so stick with it and you'll be running real distances in a couple of months."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q15p1",
+   "q": 15,
+   "question": "How do I start running as a beginner?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Begin by establishing a consistent routine of three non-consecutive days per week, allowing rest between sessions for recovery. Each session should alternate brief intervals of jogging with walking, gradually increasing the proportion of time spent running as fitness improves. Proper footwear that fits well and supports the foot is essential to reduce the risk of injury. Progression should follow a measured schedule, with weekly mileage increased by no more than approximately ten percent. Consistency over time, rather than intensity in the early stages, is the principal factor in building lasting endurance."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, beginners start by alternating short running intervals with walking and gradually increasing duration over several weeks, though the ideal approach depends on individual fitness and health, so consulting a healthcare professional before starting is advisable."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q15p2",
+   "q": 15,
+   "question": "How do I start running as a beginner?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, beginners find success by alternating short running intervals with walking, such as jogging for one minute and walking for two, repeated for about twenty to thirty minutes three times per week. This approach builds endurance while reducing the risk of injury, though the ideal schedule depends on your current fitness, age, and health. Comfortable running shoes and a gradual increase in duration over several weeks are also commonly recommended. Because individual needs vary, it may be wise to consult a physician before beginning, particularly if you have any existing medical conditions."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Starting out usually works best if you keep it gentle and build up slowly. Generally, alternating short stretches of jogging with walking for about 20 to 30 minutes, three times a week, is a good place to begin, though what suits you really depends on your fitness level and health. It's worth checking with a doctor first if you have any joint, heart, or breathing concerns. Don't worry too much about speed or distance at the start, since your body needs time to adapt, and it's easy to overdo it and get sore or discouraged."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q16p0",
+   "q": 16,
+   "question": "What is the difference between weather and climate?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Weather refers to the short-term state of the atmosphere at a specific place and time, encompassing conditions such as temperature, humidity, precipitation, wind, and cloud cover over periods ranging from minutes to days. Climate, by contrast, describes the long-term statistical average of these atmospheric conditions over a region, typically measured across at least thirty years. While weather is highly variable and changes from moment to moment, climate represents the prevailing patterns and expected range of conditions over extended intervals. Consequently, climate defines what is normal for a location, whereas weather describes what is occurring at a given moment."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Weather describes short-term atmospheric conditions in a specific place, such as a rainy afternoon in Seattle, while climate generally refers to average conditions over at least thirty years, though the exact timeframe can vary."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q16p1",
+   "q": 16,
+   "question": "What is the difference between weather and climate?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Weather is what the atmosphere is doing right now, or over a short stretch of time like a day or a week. Climate is the long-term pattern, usually averaged over at least thirty years, that describes what conditions in a place typically look like. Think of it this way: weather is the mood, and climate is the personality. Weather changes constantly, but climate shifts slowly and gives you the big picture. That's why you can't predict tomorrow's weather from climate alone, but climate tells you what to expect across seasons and years."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Weather describes atmospheric conditions over a short period, while climate is the long-term average of those conditions over a region, typically spanning at least thirty years."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q16p2",
+   "q": 16,
+   "question": "What is the difference between weather and climate?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Weather is what the atmosphere is doing at a particular place and time, like the temperature, rain, or wind you get on a given day. Climate is the long-term pattern of those conditions, usually averaged over about 30 years or more. So you can think of weather as the day-to-day mood and climate as the overall personality of a region. It's generally true that climate tells you what to expect, though it doesn't guarantee what any single day will bring. The exact averaging period can vary depending on who's defining it, so it's worth checking the source if you need a precise number."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Weather describes the atmospheric conditions in a specific place over a short period, such as temperature, humidity, precipitation, and wind on a given day. Climate, by contrast, is the long-term average of these conditions, typically measured over at least thirty years. For example, a cold, snowy afternoon in Chicago in January is a matter of weather, whereas the fact that Chicago typically experiences cold winters is a matter of climate. Weather can change within hours, while climate changes only gradually over decades or centuries."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": true
+  },
+  {
+   "id": "q17p0",
+   "q": 17,
+   "question": "Why is biodiversity important?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Biodiversity is basically the web of life keeping our planet running, and it generally matters more than people realize. Ecosystems with lots of different species tend to be more resilient, so if one plant or insect struggles, others can pick up the slack. Think of a forest where bees, birds, and fungi all play different roles; losing one doesn't always cause a collapse, but it can ripple out in ways that are hard to predict. It's not a perfect science, and the exact effects depend on the ecosystem, so we don't always know which species are most critical."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Biodiversity sustains ecosystem stability, enables essential ecological processes, and supports the resilience required for life to adapt to environmental change."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q17p1",
+   "q": 17,
+   "question": "Why is biodiversity important?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Biodiversity is generally considered important because it supports the functioning of ecosystems, which in turn underpin many processes such as nutrient cycling, pollination, and the regulation of water and climate. Greater variety among species may also enhance resilience, since diverse systems can often absorb disturbances and recover more readily, although the strength of this relationship depends on the ecosystem and the specific traits of the organisms involved. Biodiversity further provides resources that humans rely upon, including food, medicine, and raw materials, though the extent of these benefits is difficult to quantify precisely. It should be noted that the value of biodiversity is not uniform across all contexts, and some ecological claims remain debated among researchers."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Biodiversity sustains the ecosystem services on which human life depends, including clean air, fresh water, fertile soil, and the pollination of crops. Each species performs functions that support the wider community of organisms, much as the interlocking parts of a machine keep it running. For example, the decline of wild bee populations threatens the yield of many fruit and vegetable crops that rely on their pollination. A diverse range of species also builds resilience, allowing ecosystems to recover from disease, climate fluctuations, and other disturbances. Preserving biodiversity is therefore essential to food security, public health, and the long-term stability of the natural world."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q17p2",
+   "q": 17,
+   "question": "Why is biodiversity important?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Biodiversity keeps ecosystems healthy and resilient, like how bees and other pollinators help crops grow so we've got food on our plates. It's basically nature's backup system, and we really can't do without it."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Biodiversity sustains the functioning of ecosystems by enabling the cycling of nutrients, the regulation of climate, and the purification of water and air. A broad range of species provides resilience, allowing ecological systems to withstand disturbances and recover from environmental stress. Genetic variation within species underpins adaptability, which is essential for the continued viability of agriculture, medicine, and other human industries. Biological diversity also contributes to cultural, aesthetic, and intellectual enrichment, reinforcing the value of living systems beyond their material utility. Consequently, preserving biodiversity is fundamental to the long-term stability of both natural environments and human societies."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q18p0",
+   "q": 18,
+   "question": "How does a vaccine mRNA platform differ from older vaccines?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Instead of injecting a weakened or inactivated virus, mRNA vaccines give your cells a set of instructions to make just one viral protein, like the spike protein on COVID-19. It's generally faster to design, though it depends on the vaccine and the disease."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Traditional vaccines introduce weakened, inactivated, or protein fragments of a pathogen, whereas mRNA vaccines deliver genetic instructions, such as messenger RNA encoding the spike protein, that cells use to produce the antigen themselves."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q18p1",
+   "q": 18,
+   "question": "How does a vaccine mRNA platform differ from older vaccines?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Here's the basic difference: traditional vaccines usually contain a weakened or killed version of a germ, or just a piece of it, like the protein coating on a virus. An mRNA vaccine doesn't include any of that. Instead, it carries a set of genetic instructions that tells your cells to make one harmless piece of the virus, kind of like handing your body a recipe rather than the finished dish. Generally, this approach can be developed and adjusted faster, but it's not a perfect comparison, since both types train your immune system in similar ways and the details vary by vaccine."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, mRNA vaccines deliver a messenger RNA sequence that instructs cells to produce a target antigen, whereas traditional vaccines typically introduce weakened, inactivated, or protein-based antigens directly, though the specific differences depend on the product."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q18p2",
+   "q": 18,
+   "question": "How does a vaccine mRNA platform differ from older vaccines?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Instead of injecting a weakened or killed virus, mRNA vaccines give your cells a set of instructions, like a recipe, to make just one harmless viral protein. Your immune system spots that protein and learns to fight it."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, an mRNA vaccine platform differs from older vaccines in how it delivers antigen information to the body's cells. Traditional approaches, such as inactivated or live-attenuated vaccines and protein subunit vaccines, typically introduce the pathogen itself or a purified piece of it, whereas mRNA vaccines deliver a genetic instruction that cells use to produce the target protein temporarily. This approach can often be designed and manufactured more rapidly, although the extent of this advantage depends on the specific pathogen and regulatory context. A notable caveat is that mRNA molecules are fragile and require carefully controlled lipid delivery systems and cold storage, which may limit logistics in some settings. Long-term durability and safety profiles across all populations are also still being studied."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q19p0",
+   "q": 19,
+   "question": "What should I look for in a used car?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally, you'll want a clean vehicle history report, consistent maintenance records, and a pre-purchase inspection from a mechanic you trust, since it's like getting a home inspection before buying a house. That said, it depends on the car's age and price, so don't skip the test drive."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It really depends on your budget and driving needs, but generally you'll want to check the vehicle's maintenance history, since a well-documented car is often a safer bet. Look for signs of previous accidents, like uneven paint or mismatched panels, and pay attention to how the engine starts and runs. A pre-purchase inspection by an independent mechanic is usually worth the cost, though it's not a guarantee that problems won't pop up later. Also, don't skip a vehicle history report, since it can flag title issues or odometer problems you might miss otherwise."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q19p1",
+   "q": 19,
+   "question": "What should I look for in a used car?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally, you'll want to start with the vehicle's service history, since a stack of oil change receipts says a lot about how the previous owner treated it. Look for rust underneath, uneven tire wear, and any warning lights on the dash when you start it up. Take it on a test drive over a mix of roads, like a bumpy side street and a highway, and listen for odd noises. It depends on the car, but a pre-purchase inspection from an independent mechanic, usually around $100 to $200, is worth it even if everything seems fine."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It generally depends on your budget and needs, but you'll want a clean maintenance history, no major accident damage, and a pre-purchase inspection from a mechanic you trust, since things can vary a lot."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q19p2",
+   "q": 19,
+   "question": "What should I look for in a used car?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Start with the maintenance history, because a stack of service receipts tells you more than any shiny paint job. Get a vehicle history report from Carfax or AutoCheck to catch accidents, title problems, and odometer issues. Then take it for a test drive on roads you actually use, and listen for weird noises, pulling to one side, or rough shifting. Think of it like buying a used laptop: you'd check the battery health and the keyboard before handing over cash. Always get a pre-purchase inspection from an independent mechanic, too. It usually runs about $100 to $200 and can save you thousands."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, you should check the vehicle's maintenance records, accident history, and tire wear, much as a home inspector would examine a foundation for cracks; a professional pre-purchase inspection is advisable, though its value depends on the car's age and price."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q20p0",
+   "q": 20,
+   "question": "How does GPS know where I am?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Basically, your phone listens for signals from a bunch of satellites orbiting Earth, and each one broadcasts the exact time along with its position. Your device measures how long each signal takes to arrive, and since those signals travel at the speed of light, it can work out how far away each satellite is. Think of it like hearing thunder from several storms at once and figuring out your spot based on how long each boom took to reach you. Generally, you'll get a fix within a few meters outdoors, but it depends on how much sky your phone can see, so tall buildings, tunnels, or dense tree cover can make it wander or lose you entirely."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "GPS receivers determine position by measuring the time it takes for radio signals to travel from a network of satellites orbiting the Earth. Each satellite broadcasts its precise location along with the exact time the signal was sent. The receiver compares these timestamps with its own internal clock to calculate its distance from each satellite. By combining distance measurements from at least four satellites, the receiver computes its three-dimensional position and corrects for timing errors in its clock."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q20p1",
+   "q": 20,
+   "question": "How does GPS know where I am?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "GPS receivers generally determine position by measuring the time signals take to arrive from several orbiting satellites and calculating distance from each, though accuracy depends on signal quality, satellite visibility, and atmospheric conditions."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Your phone's GPS receiver picks up signals from several satellites orbiting Earth, each broadcasting its exact position and the time. It measures how long each signal takes to arrive, like timing thunder after lightning, and that's how it pinpoints where you are."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q20p2",
+   "q": 20,
+   "question": "How does GPS know where I am?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "GPS receivers generally determine position by measuring the time it takes for radio signals to travel from several satellites in orbit, each of which broadcasts its location and precise timestamp. By calculating the distance to at least four satellites, a receiver can estimate its three-dimensional position and correct for its own clock error. The accuracy of this estimate depends on factors such as the number of visible satellites, atmospheric conditions, and the quality of the receiver hardware. Consequently, positions in urban canyons or dense indoor environments may be less precise, and some devices supplement satellite data with Wi-Fi or cellular information."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "GPS receivers calculate your position by measuring the time it takes signals from at least four satellites to arrive, much like a sailor triangulating a ship's location from several lighthouses. Each signal's travel time reveals its distance, and the intersection of those distances pinpoints your location."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q21p0",
+   "q": 21,
+   "question": "What is a good way to give feedback to a coworker?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Start by keeping it specific and private, and focus on the work rather than the person. Instead of saying \"your report was messy,\" try \"the chart on page three was hard to follow because the labels got cut off.\" Lead with what worked, then name the one thing you'd change and suggest a fix. Think of it like a good coach: they point out the exact move that needs tweaking and then help you practice it. Keep it quick and timely, so it doesn't pile up into a big, awkward talk later."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Effective feedback to a coworker begins with a private setting and a clear focus on specific behaviors rather than personal traits. Describe the observed behavior, explain its impact on the team or work outcomes, and state the change you expect going forward. Frame the conversation as a shared effort to improve results, and invite the coworker to share their perspective. Conclude by agreeing on concrete next steps and a timeline for follow-up."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q21p1",
+   "q": 21,
+   "question": "What is a good way to give feedback to a coworker?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Address the specific behavior privately and promptly, describe its impact, and suggest a clear improvement, much as a editor marks a draft: \"Your report omitted the Q3 figures, which delayed our review; please include them next time.\" This approach keeps feedback objective and actionable."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, the most effective feedback is specific, timely, and focused on behavior rather than personality. For example, instead of saying \"your report was disorganized,\" you might say, \"The second section of the report would be easier to follow if the figures were introduced before the conclusions.\" It is usually best to deliver this in private and to ask for the coworker's perspective before offering your own. The right approach can depend on your working relationship and organizational culture, so you may need to adjust your tone accordingly."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q21p2",
+   "q": 21,
+   "question": "What is a good way to give feedback to a coworker?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, effective feedback is specific, timely, and focused on observable behavior rather than personal traits. It is often helpful to begin by acknowledging what the coworker has done well, then describe the particular issue and its impact on the work or team. Asking for the coworker's perspective can clarify misunderstandings, although the most suitable approach depends on the relationship, the organizational culture, and the seriousness of the concern. Private, one-on-one conversations are usually preferable to public criticism, but this may vary depending on the situation. A useful caveat is that feedback should be offered with care and humility, since one's own interpretation may be incomplete."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Begin by choosing a private setting and focusing on specific behaviors rather than personal traits. For example, instead of saying \"You are disorganized,\" state \"The client report was submitted two days after the agreed deadline, which delayed our review process.\" Describe the impact of the behavior, then ask for the coworker's perspective and listen carefully to the response. Conclude by agreeing on one or two concrete actions and a time to follow up. This approach keeps the conversation constructive and focused on improvement."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q22p0",
+   "q": 22,
+   "question": "Why do prices rise during a shortage?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally, prices rise during a shortage because there's more demand for a good than there is supply to meet it. When buyers are competing for limited stock, many of them are willing to pay more to get what they need, and sellers pick up on that and raise prices. It's basically the market signaling that the good is scarce and that people should use it more carefully. How much prices climb really depends on things like how urgent the need is, whether substitutes exist, and whether government rules put a cap on what sellers can charge."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Prices rise during a shortage because the quantity of a good demanded exceeds the quantity supplied at the existing price. Buyers compete for the limited supply, and many are willing to pay more to secure a unit before it sells out. Sellers respond by raising prices, which both capitalizes on this heightened willingness to pay and rations the scarce goods among consumers who value them most. For example, when a hurricane disables a regional fuel terminal, gasoline stations face long lines and empty pumps, and the price per gallon climbs until the amount buyers wish to purchase matches the fuel that remains available."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q22p1",
+   "q": 22,
+   "question": "Why do prices rise during a shortage?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A shortage occurs when the quantity demanded of a good exceeds the quantity supplied at the prevailing price. Buyers who cannot obtain the good at that price compete with one another for the limited available units, and this competition enables sellers to raise prices. As prices rise, some consumers reduce their purchases, and producers are motivated to supply more, which gradually narrows the gap between demand and supply. The price increase therefore serves as a signal that allocates scarce resources to those who value them most and restores equilibrium in the market."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Prices rise during a shortage because buyers compete for the limited supply, and sellers raise prices to ration goods to those willing to pay the most. For example, when a hurricane cuts off fuel deliveries, gasoline stations increase pump prices until demand falls to match the available stock."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q22p2",
+   "q": 22,
+   "question": "Why do prices rise during a shortage?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, prices rise during a shortage because the quantity demanded at the prevailing price exceeds the quantity supplied, which leaves some buyers unable to obtain the good at that level. As buyers compete for the limited available units, many are willing to pay more, and sellers can respond by raising prices toward the level that clears the market. This adjustment tends to ration scarce goods among those with the greatest willingness to pay. The extent and speed of the increase depend on factors such as price regulations, the availability of substitutes, and how quickly suppliers can expand production. Where governments impose price ceilings, the rise may be suppressed, producing persistent shortages instead."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally, prices go up during a shortage because there's more demand than supply, so buyers end up competing for the limited stock. Sellers notice this and can charge more, and the buyers willing to pay the highest price tend to get the goods first. Think of concert tickets: when a popular show sells out fast, resale prices soar because fans will pay more to get in. It's not always that simple, though, since rules like price caps or government controls can keep prices low and leave shelves empty instead. Results also vary depending on how quickly supply can catch up."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q23p0",
+   "q": 23,
+   "question": "What is the scientific method?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "The scientific method is a systematic process for acquiring knowledge through observation, hypothesis formation, experimentation, and analysis. A researcher begins by identifying a question based on observed phenomena and proposing a testable hypothesis that predicts an outcome. For example, a botanist who suspects that plants grow faster under blue light than red light would design a controlled experiment, measure growth rates under each condition, and compare the results against the prediction. The findings are then evaluated, and the hypothesis is either supported, refined, or rejected, after which the conclusions are shared for independent verification."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "The scientific method is generally described as a way of learning about the world by forming a testable question, making a prediction, running experiments or observations, and then looking at what the results show. It's more of a loose framework than a strict recipe, and it depends a lot on the field you're in. Scientists usually revise their ideas based on the evidence, which is a big part of what makes it work. One caveat is that real research often bounces around between these steps rather than moving neatly from start to finish, so don't take the steps as a rigid checklist."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q23p1",
+   "q": 23,
+   "question": "What is the scientific method?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "The scientific method is basically a way of figuring out what's true by testing ideas instead of just guessing or trusting gut feelings. You start with a question, like \"Why does my plant keep dying?\", then come up with a possible answer, called a hypothesis. Next, you design a test to see if that answer holds up, maybe by giving one plant more water and another less. Finally, you look at the results, decide whether they support your idea, and share what you found so others can check it too."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "The scientific method is generally a systematic process of forming a hypothesis, testing it through controlled observation or experiment, and revising conclusions based on the evidence, such as testing whether a plant grows faster under blue light, though its exact steps can vary by field."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q23p2",
+   "q": 23,
+   "question": "What is the scientific method?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "The scientific method is generally understood as a systematic approach to investigating natural phenomena, typically involving the formulation of a testable hypothesis, the design of controlled observations or experiments, the collection and analysis of data, and the revision of the hypothesis in light of the results. It is often presented as a linear sequence of steps, although in practice the process is usually iterative and may vary considerably depending on the discipline and the nature of the question being studied. Its reliability also depends on factors such as the quality of measurement, the adequacy of controls, and the possibility of bias, and conclusions drawn through it remain provisional rather than absolute. Consequently, it should be viewed as a flexible framework for reducing error and building knowledge over time, not as a rigid procedure that guarantees certainty."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "The scientific method is basically a way of figuring out how the world works by testing ideas instead of just guessing or going with gut feelings. It usually starts with asking a question, then forming a hypothesis that can be checked. From there, you run experiments or gather observations, and you look at what the results actually show. If the data doesn't match your idea, you revise it or toss it out, and that loop keeps going until you've got something solid that holds up."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q24p0",
+   "q": 24,
+   "question": "How do noise-cancelling headphones work?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Noise-cancelling headphones generally use microphones to detect ambient sound and then produce inverted sound waves that tend to offset it through destructive interference, although the effectiveness depends on the type of noise and the fit of the headphones."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Noise-cancelling headphones use tiny microphones to pick up outside sound, then generate an opposite-phase version of it that cancels the noise before it reaches your ears. It's pretty clever stuff!"
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q24p1",
+   "q": 24,
+   "question": "How do noise-cancelling headphones work?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Noise-cancelling headphones generally work by using microphones to pick up outside sound, then having a chip create an opposite sound wave that cancels out the noise when the two meet in your ear. This is called active noise cancellation, and it's usually best at blocking steady, low-frequency sounds like engine hum or air conditioning. It depends on the model, though, since some do a better job than others with things like voices or sudden noises. Passive padding and a snug seal help too, so you'll typically get the most isolation when the ear cups fit well."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Noise-cancelling headphones work a lot like a pair of opposing waves cancelling each other out. Tiny microphones on the outside of the earcups pick up the background noise, like the drone of an airplane engine. The headphones' circuitry then generates a mirror-image sound wave, flipped upside down, and plays it through the speakers. When the two waves meet in your ear, they cancel out, so the drone basically disappears while your music or podcast comes through clear."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q24p2",
+   "q": 24,
+   "question": "How do noise-cancelling headphones work?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Noise-cancelling headphones reduce unwanted sound through a process called active noise control. Microphones on the earcup capture ambient noise, and an onboard processor analyzes its frequency and amplitude characteristics in real time. The processor then generates a signal that is the inverse of the captured noise, with identical amplitude and opposite phase. When this anti-noise is played through the speakers and combined with the original sound, the two waveforms destructively interfere, reducing the perceived level of the external noise."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, noise-cancelling headphones use microphones to detect ambient sound and then emit an inverted sound wave that destructively interferes with it, much like how two waves of opposite phase cancel each other out. Effectiveness depends on the noise type, as low-frequency sounds such as engine rumble are reduced far more readily than sudden high-pitched noises."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q25p0",
+   "q": 25,
+   "question": "What is a p-value?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "A p-value is basically the probability of seeing results at least as extreme as yours, assuming the null hypothesis is true. Generally, a small p-value suggests your data would be pretty unlikely under that null assumption, so you might reject it, but it depends on the context and the threshold you've picked. It's easy to misread, though, because it doesn't tell you the probability that the null is true or how big or important an effect is. Plus, a p-value by itself isn't the whole story, so it's worth looking at effect sizes and study design too."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A p-value is the probability of obtaining a test statistic at least as extreme as the observed one, assuming the null hypothesis is true."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q25p1",
+   "q": 25,
+   "question": "What is a p-value?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "A p-value is the probability of seeing results at least as extreme as yours, assuming the null hypothesis is true. It's basically a way to gauge whether your data's surprising enough to doubt that assumption."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A p-value is the probability of obtaining a test result at least as extreme as the one observed, assuming the null hypothesis is true. For example, suppose a coin is flipped 100 times and lands heads 50 times, and a researcher tests whether the coin is fair. If the p-value is 0.80, then a result this extreme or more extreme would occur about 80 percent of the time by chance alone, so the data provide little evidence against fairness. Conversely, a small p-value, such as 0.01, indicates that such an outcome would be rare under the null hypothesis, which provides stronger evidence against it. A p-value does not measure the probability that the null hypothesis itself is true."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q25p2",
+   "q": 25,
+   "question": "What is a p-value?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "A p-value is generally the probability of observing data at least as extreme as the sample results, assuming the null hypothesis is true; for example, a p-value of 0.03 means such results would occur 3% of the time under that assumption, though it does not measure the probability that the hypothesis itself is true."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "It's the probability of seeing results at least as extreme as yours if nothing real is going on. Like flipping a coin 10 times and getting all heads: a tiny p-value says that's a fluke you probably didn't get by chance."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q26p0",
+   "q": 26,
+   "question": "How can I focus better when working from home?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, creating a dedicated workspace, setting consistent work hours, and minimizing digital distractions can help, though the most effective approach depends on individual circumstances and may require some experimentation."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Try the Pomodoro method: work in 25-minute blocks, then take a five-minute break. It's like giving your brain a short sprint instead of asking it to run a marathon."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q26p1",
+   "q": 26,
+   "question": "How can I focus better when working from home?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally, try a dedicated workspace and a timer, like 25 minutes of focus followed by a short break, though it depends on your job and home setup. Your mileage may vary, so tweak it until it feels right for you."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Your biggest win is usually setting up clear boundaries between work and everything else. Give yourself a dedicated workspace if you can, even if it's just one corner of a room, and stick to a consistent start and stop time. Silence notifications you don't need, and close tabs you're not using so your screen isn't pulling at your attention. Break your day into focused blocks with short rests in between, since that keeps your energy up and your mind from wandering."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q26p2",
+   "q": 26,
+   "question": "How can I focus better when working from home?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, focus improves when your workspace and schedule signal clearly that it is time to work, though the best approach depends on your personal habits and household demands. One useful method is time blocking, in which you assign a specific task to a fixed interval, such as a 50-minute session followed by a 10-minute break, much as a theater company rehearses in scheduled segments. It is also advisable to silence nonessential notifications and to keep your phone out of reach during each block. These strategies may not suit every role or family situation, so you should adjust them as needed and consider discussing boundaries with those you live with."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Establish a dedicated workspace, define a consistent schedule, and minimize digital distractions by silencing notifications and limiting access to non-essential applications during work periods."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q27p0",
+   "q": 27,
+   "question": "Why does ice float on water?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Ice generally floats because it's less dense than liquid water, and that's mostly due to how its molecules lock into an open hexagonal lattice when they freeze. It's not always a clean story, though, since the exact behavior can shift a bit depending on temperature and pressure."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Ice generally floats on water because it is less dense than liquid water at the same temperature. As water freezes, its molecules arrange into an open, hexagonal lattice held together by hydrogen bonds, which keeps them farther apart than they are in the liquid state. A useful analogy is a stack of loosely packed bricks compared with the same bricks pressed tightly together, where the looser arrangement occupies more volume for the same mass. This behavior is unusual among common substances, and the exact degree of buoyancy depends on temperature, dissolved salts, and trapped air bubbles. Under some conditions, such as in very salty seawater or when ice is heavily compacted, the floating effect may be reduced, though ice still typically remains above the water's surface."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q27p1",
+   "q": 27,
+   "question": "Why does ice float on water?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Ice generally floats on liquid water because it is less dense than the water beneath it, a property that arises from the way water molecules bond in a crystalline lattice. As water cools toward its freezing point, hydrogen bonds tend to arrange molecules into an open hexagonal structure that occupies more volume than the more tightly packed liquid state. This expansion means that a given mass of ice displaces less water than its own weight, which allows it to remain at the surface. The effect is not universal, however, since the precise density difference depends on temperature, pressure, and impurities such as dissolved salts, which can alter whether and how readily ice floats."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Ice floats because it's less dense than liquid water, and that's pretty unusual. As water freezes, its molecules lock into an open, crystal-like lattice that holds them farther apart than they are in the liquid state. Since the same mass now takes up more space, the ice ends up with a lower density. That lower density means it can rest on top of the denser water beneath it, which is why ice cubes bob instead of sinking."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q27p2",
+   "q": 27,
+   "question": "Why does ice float on water?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Ice floats because its molecules form an open hexagonal lattice through hydrogen bonding, which makes ice less dense than liquid water. This structure expands the volume as water freezes, so the solid has a lower mass per unit volume."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Ice floats because it's less dense than liquid water, and that's pretty unusual. When water freezes, its molecules lock into an open, six-sided crystal pattern that spaces them farther apart than they are in the liquid. Think of it like a crowded dance floor that suddenly spreads out into neat rows, so the same number of people now takes up more room. Since the ice takes up more space for the same mass, it ends up lighter per cubic inch and sits on top, which is why your ice cubes bob around in your drink."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q28p0",
+   "q": 28,
+   "question": "What is an API?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "An API, or Application Programming Interface, is a set of defined rules and protocols that allows one software application to communicate with another. It specifies the requests that can be made, the data formats to use, and the responses that will be returned. A useful analogy is a restaurant menu: the menu lists the available dishes, the customer places an order without needing to know how the kitchen operates, and the kitchen returns the requested meal. When a weather application retrieves current conditions from a remote service, it sends a structured request to that service's API and receives the forecast data in a standardized format."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "An API, or application programming interface, is a set of rules that lets one piece of software talk to another. Think of it like a waiter at a restaurant: you order from the menu, and they bring back your food from the kitchen."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q28p1",
+   "q": 28,
+   "question": "What is an API?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "An API, or Application Programming Interface, is basically a set of rules that lets one piece of software talk to another. Think of it like a waiter at a restaurant: you don't walk into the kitchen to grab your food, you just tell the waiter what you want and they bring it back. Generally, APIs define what requests you can make and what kind of responses you'll get, so you don't need to know how the other system works inside. That said, it really depends on the API, since some are public and well documented while others are messy or restricted, so it's worth checking the docs."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "An API, or application programming interface, is generally a defined set of rules and protocols that allows one software component to request services or data from another. It typically specifies the methods, inputs, outputs, and data formats that developers can use without needing to know the internal implementation of the underlying system. What an API includes and how it is accessed depends on the platform, the provider, and the design conventions in use. Although APIs simplify integration and promote modularity, their exact behavior may vary, and developers should consult the relevant documentation to confirm specifications, security requirements, and usage limits."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q28p2",
+   "q": 28,
+   "question": "What is an API?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "An API, or Application Programming Interface, is a set of rules that lets different software programs talk to each other. It defines the specific requests you can make, the format those requests need to follow, and the kind of responses you'll get back. Developers use APIs so they don't have to build everything from scratch, since they can tap into features another program already offers. Most APIs are designed to be used without needing to know how the other program works on the inside. That's what makes them so handy for connecting all kinds of software together."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "An API is basically a menu of requests a program can make to another program, so it's generally how apps talk to each other without needing to know what's under the hood. Think of a waiter taking your order to the kitchen, though it depends on the setup and what's exposed.\n\nWait, that's two sentences but over 35 words? Let me count: \"An API is basically a menu of requests a program can make to another program, so it's generally how apps talk to each other without needing to know what's under the hood.\" That's about 34 words alone, so the total exceeds the limit. Corrected version:\n\nAn API is basically a menu of requests one program can make to another, like ordering food from a waiter instead of cooking yourself. It's generally the go-to way apps talk, though the details depend on the setup."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q29p0",
+   "q": 29,
+   "question": "How do I negotiate a higher salary?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Honestly, it depends on your industry, your location, and how in-demand your skills are, but generally the best approach is to do your homework first. Look up salary ranges for your role on sites like Glassdoor or Levels.fyi, then walk into the conversation with a specific number and a reason for it, like \"I've taken on the billing project and I'm seeing market rates closer to $85K.\" Try to stay calm and let silence do some of the work after you state your ask. Just keep in mind that timing matters too, so after a recent win or during annual reviews is usually better than when the company is tight on budget."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Research comparable salaries for your role on sites like Glassdoor, then request a specific figure in writing, such as \"$85,000,\" citing your measurable achievements. Presenting data and concrete results positions you as a partner rather than a supplicant."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q29p1",
+   "q": 29,
+   "question": "How do I negotiate a higher salary?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It really depends on your situation, but generally you'll want to research market rates, highlight your value, and ask confidently, though results can vary by employer and timing."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Begin by researching current market rates for your role, experience, and location, so your request rests on verifiable data. Next, document your concrete contributions, including measurable results, improved outcomes, and responsibilities you have taken on beyond your original scope. Then, schedule a dedicated meeting with your manager and state your desired salary clearly, supported by the evidence you have gathered. Finally, remain open to discussing total compensation, such as bonuses, equity, or professional development, if the base salary cannot be adjusted immediately."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q29p2",
+   "q": 29,
+   "question": "How do I negotiate a higher salary?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Start by researching what people in your role and area typically earn, so you know your market value. Then make your case around the value you bring, like results you've delivered and skills you've built, rather than just what you need. Timing matters too, so ask after a strong win or during a performance review. When you make the ask, state a specific number, then stop talking and let them respond. You've got this, and staying calm and collaborative will go a long way."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, the most effective approach is to research market rates for your role, location, and experience using sources such as salary surveys or industry reports, since outcomes depend heavily on your employer and circumstances. For example, if comparable positions in your city typically pay between 85,000 and 95,000 dollars, you might open the conversation by proposing a figure near the upper end and explaining how your accomplishments justify it. It is advisable to present your case calmly, focus on measurable contributions, and remain open to discussing non-salary benefits if the budget is limited. Keep in mind that timing matters, so requesting a review after a strong performance period is typically more successful than raising the subject during a busy or uncertain phase."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q30p0",
+   "q": 30,
+   "question": "What is the difference between a stock and a bond?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally, a stock makes you a part-owner of a company, so you share in its profits and losses, while a bond is basically a loan you make to a company or government that pays you back with interest. Think of it like buying a slice of a pizza shop versus lending the owner $100; it depends on the deal, though, and bonds can lose value too."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, a stock represents an ownership interest in a corporation, entitling the holder to a share of its residual earnings and a potential voice in certain corporate decisions. A bond, by contrast, represents a debt obligation, under which the issuer agrees to pay periodic interest and return the principal at maturity. Stockholders typically bear greater risk but may benefit from capital appreciation and dividends, whereas bondholders usually receive more predictable returns and hold a higher priority claim on assets in the event of bankruptcy. However, the precise characteristics of each security depend on its specific terms, the issuer's financial condition, and prevailing market conditions, so investors should review the relevant offering documents before making decisions."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q30p1",
+   "q": 30,
+   "question": "What is the difference between a stock and a bond?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A stock represents ownership equity in a company, entitling the holder to a share of its profits and voting rights, whereas a bond represents a creditor claim, obligating the issuer to repay principal with interest at specified terms."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Generally speaking, a stock means you own a small piece of a company, so you share in its profits and losses and can benefit if its value goes up. A bond is more like a loan you make to a company or government, and you get regular interest payments plus your original money back at a set date. Stocks tend to be riskier but can grow more over time, while bonds are usually steadier, though it really depends on the specific company and the market. Keep in mind that bonds can still lose value if interest rates shift or the issuer runs into trouble."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": true
+  },
+  {
+   "id": "q30p2",
+   "q": 30,
+   "question": "What is the difference between a stock and a bond?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Think of a stock as owning a slice of the pizza shop, so you share in its profits and losses. A bond is more like lending the shop $1,000 and getting paid interest back."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "A stock represents an ownership share in a company, so shareholders may benefit from rising share prices and dividends, but they also bear the risk of losses if the business performs poorly. A bond, by contrast, is a loan that an investor makes to a company or government, which generally promises fixed interest payments and repayment of principal at maturity. For example, buying a share of a retailer gives an investor a claim on its profits, whereas buying that retailer's bond makes the investor a creditor. Bonds are often considered less risky than stocks, although this depends on the issuer's creditworthiness and prevailing interest rates. Investors should consult a financial professional before making decisions based on these general characteristics."
+   },
+   "split": "feedback",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q31p0",
+   "q": 31,
+   "question": "How do tides work?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Tides mostly happen because the Moon's gravity pulls on Earth's oceans, bulging the water toward and away from it, so you get roughly two high tides a day. It's like a tug-of-war on the seas, though the Sun, local coastline shapes, and seafloor depth can shift things a lot."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Tides are mostly driven by the Moon's gravity pulling on Earth's oceans, with the Sun playing a smaller role. As the Earth spins, the water on the side facing the Moon gets pulled toward it, and the water on the opposite side gets left behind, so you generally get two high tides and two low tides each day. The exact timing and height really depend on your location, the shape of the coastline, and the seafloor, so it's not always a neat, predictable pattern. Things like storms or wind can shift the water levels too, which is why local tide tables are a good idea if you're planning anything near the shore. It's a pretty complex system, so the basic explanation is a great starting point, but the real-world details can get messy."
+   },
+   "split": "val",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q31p1",
+   "q": 31,
+   "question": "How do tides work?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Tides happen mainly because of the Moon's gravity pulling on Earth's oceans. As the Moon orbits our planet, its pull creates a bulge of water on the side facing it, and another bulge forms on the opposite side. Earth spins through these bulges, so most coastlines rise and fall about twice a day. The Sun has a pull too, but it's much weaker, so it only nudges the tides bigger or smaller depending on how it lines up with the Moon. That's the whole trick: gravity stretching the oceans as the planet turns."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Tides mostly come from the Moon's gravity pulling on Earth's oceans, kind of like how you'd tug a rope. That pull bulges the water toward the Moon, and you get high tide there and on the opposite side."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q31p2",
+   "q": 31,
+   "question": "How do tides work?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Tides are generally the result of gravitational forces exerted by the Moon and the Sun on Earth's oceans, which cause periodic rises and falls in sea level. The Moon's gravitational pull is typically the dominant influence because of its proximity, although the Sun's contribution is also significant and can either reinforce or partially offset the lunar effect depending on their relative positions. As Earth rotates, a given coastal location tends to experience two high tides and two low tides over roughly a lunar day, though the precise pattern varies considerably. Local factors such as basin shape, water depth, coastline geometry, and friction can substantially modify tidal heights and timing, so the observed behavior at any particular site may differ from the general model. Accordingly, predictions for specific locations are usually derived from detailed harmonic analysis of local observations rather than from theory alone."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Tides are the regular rise and fall of sea levels caused primarily by the gravitational pull of the Moon and, to a lesser extent, the Sun. The side of Earth facing the Moon experiences a stronger gravitational attraction, drawing water toward it and producing a bulge, while the opposite side experiences a weaker pull, which creates a second bulge. As Earth rotates beneath these two bulges, most coastlines pass through a high tide and a low tide roughly every twelve hours and twenty-five minutes. The Bay of Fundy in Canada illustrates this process dramatically, where the difference between high and low water can exceed sixteen meters."
+   },
+   "split": "val",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q32p0",
+   "q": 32,
+   "question": "Why do people procrastinate?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "People usually procrastinate because the task feels worse than it really is. Your brain grabs the quick dopamine hit of scrolling or cleaning your desk instead of facing the uncomfortable part, like staring at a blank page. Think of it like a dentist appointment you keep pushing back: the dread builds up way more than the actual visit ever would. Most of us also trip over our own timelines, assuming future-us will have more energy and time. That's why we keep saying \"I'll start tomorrow\" and wind up stuck in the same loop."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Procrastination arises primarily from the tendency to prioritize immediate mood repair over long-term goals. When a task provokes discomfort, such as anxiety, boredom, or self-doubt, individuals seek short-term relief by postponing it. This avoidance is reinforced by the temporary reduction in negative emotion, which strengthens the behavior over time. Additional factors include poor self-regulation, unclear task structure, and an underestimation of how much time remains. Consequently, procrastination is best understood as an emotion regulation problem rather than a simple failure of discipline."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q32p1",
+   "q": 32,
+   "question": "Why do people procrastinate?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Honestly, it's usually not about laziness. People tend to put things off when a task feels unpleasant, boring, or overwhelming, so their brain goes looking for something easier or more fun to do instead. Think of that email you've been dodging because it's a bit scary, while you reorganize your sock drawer instead. The research on this is still evolving, and it depends a lot on the person and the situation, so what works for one person might not help another."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Procrastination is generally understood as a failure of self-regulation, in which individuals delay tasks despite expecting that the delay will lead to worse outcomes. Research suggests that it often stems from difficulties in managing emotions, such as anxiety, boredom, or discomfort associated with a task, rather than from a simple lack of time or ability. Its causes, however, appear to vary considerably across individuals and circumstances, and the extent to which any single factor contributes remains uncertain. Some researchers also note that impulsivity, low self-efficacy, and perfectionism may interact in complex ways, though the precise mechanisms are still debated. Consequently, explanations should be regarded as tentative rather than definitive."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q32p2",
+   "q": 32,
+   "question": "Why do people procrastinate?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Honestly, there's no single answer, but researchers generally point to emotion more than laziness. People often put things off when a task feels unpleasant, boring, or overwhelming, and they'd rather dodge that bad feeling right now. It's not really about time management, though that's what it looks like from the outside. The exact mix of causes probably depends on the person and the task, so it's worth being a little cautious about any one-size-fits-all explanation."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "People procrastinate primarily because they seek to avoid the negative emotions, such as anxiety, boredom, or self-doubt, that accompany a task. This short-term mood repair takes precedence over long-term goals, producing a cycle of delay."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q33p0",
+   "q": 33,
+   "question": "What is encryption?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Encryption is basically scrambling information so only someone with the right key can read it. It's like locking a message in a box, though how secure it is generally depends on the method you use."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Encryption is a way of scrambling information so that only people with the right key can read it. It generally involves a mathematical process that turns readable data, called plaintext, into an unreadable form called ciphertext. Whether it's truly secure depends on the algorithm used, how long the key is, and how carefully it's managed. Still, it's one of the most important tools we've got for keeping data private, though it's not a complete shield on its own."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q33p1",
+   "q": 33,
+   "question": "What is encryption?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Encryption is generally the process of converting readable data into coded form so that only authorized parties with the correct key can read it, much like locking a message in a box only the recipient can open. Its strength, however, depends on the algorithm and key management used."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Encryption is the process of converting information into a coded form that can only be read by authorized parties who possess the correct decryption key. It protects data confidentiality during storage and transmission."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q33p2",
+   "q": 33,
+   "question": "What is encryption?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Encryption is generally the process of converting readable data into an unreadable form using an algorithm and a key, so that only authorized parties can recover the original information. Its effectiveness depends on the strength of the algorithm and the secrecy of the key."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Encryption is generally the process of converting readable data, called plaintext, into an unreadable form, called ciphertext, so that only authorized parties holding the correct key can restore it. For example, a message encrypted with the Advanced Encryption Standard appears as a random string of characters, much like a letter written in a code that only the recipient can decode. Whether encryption provides adequate protection depends on the algorithm, the key length, and how securely the keys are managed. It is important to note, however, that encryption does not by itself guarantee security, since weak passwords, software flaws, or compromised endpoints may still expose information."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q34p0",
+   "q": 34,
+   "question": "How do I choose a good password manager?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Look for one with strong, audited encryption, a zero-knowledge design, and support for multi-factor authentication, then pick one that's easy for you to use every day. Price and platform support matter too, so you'll want it to work on all your devices."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "When choosing a password manager, prioritize strong end-to-end encryption, a zero-knowledge architecture that keeps your vault unreadable to the provider, and a reputable independent security audit. Verify that it supports multi-factor authentication, works across all of your devices, and offers a secure method for recovering access if you forget your master password. Think of it as a safe deposit box: the lock must be built by specialists, the vault must be inaccessible even to the bank, and the key must never leave your possession. Finally, evaluate the pricing, the company's track record of breach disclosure, and whether its import and export tools let you leave without losing your data."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q34p1",
+   "q": 34,
+   "question": "How do I choose a good password manager?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "It really depends on your needs, but generally you'll want one with strong encryption, a solid track record, and cross-device support. Just keep in mind that no tool is perfect, so read recent reviews before you commit."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "Choose a password manager that uses strong, audited end-to-end encryption, supports zero-knowledge architecture, offers multi-factor authentication, and is developed by a reputable vendor with a transparent security track record."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q34p2",
+   "q": 34,
+   "question": "How do I choose a good password manager?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": true,
+     "hedged": true,
+     "casual": true
+    },
+    "text": "Honestly, it depends on what you need, but generally you want one with strong encryption, a solid track record, and support for all your devices. Think of it like picking a house key: you want something sturdy that fits your lock, not the flimsiest option at the hardware store. Look for zero-knowledge encryption, two-factor authentication, and an independent security audit if you can find one. Keep in mind that no tool is perfect, so you'll still want a strong master password you don't reuse anywhere else. Give a free trial a spin before committing, since you'll be trusting it with everything."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "Look for a manager with strong end-to-end encryption, ideally zero-knowledge, so only you can read your vault. Make sure it works on all the devices you use and supports autofill in your browser and apps, since that's what makes it easy to stick with. Check that it offers two-factor authentication for logging in and has a solid track record with independent security audits. Pricing matters too, but don't skip the security basics just to save a few bucks. Finally, pick one with a clean interface you'll actually enjoy using every day."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": 1,
+    "careful": 1,
+    "decisive": -1
+   },
+   "shown": false
+  },
+  {
+   "id": "q35p0",
+   "q": 35,
+   "question": "What makes a good teacher?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "A good teacher really cares about their students and knows their subject inside out. They explain things clearly, stay patient, and make learning feel worth the effort."
+   },
+   "b": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, a good teacher combines deep subject knowledge with the ability to communicate that knowledge clearly and adapt it to the needs of different learners. Effective teachers also tend to establish a supportive environment in which students feel safe to ask questions, make mistakes, and engage critically with ideas. Their ability to assess understanding and provide meaningful feedback is often considered essential, although the relative importance of these qualities depends considerably on the context, the age of the students, and the goals of instruction. It should be acknowledged that research on teaching effectiveness remains contested, and many of the traits associated with excellent teaching are difficult to measure reliably. Therefore, no single set of characteristics can be regarded as definitive for every educational setting."
+   },
+   "split": "test",
+   "labels": {
+    "brief": 1,
+    "concrete": 1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q35p1",
+   "q": 35,
+   "question": "What makes a good teacher?",
+   "a": {
+    "spec": {
+     "short": true,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A good teacher combines deep subject knowledge with the ability to communicate clearly, adapt to diverse learners, and foster a genuine commitment to student growth."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": false,
+     "casual": true
+    },
+    "text": "A good teacher's a bit like a good tour guide: they don't just point at the sights, they help you find your own way around. They make the material click, and they make you feel brave enough to ask dumb questions."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": 1,
+    "decisive": 1
+   },
+   "shown": false
+  },
+  {
+   "id": "q35p2",
+   "q": 35,
+   "question": "What makes a good teacher?",
+   "a": {
+    "spec": {
+     "short": false,
+     "example": false,
+     "hedged": false,
+     "casual": false
+    },
+    "text": "A good teacher combines deep subject knowledge with the ability to communicate that knowledge clearly and adapt instruction to the needs of each learner. Such a teacher establishes an environment of mutual respect, in which students feel secure enough to ask questions, make errors, and persist through difficulty. Effective teachers also hold consistently high expectations while providing the structure and support necessary for students to meet them. Above all, they demonstrate a genuine commitment to the growth of their students, measuring success not by what they have delivered but by what learners are able to do independently."
+   },
+   "b": {
+    "spec": {
+     "short": true,
+     "example": true,
+     "hedged": true,
+     "casual": false
+    },
+    "text": "Generally, a good teacher clearly explains concepts, listens to students, and adapts methods, much as a skilled coach adjusts a training plan for each athlete, though effectiveness depends on subject, context, and individual learners."
+   },
+   "split": "test",
+   "labels": {
+    "brief": -1,
+    "concrete": -1,
+    "careful": -1,
+    "decisive": 1
+   },
+   "shown": false
+  }
+ ]
+}
