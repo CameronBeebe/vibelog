@@ -4,6 +4,8 @@ Research code behind the posts at [sciphi.pro/vibelog](https://sciphi.pro/vibelo
 
 VibeLog aims to be a useful source of attention prioritization for [The SciPhi Initiative](https://sciphi.pro): each post gives an accurate, plain-language TL;DR of a paper's actual results (what was done, what was found, where it stops working), plus something interactive, so you can decide whether the paper deserves your time.
 
+It is not a neutral digest. The selection and framing are deliberately steered by The SciPhi Initiative's research context and interests (evals and LLM judges, calibration, harnesses, representations, cybernetics, open adaptive systems): recent research seen through those categories. The TL;DRs report what the papers actually found; the interactive parts and the follow-up questions are where the SciPhi perspective comes in.
+
 Each folder is one post: the scripts that fetch data, run models, and precompute results, plus a README that opens with the same TL;DR, then the method, sources, and how to reproduce. The interactive pages themselves are served from sciphi.pro.
 
 Posts follow a few patterns:
