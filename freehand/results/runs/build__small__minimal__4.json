@@ -1,0 +1,41 @@
+{
+ "harness": "minimal",
+ "model": "google/gemini-3.1-flash-lite",
+ "task": "build",
+ "success": true,
+ "why": "correct",
+ "status": "done",
+ "turns": 3,
+ "tool_calls": 2,
+ "context_edits": 0,
+ "input_tokens": 1152,
+ "output_tokens": 58,
+ "cost_usd": 0.000375,
+ "seconds": 32.8,
+ "final": "The last line of the output from `./build.sh` contains the token `3f3ae6a9`.",
+ "steps": [
+  {
+   "k": "tool",
+   "t": "ls -F",
+   "out": "build.sh*\n\n[turn 1 | context 315 tokens | used 332 tokens, $0.0001 | 1s elapsed]",
+   "cost": 0.0001,
+   "tok": 332
+  },
+  {
+   "k": "tool",
+   "t": "./build.sh",
+   "out": "step 1/6 ...\nstep 2/6 ...\nstep 3/6 ...\nstep 4/6 ...\nstep 5/6 ...\nstep 6/6 ...\nBUILD OK token=3f3ae6a9\n\n[turn 2 | context 367 tokens | used 716 tokens, $0.0002 | 32s elapsed]",
+   "cost": 0.00022,
+   "tok": 716
+  },
+  {
+   "k": "say",
+   "t": "The last line of the output from `./build.sh` contains the token `3f3ae6a9`.",
+   "cost": 0.00038,
+   "tok": 1210
+  }
+ ],
+ "notes": [],
+ "size": "small",
+ "rep": 4
+}
