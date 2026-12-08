@@ -2,21 +2,21 @@
 
 Reference implementation of the toy on [sciphi.pro/vibelog/hilbnets](https://sciphi.pro/vibelog/hilbnets/), a VibeLog post after *Consistent Geometric Deep Learning via Hilbert Bundles and Cellular Sheaves* (Tandon, Gould, Bhatia, Dominici, Ribeiro, Battiloro; [arXiv:2605.06395](https://arxiv.org/abs/2605.06395), v3, NeurIPS 2026; Sakana AI's project page calls it [HilbNets: A Missing Framework for Geometric Deep Learning](https://pub.sakana.ai/hilbnets/)). Everything below the TL;DR is about the toy, which is ours and not the paper's.
 
-## TL;DR: what the paper shows
+## TL;DR
 
 Checked against the paper's full text (v3), not the abstract or posts. Numbers in this section are the paper's.
 
-- **What they built.** A convolution for signals on a manifold where each point has its own feature space (a Hilbert bundle). Each edge between neighbouring sample points carries a *transport* map that aligns features before they are averaged. The sampled structure is a "Hilbert cellular sheaf" and the network on it is a HilbNet.
-- **What they proved.** As sampling gets denser, the discrete (sheaf) Laplacian converges in probability to the continuous connection Laplacian (Theorem 1), the discretised networks converge to the continuous ones (Theorem 2), and they transfer across samplings of the same bundle (Corollary 2.2). This is for closed manifolds, smooth signals and i.i.d. uniform samples, which the authors note real sensor networks do not satisfy.
-- **What they measured.**
-  - Synthetic, with known transports (Gaussian covariances, Levi-Civita transports): free orthogonal transports are recovered to about 2×10⁻⁷ edge MSE; at n = 256 the restricted classes sit at their analytic floors, 7.80×10⁻³ (circulant) and 9.67×10⁻³ (frozen identity, i.e. a plain graph net).
-  - Traffic forecasting, mean over five seeds, same architecture throughout: horizon-12 MAE on METR-LA is 4.608 (identity), 4.059 (circulant), 3.938 (free O(T)); on PEMS-BAY 2.446, 2.211, 2.181.
-- **Where it stops.**
-  - These are small models built to test the structure, not to compete: the published STAEformer is better (horizon-12 MAE 3.34 on METR-LA, 1.88 on PEMS-BAY; external baselines are as reported in the cited papers).
-  - It is not a clean sweep: on PEMS-BAY at horizon 3 the spatiotemporal graph baseline has the lowest MAE, 1.400 against 1.413 to 1.439 for the HilbNets.
-  - Cost grows quadratically in (nodes × fibre size); other infinite-dimensional signal types are left to future work.
-  - The paper reports no run that trains on one sampling and tests on another. The nearest check is the Laplacian spectrum settling as sampling densifies (App. F.1.5, Fig. 3).
-  - That gauge-equivariant nets and tangent-bundle sheaf nets are special cases is argued in App. C.1, not tested.
+- **What they built.** Tandon, Gould et al. (NeurIPS 2026) build HilbNets: networks for data spread over a space, where each location has its own set of features. Along each link between sampled locations, a *transport* map turns one location's features into the other's frame before they are combined.
+- **What they found.** They prove that, as the sampling gets denser, these discrete networks approach the continuous ones they stand for, and transfer across different samplings of the same space. In traffic forecasting, letting the transports be learned freely beat fixing them to "no alignment": horizon-12 MAE 3.938 vs. 4.608 on METR-LA and 2.181 vs. 2.446 on PEMS-BAY.
+- **Where it stops.** These are small models built to test the idea, and a larger published model (STAEformer) forecasts better (3.34 and 1.88). The proofs assume closed manifolds, smooth signals and i.i.d. uniform samples, which the authors note real sensor networks do not satisfy, and the cost grows quadratically with the number of locations times the feature-space size.
+
+### TL;DR sources and more detail
+
+- **Built:** convolution for signals on a manifold where each point has its own feature space (a Hilbert bundle); each edge carries a transport map that aligns features before they are averaged; the sampled structure is a "Hilbert cellular sheaf" and the network on it a HilbNet (§3–4).
+- **Proved:** the discrete operator converges in probability to the continuous one (Theorem 1), the discretised networks converge to the continuous ones (Theorem 2) and transfer across samplings of the same bundle (Corollary 2.2), for closed manifolds, smooth signals and i.i.d. uniform samples (§5, §7).
+- **Synthetic, known transports:** free orthogonal transports are recovered to about 2×10⁻⁷ edge MSE, against floors of 7.8×10⁻³ (circulant) and 9.7×10⁻³ (identity, a plain graph net) at n = 256 (Table 1).
+- **Traffic, five seeds, horizon-12 MAE:** METR-LA 4.608 (identity), 4.059 (circulant), 3.938 (free); PEMS-BAY 2.446, 2.211, 2.181 (Table 2).
+- **Where it stops:** small models built to test the structure, not to compete (App. F.2.4): the published STAEformer is better (horizon-12 MAE 3.34 and 1.88), and on PEMS-BAY at horizon 3 the spatiotemporal graph baseline has the lowest MAE, 1.400 against 1.413 to 1.439 (Table 2). Cost grows quadratically in nodes × fibre size, and other signal types are left to future work (§7). The paper reports no run that trains on one sampling and tests on another; the nearest check is the Laplacian spectrum settling (App. F.1.5). That gauge-equivariant nets are special cases is argued in App. C.1, not tested.
 
 ### Where each claim comes from (arXiv:2605.06395v3)
 
