@@ -34,17 +34,17 @@ Readouts: which of the six facts are still in context, whether the answer is rea
 
 ### Assumptions (all toy choices unless marked “paper”)
 
-1. The trace, event sizes and relevance labels are made up. Relevance is given to the toy’s model exactly, turning compaction into oracle selection; in NOOA the real cybernetic regulation problem is estimating under uncertainty which past observations still carry requisite variety for future disturbances (where the paper’s "context anxiety" reads as premature variety destruction).
+1. The trace, event sizes and relevance labels are made up. Relevance is given to the toy’s model exactly, turning compaction into oracle selection; real models have to estimate it, and the paper shows they differ a lot in how they compact. (Our reading: in NOOA this looks like a cybernetic regulation problem — estimating under uncertainty which past observations still carry requisite variety for future disturbances, with the paper’s "context anxiety" reading as premature variety destruction.)
 2. The harness summary is 5% of what it replaces, at least 120 tokens, and keeps **no** facts (a deliberately blunt “blind summary”). Real summaries keep some.
 3. Gist summaries of single events are 120 tokens and keep no facts. Fact notes are 40 tokens and keep the fact.
 4. Thresholds 80% (harness) and 85% (model), “keep the 10 most recent events”, and the oldest-first fallback: paper §3.
 5. Prefill accounting: every new tool output (and the first task prompt) is prefilled once under both caching schemes. After an edit, standard prefix caching recomputes from the first changed token to the end of the context, i.e. the replacement plus the unchanged suffix (paper Figure 12); suffix KV reuse recomputes only the replacement. Positions are treated simply: any edit is assumed to move later tokens.
-6. Edits are counted one event at a time for the model-driven policy, so it makes more, smaller edits than a model that collapses a range in one call.
+6. Edits are counted one event at a time for the model-driven policy, so it makes more, smaller edits than a model that collapses a range in one call. For the harness, consecutive hard-limit drops within one turn are batched into 1 edit, while a turn that runs a summary and then also hits the hard-limit drop still counts as 2 edits.
 
 ### Known toy quirks
 
 - Because the harness always keeps the 10 newest events, a larger budget can delay its one compaction until late in the task, when older facts are no longer among the newest 10. The harness’s kept facts therefore do not always rise with the budget (5 of 6 at 15K, 3 of 6 at 20K).
-- At budgets of 9K and below (including the 8K default), 10 verbatim events already exceed the budget, so the harness never triggers summarization before the 10 newest events — every edit is a hard-limit oldest-first drop (`replacement = 0`, so suffix KV reuse adds 0 tokens on top of the 16,300 appended tokens).
+- At budgets of 9K and below (including the 8K default), 11 verbatim events (the minimum before the harness summarizes) always exceed the budget, so the harness never triggers summarization before the 10 newest events — every edit is a hard-limit oldest-first drop (`replacement = 0`, so suffix KV reuse adds 0 tokens on top of the 16,300 appended tokens).
 - The toy’s prefill savings from suffix KV reuse (often 30–80%) are much larger than the paper’s 4–15%. The toy counts a small trace with many front-of-context edits, and treats the whole suffix as reusable. Do not compare the two.
 
 ## Files

@@ -66,10 +66,10 @@ def test_default_state_matches_the_page():
 
 def test_per_node_alignment_wraps_large_transport_errors():
     # Geodesic angle error on S^1 must stay within [0, 180] degrees even for large per-hop errors.
-    a = toy.alignment(s=1.0, err=90.0)
+    # At err=180, unwrapped gives ~184.5 deg (over 180); wrapped gives ~82.3 deg.
+    a = toy.alignment(s=1.0, err=180.0)
     assert 0.0 <= a["per_node_deg"] <= 180.0
-    a60 = toy.alignment(s=1.0, err=60.0)
-    assert a60["per_node_deg"] < 60.5  # unwrapped sum gives ~61.51 deg; wrapped is ~59.91 deg
+    assert abs(a["per_node_deg"] - 82.319641) < 1e-3
 
 
 if __name__ == "__main__":
