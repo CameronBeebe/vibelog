@@ -7,7 +7,7 @@ The pooled vector is the mean, over all real (unpadded) weight tokens, of the en
 the same pooling as the theta-embeddings dataset (see the Theta repo's notebooks/embed.ipynb).
 Writes OUT_DIR/landmarks-<backbone>.json and skips keys already in it.
 """
-import sys, time, json, gc, torch, numpy as np
+import os, sys, time, json, gc, torch, numpy as np
 from torch import nn
 from safetensors.torch import load_file
 from huggingface_hub import hf_hub_download
@@ -35,7 +35,8 @@ def load_sd(key):
     if key == 'resnet18_cifar10_zoo':
         from datasets import load_dataset
         rows = load_dataset(repo, split='test')
-        row = next(r for r in rows if r['model'] == 'model_00' and r['epoch'] == max(x['epoch'] for x in rows if x['model'] == 'model_00'))
+        model0 = [r for r in rows if r['model'] == 'model_00']
+        row = max(model0, key=lambda r: r['epoch'])
         fn = row['checkpoint']
     p = hf_hub_download(repo, fn, repo_type=rt)
     sd = load_file(p)
@@ -52,9 +53,13 @@ def pooled(pipe, sd, batch_size=8):
 if __name__ == '__main__':
     backbone, keys = sys.argv[1], sys.argv[2].split(',')
     out_dir = sys.argv[3] if len(sys.argv) > 3 else 'work'
+    os.makedirs(out_dir, exist_ok=True)
     out = f'{out_dir}/landmarks-{backbone}.json'
-    try: res = json.load(open(out))
-    except FileNotFoundError: res = {}
+    try:
+        with open(out) as fh:
+            res = json.load(fh)
+    except FileNotFoundError:
+        res = {}
     pipe = WeightSpacePipeline.from_pretrained(f'weightspacelabs/{backbone}').to('cpu')
     stub = nn.Module(); stub.output_layer = pipe.model.autoencoder.encoder.output_layer
     pipe.model.autoencoder.decoder = stub; gc.collect()  # encoder only, frees memory
@@ -69,4 +74,5 @@ if __name__ == '__main__':
             print(backbone, key, n, 'tokens', res[key]['seconds'], 's', flush=True)
         except Exception as e:
             print(backbone, key, 'FAILED', type(e).__name__, str(e)[:200], flush=True)
-        json.dump(res, open(out, 'w'))
+        with open(out, 'w') as fh:
+            json.dump(res, fh)

@@ -44,8 +44,16 @@ test('default view (8K, end of task): harness keeps 3 of 6 facts, model keeps 6 
   assert.equal(m.inContext, 6);
   assert.equal(h.answerReachable, false);
   assert.equal(m.answerReachable, true);
-  assert.deepEqual(h.prefill, { prefixCache: 80500, suffixReuse: 16300 });
+  assert.deepEqual(h.prefill, { prefixCache: 64500, suffixReuse: 16300 });
   assert.deepEqual(m.prefill, { prefixCache: 53780, suffixReuse: 17580 });
+});
+
+test('harness multi-drop fallback in one step charges prefix-cache recompute once', () => {
+  // At 8K, step 12 drops e4 and e5 together (used goes from 9,500 to 7,700 -> surviving suffix 7,200).
+  const before = simulate(8000, 'harness', 11);
+  const after = simulate(8000, 'harness', 12);
+  assert.equal(after.edits - before.edits, 1);
+  assert.equal(after.prefill.prefixCache - before.prefill.prefixCache, EVENTS[11].tokens + (after.used - TASK_TOKENS));
 });
 
 test('model-driven never loses a needed fact in the slider range', () => {

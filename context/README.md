@@ -44,6 +44,7 @@ Readouts: which of the six facts are still in context, whether the answer is rea
 ### Known toy quirks
 
 - Because the harness always keeps the 10 newest events, a larger budget can delay its one compaction until late in the task, when older facts are no longer among the newest 10. The harness’s kept facts therefore do not always rise with the budget (5 of 6 at 15K, 3 of 6 at 20K).
+- At budgets of 9K and below (including the 8K default), 10 verbatim events already exceed the budget, so the harness never triggers summarization before the 10 newest events — every edit is a hard-limit oldest-first drop (`replacement = 0`, so suffix KV reuse adds 0 tokens on top of the 16,300 appended tokens).
 - The toy’s prefill savings from suffix KV reuse (often 30–80%) are much larger than the paper’s 4–15%. The toy counts a small trace with many front-of-context edits, and treats the whole suffix as reusable. Do not compare the two.
 
 ## Files
@@ -66,7 +67,7 @@ Example (toy numbers):
 
 ```
 budget  policy   facts F1..F6          in ctx  edits  prefill prefix-cache  prefill suffix-reuse  saved
-8K      harness  LOST LOST LOST in  in  in  3/6     9      80500                 16300                 79.8%
+8K      harness  LOST LOST LOST in  in  in  3/6     7      64500                 16300                 74.7%
 8K      model    in  in  in  in  in  in  6/6     12     53780                 17580                 67.3%
 ```
 

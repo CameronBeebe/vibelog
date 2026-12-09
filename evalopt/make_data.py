@@ -55,6 +55,8 @@ def main():
             ps = [(specs[0], specs[1]), (specs[2], specs[3]), (specs[4], specs[5])]
             if all(sum(a[k] != b[k] for k in ATTRS) >= 2 for a, b in ps):
                 break
+        else:
+            raise RuntimeError(f"failed to sample 3 disjoint pairs differing in >= 2 attributes for q{qi}")
         for j, (a, b) in enumerate(ps):
             pairs.append({"id": f"q{qi}p{j}", "q": qi, "question": q, "a": {"spec": a}, "b": {"spec": b}})
             jobs += [(q, a), (q, b)]
@@ -87,7 +89,8 @@ def main():
         p["shown"] = p["id"] in shown
     out = {"tastes": TASTES, "attrs": ATTRS, "noise_sd": NOISE_SD, "min_hamming_shown": best[0], "pairs": pairs}
     os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
-    json.dump(out, open(os.path.join(HERE, "data", "pairs.json"), "w"), indent=1)
+    with open(os.path.join(HERE, "data", "pairs.json"), "w") as fh:
+        json.dump(out, fh, indent=1)
     print("pairs", len(pairs), {s: sum(p["split"] == s for p in pairs) for s in ("feedback", "val", "test")},
           "min hamming among tastes on the 6 shown:", best[0], "llm calls", STATS["llm_calls"], "cost", round(STATS["llm_cost_usd"], 4))
 

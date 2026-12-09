@@ -23,7 +23,8 @@ def tidy(t):
     k = max(t.rfind(". "), t.rfind("? "), t.rfind("! "))
     if k > 40:
         return t[:k + 1]
-    return t[:t.rfind(" ")].rstrip(",;:") + "…"
+    sp = t.rfind(" ")
+    return (t[:sp].rstrip(",;:") + "…") if sp > 0 else t
 
 
 def final_step(run):

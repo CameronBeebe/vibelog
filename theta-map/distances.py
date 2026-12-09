@@ -3,7 +3,7 @@ import numpy as np
 
 
 def label_distances(lat, labels):
-    """lat: {size: (N, d) vectors}; labels: list of per-point label arrays (one per bucket order).
+    """lat: {size: (N, d) vectors}; labels: {mode: {'names': [...], 'codes': (N,) int array}}.
 
     Returns, per label set, per size, a symmetric matrix M where
       M[i, j] = mean over pairs (a in i, b in j) of (1 - cosine(a, b))   for i != j
@@ -16,7 +16,8 @@ def label_distances(lat, labels):
         per_size = {}
         for size, x in lat.items():
             x = np.asarray(x, dtype=np.float64)
-            x = x / np.linalg.norm(x, axis=1, keepdims=True)
+            norms = np.linalg.norm(x, axis=1, keepdims=True)
+            x = x / np.maximum(norms, 1e-12)
             S = np.stack([x[lab['codes'] == k].sum(0) for k in range(len(names))])
             c = np.array([(lab['codes'] == k).sum() for k in range(len(names))], dtype=np.float64)
             G = S @ S.T

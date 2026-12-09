@@ -76,18 +76,21 @@ class VerifierTests(unittest.TestCase):
 
 class SandboxTests(unittest.TestCase):
     def test_commands_get_a_clean_environment_and_no_network(self):
-        os.environ["OPENROUTER_API_KEY"] = "sk-test-not-a-real-key"
+        os.environ["OPENROUTER_API_KEY"] = "sk-test-secret"
         try:
             with tempfile.TemporaryDirectory() as d:
                 sb = harness.Sandbox(Path(d))
+                has_bwrap = sb.pid is not None
                 try:
-                    out, timed_out = sb.run("env; echo net=$(curl -s -m 2 https://example.com | wc -c)", 20)
+                    cmd = "env; echo net=$(curl -s -m 2 https://example.com | wc -c)" if has_bwrap else "env"
+                    out, timed_out = sb.run(cmd, 20)
                 finally:
                     sb.close()
             self.assertFalse(timed_out)
             self.assertNotIn("sk-test", out)
             self.assertNotIn("OPENROUTER", out)
-            self.assertIn("net=0", out)
+            if has_bwrap:
+                self.assertIn("net=0", out)
         finally:
             del os.environ["OPENROUTER_API_KEY"]
 
@@ -148,7 +151,10 @@ class LoopTests(unittest.TestCase):
             seen.setdefault("calls", []).append(json.dumps(items))
             n = len(seen["calls"])
             if n == 1:
-                cmd = ("python3 - <<'EOF'\nimport json\np='/session/transcript.json'\nd=json.load(open(p))\n"
+                sys_prompt = items[0]["content"]
+                marker = "Your editable context is stored in "
+                tpath = sys_prompt.split(marker, 1)[1].split(". ", 1)[0]
+                cmd = (f"python3 - <<'EOF'\nimport json\np={tpath!r}\nd=json.load(open(p))\n"
                        "d['items']=[{'role':'user','content':'SHORTENED HISTORY'}]\njson.dump(d,open(p,'w'))\nEOF")
                 m = {"role": "assistant", "content": None, "tool_calls": [tool_call("bash", command=cmd)]}
             else:
@@ -159,6 +165,26 @@ class LoopTests(unittest.TestCase):
         self.assertEqual(r["context_edits"], 1)
         self.assertIn("SHORTENED HISTORY", seen["calls"][1])
         self.assertNotIn("access.log is a web server log", seen["calls"][1])  # the original task text was cut
+
+    def test_safe_handles_work_prefix_and_rejects_escape(self):
+        with tempfile.TemporaryDirectory() as d:
+            w = Path(d)
+            (w / "slugify.py").write_text("x = 1\n")
+            self.assertEqual(harness._safe(w, "/work/slugify.py"), (w / "slugify.py").resolve())
+            self.assertEqual(harness._safe(w, "/work"), w.resolve())
+            self.assertIsNone(harness._safe(w, "../etc/passwd"))
+
+    def test_length_finish_reason_marks_truncated(self):
+        task = tasks.TASKS["logs"]
+
+        def fn(model, items, tools):
+            return {"choices": [{"message": {"role": "assistant", "content": ""}, "finish_reason": "length"}],
+                    "usage": {"prompt_tokens": 100, "completion_tokens": 4000, "cost": 0.01}}
+
+        r = harness.run_agent("minimal", "fake/model", task, sandbox=False, chat_fn=fn)
+        self.assertEqual(r["status"], "truncated")
+        self.assertFalse(r["success"])
+        self.assertTrue(any("finish_reason=length" in n for n in r["notes"]))
 
 
 class PageDataTests(unittest.TestCase):
