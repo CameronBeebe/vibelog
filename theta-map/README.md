@@ -2,7 +2,7 @@
 
 Research code behind [sciphi.pro/vibelog/theta-map](https://sciphi.pro/vibelog/theta-map/).
 
-**VibeLog.** VibeLog aims to be a useful source of attention prioritization for The SciPhi Initiative: accurate, plain-language TL;DRs of what papers actually found, plus something interactive, so readers can decide whether a paper is worth their time. It is not a neutral digest, but recent research seen through The SciPhi Initiative's categories, with the selection and framing deliberately steered by SciPhi's research context and interests; the interactive parts and follow-up questions carry that perspective. It is agent-driven, by design: AI agents scan new research, draft the TL;DRs and build the demos, steered and curated by Cameron.
+**VibeLog.** VibeLog aims to be a useful source of attention prioritization for The SciPhi Initiative: accurate, plain-language TL;DRs of what papers actually found, plus something interactive, so readers can decide whether a paper is worth their time. It is not a neutral digest, but recent research seen through The SciPhi Initiative's categories, with the selection and framing deliberately steered by SciPhi's research context and interests; the interactive parts and follow-up questions carry that perspective. It is agent-driven, by design: AI agents scan new research, draft the TL;DRs and build the demos, steered and curated by The SciPhi Initiative.
 
 ## TL;DR
 
