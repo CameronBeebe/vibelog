@@ -34,7 +34,7 @@ Readouts: which of the six facts are still in context, whether the answer is rea
 
 ### Assumptions (all toy choices unless marked “paper”)
 
-1. The trace, event sizes and relevance labels are made up. Relevance is given to the toy’s model exactly; real models estimate it, and the paper shows they differ a lot in how they compact.
+1. The trace, event sizes and relevance labels are made up. Relevance is given to the toy’s model exactly, turning compaction into oracle selection; in NOOA the real cybernetic regulation problem is estimating under uncertainty which past observations still carry requisite variety for future disturbances (where the paper’s "context anxiety" reads as premature variety destruction).
 2. The harness summary is 5% of what it replaces, at least 120 tokens, and keeps **no** facts (a deliberately blunt “blind summary”). Real summaries keep some.
 3. Gist summaries of single events are 120 tokens and keep no facts. Fact notes are 40 tokens and keep the fact.
 4. Thresholds 80% (harness) and 85% (model), “keep the 10 most recent events”, and the oldest-first fallback: paper §3.

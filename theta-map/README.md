@@ -75,3 +75,8 @@ cosine distance in Theta's original 128-d vectors over all 50,000 networks. It i
 group sums: the sum of all pairwise dot products of two groups is the dot product of their summed
 unit vectors. The diagonal excludes self-pairs. The static HTML table (domain, 3B) in
 `vibelog/theta-map/index.html` is written by hand from that data, so update it if the data changes.
+
+Note on local vs. global geometry (3B domain matrix): mean within-`text` cosine distance is `0.796`,
+which is no tighter than `text`–`vision` (`0.795`) and wider than `text`–`multimodal` (`0.736`).
+Theta's 94.2% same-domain 1-NN accuracy therefore comes from tight local architectural and fine-tune
+neighbourhoods rather than globally separated domain clusters.

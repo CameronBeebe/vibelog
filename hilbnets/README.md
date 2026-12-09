@@ -53,7 +53,7 @@ Idea: two features can only be compared once they are in the same frame. A singl
 
 - Made-up data, no model calls, nothing learned. The twist is a pure change of frame, so the truth is known by construction; real models have no such ground truth and the transport has to be learned (as in the paper).
 - 2-D rotations on a circle, with evenly spaced nodes. The paper's fibres are Hilbert spaces (possibly infinite-dimensional), its transports are learned (free orthogonal, circulant or identity) and its theory covers closed manifolds with i.i.d. uniform samples.
-- A ring's connection is flat, so exact transport does not depend on the path; only the estimation error does. Curved bases, where the path changes the answer, are not shown.
+- The toy's connection is pure gauge (defined from a global twist function $\theta_i$, so it has zero holonomy around the ring: $\sum t_k = 0$), which is why exact transport does not depend on the path and only the estimation error does. Note that flatness alone does not force path-independence on a circle ($\pi_1(S^1) = \mathbb{Z}$): adding a constant per-hop flux $\Phi/N$ ($\sum t_k = \Phi \not\equiv 0 \pmod{2\pi}$, an Aharonov–Bohm-style flat bundle with non-trivial holonomy) would already make short-arc and long-arc transport disagree at $\varepsilon = 0$ without needing a 2-D curved base — a natural follow-up for the toy.
 - Nothing here reproduces any of the paper's experiments, and the toy's numbers say nothing about the paper's results.
 
 ## Reproduce
