@@ -67,11 +67,11 @@ def acc(res):
     return sum(r["ok"] for r in res) / len(res)
 
 
-def fail_report(pairs, res, rubric, limit=6):
+def fail_report(pairs, res, rubric, taste, limit=6):
     lines = []
     bad = [(p, r) for p, r in zip(pairs, res) if not r["ok"]][:limit]
     for p, r in bad:
-        pref = "A" if p["labels"][TASTE[0]] == 1 else "B"
+        pref = "A" if p["labels"][taste] == 1 else "B"
         fmt = lambda ps: ", ".join(f"{c['w']:+d}:{x:.2f}" for c, x in zip(rubric, ps))
         lines.append(f"Question: {p['question']}\nA: {p['a']['text']}\nB: {p['b']['text']}\n"
                      f"Human preferred: {pref}. Judge scores A={r['sa']:.2f} B={r['sb']:.2f}. "
@@ -79,10 +79,7 @@ def fail_report(pairs, res, rubric, limit=6):
     return "\n\n".join(lines) if lines else "(none: the judge gets every feedback pair right)"
 
 
-TASTE = [None]
-
-
-def step_record(i, kind, rubric, parent, fb, val, test, direction, note, retained, pairs_by_split):
+def step_record(i, kind, rubric, parent, fb, val, test, direction, note, retained):
     return {"i": i, "kind": kind, "rubric": rubric, "parent": parent,
             "fb": round(acc(fb), 4), "val": round(acc(val), 4), "test": round(acc(test), 4),
             "test_ok": "".join("1" if r["ok"] else "0" for r in test),
@@ -91,8 +88,8 @@ def step_record(i, kind, rubric, parent, fb, val, test, direction, note, retaine
 
 
 def run(taste, seed):
-    TASTE[0] = taste
-    data = json.load(open(os.path.join(HERE, "data", "pairs.json")))
+    with open(os.path.join(HERE, "data", "pairs.json")) as fh:
+        data = json.load(fh)
     S = {s: [p for p in data["pairs"] if p["split"] == s] for s in ("feedback", "val", "test")}
     tag = f"run{seed}"
 
@@ -101,7 +98,7 @@ def run(taste, seed):
 
     R = SEED_RUBRIC
     fb, val, test = ev(R)
-    steps = [step_record(0, "seed", R, None, fb, val, test, None, "Starting rubric.", True, S)]
+    steps = [step_record(0, "seed", R, None, fb, val, test, None, "Starting rubric.", True)]
     R_scores = (acc(val), acc(fb))
     R_idx, R_fb = 0, fb
     dirs_done, revs = [], 0
@@ -110,7 +107,7 @@ def run(taste, seed):
         prior = "\n".join(f"- {d['failure']} -> {d['correction']} ({d['outcome']})" for d in dirs_done) or "(none yet)"
         prompt = (f"Human taste data: pairs of short answers to everyday questions; the human picks the better one.\n\n"
                   f"CURRENT RETAINED RUBRIC:\n{rubric_text(R)}\nFeedback accuracy {acc(R_fb):.0%} on {len(R_fb)} pairs.\n\n"
-                  f"PAIRS THE JUDGE GETS WRONG:\n{fail_report(S['feedback'], R_fb, R)}\n\n"
+                  f"PAIRS THE JUDGE GETS WRONG:\n{fail_report(S['feedback'], R_fb, R, taste)}\n\n"
                   f"DIRECTIONS ALREADY TRIED (do not repeat):\n{prior}\n\n"
                   'Pick ONE direction: the failure to fix and the correction (each at most 2 short sentences). Then write the full revised rubric. '
                   'Reply with JSON only: {"failure": "...", "correction": "...", "checks": [{"text": "...", "w": 2}]}')
@@ -127,7 +124,7 @@ def run(taste, seed):
             idx = len(steps)
             steps.append(step_record(idx, "revision", W, parent_idx, fb2, val2, test2,
                                      {**direction, "n": len(dirs_done) + 1, "rev": n_in_dir},
-                                     str(obj.get("note", ""))[:240], accepted, S))
+                                     str(obj.get("note", ""))[:240], accepted))
             hist.append(f"revision {n_in_dir}: feedback {acc(fb2):.0%}, val {acc(val2):.0%} vs retained val {R_scores[0]:.0%} -> "
                         f"{'RETAINED' if accepted else 'rejected'}")
             if accepted:
@@ -141,7 +138,7 @@ def run(taste, seed):
             prompt = (f"DIRECTION (keep working on it unless the evidence says it is wrong):\nFailure: {direction['failure']}\n"
                       f"Correction: {direction['correction']}\n\nHISTORY IN THIS DIRECTION:\n" + "\n".join(hist) + "\n\n"
                       f"RETAINED RUBRIC (best so far):\n{rubric_text(R)}\n\nWORKING RUBRIC (last attempt):\n{rubric_text(W)}\n"
-                      f"Working feedback accuracy {acc(fb2):.0%}.\n\nPAIRS THE WORKING RUBRIC STILL GETS WRONG:\n{fail_report(S['feedback'], fb2, W)}\n\n"
+                      f"Working feedback accuracy {acc(fb2):.0%}.\n\nPAIRS THE WORKING RUBRIC STILL GETS WRONG:\n{fail_report(S['feedback'], fb2, W, taste)}\n\n"
                       'A rejected attempt may mean the direction is wrong or only half-implemented (e.g. a check the small model reads differently than you meant). '
                       'Decide which, then write the full revised rubric. If the direction is exhausted, set "abandon": true. '
                       'Reply with JSON only: {"note": "one sentence", "abandon": false, "checks": [{"text": "...", "w": 2}]}')
@@ -158,16 +155,16 @@ def run(taste, seed):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--seeds", type=int, default=3); ap.add_argument("--tastes", default="")
     a = ap.parse_args()
-    data = json.load(open(os.path.join(HERE, "data", "pairs.json")))
+    with open(os.path.join(HERE, "data", "pairs.json")) as fh:
+        data = json.load(fh)
     tastes = a.tastes.split(",") if a.tastes else list(data["tastes"])
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
     jobs = [(t, s) for t in tastes for s in range(a.seeds)]
-    import threading
-    # evaluate() uses a module-level TASTE; run jobs sequentially per process to keep it simple and cache-friendly
-    res = []
+    # Run jobs sequentially to keep cache writes and API concurrency predictable
     for t, s in jobs:
         r = run(t, s)
-        json.dump(r, open(os.path.join(HERE, "results", f"{t}-run{s}.json"), "w"), indent=1)
+        with open(os.path.join(HERE, "results", f"{t}-run{s}.json"), "w") as fh:
+            json.dump(r, fh, indent=1)
         best = max((x for x in r["steps"] if x["retained"]), key=lambda x: x["i"])
         print(f"{t} run{s}: seed test {r['steps'][0]['test']:.0%} -> final retained test {best['test']:.0%} "
               f"({len(r['steps'])-1} revisions)", flush=True)

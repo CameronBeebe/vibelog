@@ -7,8 +7,8 @@ Research code behind [sciphi.pro/vibelog/theta-map](https://sciphi.pro/vibelog/t
 ## TL;DR
 
 - **What they did (Weight Space Labs):** built Theta, a variational autoencoder trained directly on neural-network weights. It comes in three sizes (200M, 1B and 3B parameters), trained on 50,000 curated open-weight models from a pool of 3.2M+ Hugging Face models. They also published one 128-number embedding per model for each size.
-- **What they report:** 94% of the time, a model's closest neighbour in Theta's latent space is from the same domain (text, vision, audio, …), over all 50,000 training models.
-- **What this demo adds:** recomputing that on the published embeddings gives 93.6% (200M), 93.8% (1B) and 94.2% (3B). But only 46% (200M) and 50% (1B) of a model's 10 nearest neighbours are the same as under 3B, so the encoder sizes agree on broad kinds more than on fine neighbourhoods.
+- **What they report:** 94% of the time (94.3% for 3B, 94.0% for 1B, 93.7% for 200M in §5.1 / `assets/population_data.js`), a model's closest neighbour in Theta's latent space is from the same domain (text, vision, audio, …), over all 50,000 training models — against **89.5%** for the mean of each model's raw 256-weight tokens (as the authors note, fine-tunes of the same base model sit next to each other in any space).
+- **What this demo adds:** recomputing that on the published embeddings gives 93.6% (200M), 93.8% (1B) and 94.2% (3B) (0.1–0.2 pp lower than the blog's figures; Theta's `embed.ipynb` notes the blog reports medians over several seeds, and the published HF parquet's domain counts also differ slightly, e.g., 1,782 `unknown` vs. 1,738 `untyped`). But only 46% (200M) and 50% (1B) of a model's 10 nearest neighbours are the same as under 3B, so the encoder sizes agree on broad kinds more than on fine neighbourhoods.
 - **Caveats:** a first research release (Dec 8, 2026). The 50,000 models are Theta's own training set, the 2-D map distorts distances, and the map shows how Theta organizes weights, not ground truth about the models.
 
 Sources: [Introducing Theta](https://weightspacelabs.ai/theta/) (Weight Space Labs, Dec 8, 2026); [theta-embeddings dataset card](https://huggingface.co/datasets/weightspacelabs/theta-embeddings).
@@ -75,3 +75,8 @@ cosine distance in Theta's original 128-d vectors over all 50,000 networks. It i
 group sums: the sum of all pairwise dot products of two groups is the dot product of their summed
 unit vectors. The diagonal excludes self-pairs. The static HTML table (domain, 3B) in
 `vibelog/theta-map/index.html` is written by hand from that data, so update it if the data changes.
+
+Note on local vs. global geometry (3B domain matrix): mean within-`text` cosine distance is `0.796`,
+which is no tighter than `text`–`vision` (`0.795`) and wider than `text`–`multimodal` (`0.736`).
+Theta's 94.2% same-domain 1-NN accuracy is consistent with tight local architectural and fine-tune
+neighbourhoods rather than globally separated domain clusters.

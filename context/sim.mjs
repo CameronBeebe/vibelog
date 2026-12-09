@@ -79,7 +79,8 @@ function harnessStep(ctx, budget, stats) {
   while (used(ctx) >= HARNESS_TRIGGER * budget && guard++ < 20) {
     const eventIdx = ctx.map((it, i) => (it.kind === 'event' ? i : -1)).filter((i) => i >= 0);
     const firstKept = eventIdx.length > KEEP_RECENT ? eventIdx[eventIdx.length - KEEP_RECENT] : eventIdx.length ? eventIdx[0] : ctx.length;
-    if (firstKept > 0) {
+    const removableEvents = ctx.slice(0, firstKept).some((it) => it.kind === 'event');
+    if (firstKept > 0 && removableEvents) {
       // Summarize everything before the 10 most recent events (paper, §3 and Figure 1, top).
       // The edit sits right after the task prompt, so nearly all of the kept context is "suffix".
       const removed = ctx.slice(0, firstKept);
@@ -88,26 +89,32 @@ function harnessStep(ctx, budget, stats) {
       // An earlier harness summary inside the range is folded in, not counted twice.
       const summaryTokens = Math.min(removedTokens, Math.max(NOISE, Math.round(removedTokens * 0.05)));
       if (summaryTokens < removedTokens) {
-      const cost = editCost(ctx, 0, removedTokens, summaryTokens);
-      stats.editPrefix += cost.prefixCache;
-      stats.editSuffix += cost.suffixReuse;
-      stats.edits += 1;
-      for (const it of removed) if (it.fact) stats.lost.add(it.fact);
-      ctx.splice(0, firstKept, { kind: 'block', tokens: summaryTokens });
-      continue;
+        const cost = editCost(ctx, 0, removedTokens, summaryTokens);
+        stats.editPrefix += cost.prefixCache;
+        stats.editSuffix += cost.suffixReuse;
+        stats.edits += 1;
+        for (const it of removed) if (it.fact) stats.lost.add(it.fact);
+        ctx.splice(0, firstKept, { kind: 'block', tokens: summaryTokens });
+        continue;
       }
     }
     if (used(ctx) <= budget) break;
-    // Hard limit (paper, §3): over the budget, the fallback removes the oldest events.
-    // The oldest item is right after the task prompt, so everything after it is recomputed
-    // under prefix caching and reused under suffix KV reuse.
-    const it = ctx[0];
-    const cost = editCost(ctx, 0, size(it), 0);
+    // Hard limit (paper, §3): over the budget, the fallback removes the oldest items until back
+    // within budget. All drops in this step happen before the next model forward pass, so prefix
+    // caching recomputes the surviving suffix once for the batch (rather than once per dropped item).
+    let droppedTokens = 0;
+    let droppedCount = 0;
+    const totalBefore = used(ctx);
+    while (droppedCount < ctx.length && totalBefore - droppedTokens > budget) {
+      const it = ctx[droppedCount];
+      droppedTokens += size(it);
+      droppedCount += 1;
+    }
+    const cost = editCost(ctx, 0, droppedTokens, 0);
     stats.editPrefix += cost.prefixCache;
     stats.editSuffix += cost.suffixReuse;
     stats.edits += 1;
-    if (it.fact) stats.lost.add(it.fact);
-    ctx.shift();
+    for (const it of ctx.splice(0, droppedCount)) if (it.fact) stats.lost.add(it.fact);
   }
 }
 
@@ -145,10 +152,8 @@ function modelStep(ctx, budget, stats) {
     }
     break;
   }
-  // Hard limit (paper, §3). The model-driven policy drops from the archive's point of view:
-  // drop the oldest item that carries no fact first, so fact notes go last.
-  // No three-strikes here: every item this policy can still shrink is shrunk in the loop above,
-  // so the only way to stay over the budget is a budget smaller than the compacted minimum.
+  // Hard limit (paper, §3): every item this policy can shrink is compacted in the loop above, so
+  // used(ctx) > budget only happens when the budget is smaller than the compacted minimum (2,180 tokens).
   if (used(ctx) > budget) stats.failed = true; // paper: after three failures the run counts as wrong
 }
 

@@ -188,7 +188,12 @@ SCAFFOLD_TOOLS = [
 
 
 def _safe(workdir: Path, rel: str) -> Path | None:
-    p = (workdir / rel.lstrip("/")).resolve()
+    rel = rel.lstrip("/")
+    if rel == "work":
+        rel = "."
+    elif rel.startswith("work/"):
+        rel = rel[len("work/"):]
+    p = (workdir / rel).resolve()
     return p if workdir.resolve() in (p, *p.parents) else None
 
 
@@ -247,8 +252,9 @@ def run_agent(harness: str, model: str, task, sandbox: bool = True, chat_fn=chat
     state = task.setup(work) or {}
     sb = Sandbox(work, session, use_bwrap=sandbox)
     tpath = session / "transcript.json"
+    transcript_path = "/session/transcript.json" if sb.pid else str(tpath)
     if harness == "minimal":
-        system = (HERE / "prompts" / "freehand_prompt.md").read_text().replace("{transcript_path}", "/session/transcript.json")
+        system = (HERE / "prompts" / "freehand_prompt.md").read_text().replace("{transcript_path}", transcript_path)
         system = system.replace("{image_part}", "an image block")
         tools = MINIMAL_TOOLS
     else:
@@ -298,7 +304,9 @@ def run_agent(harness: str, model: str, task, sandbox: bool = True, chat_fn=chat
             in_tok += int(u.get("prompt_tokens") or 0)
             out_tok += int(u.get("completion_tokens") or 0)
             ctx_tokens = int(u.get("prompt_tokens") or 0)
-            msg = d["choices"][0]["message"]
+            choice = d["choices"][0]
+            finish_reason = choice.get("finish_reason")
+            msg = choice["message"]
             keep = {k: v for k, v in msg.items() if v not in (None, "", []) and k in
                     ("role", "content", "tool_calls", "reasoning_details")}
             keep["role"] = "assistant"
@@ -308,7 +316,11 @@ def run_agent(harness: str, model: str, task, sandbox: bool = True, chat_fn=chat
                 steps.append({"k": "say", "t": msg["content"][:600], "cost": round(cost, 5), "tok": in_tok + out_tok})
             if not tcs:
                 final = msg.get("content") or ""
-                status = "done"
+                if finish_reason == "length":
+                    status = "truncated"
+                    notes.append(f"turn {turns} truncated at max_tokens (finish_reason=length)")
+                else:
+                    status = "done"
                 break
             for i, tc in enumerate(tcs):
                 calls += 1
@@ -336,10 +348,13 @@ def run_agent(harness: str, model: str, task, sandbox: bool = True, chat_fn=chat
                               "tok": in_tok + out_tok})
             if harness == "scaffolded" and ctx_tokens > SCAFFOLD_COMPACT_AT_TOKENS:
                 tool_idx = [j for j, m in enumerate(items) if m["role"] == "tool"]
+                compacted = 0
                 for j in tool_idx[:-2]:
                     if not items[j]["content"].startswith("[compacted"):
                         items[j]["content"] = "[compacted: older tool output removed to save context]"
-                steps.append({"k": "note", "t": f"auto-compaction at {ctx_tokens} tokens"})
+                        compacted += 1
+                if compacted:
+                    steps.append({"k": "note", "t": f"auto-compaction at {ctx_tokens} tokens ({compacted} tool outputs)"})
             if harness == "minimal":
                 adopt_edit()
                 save()

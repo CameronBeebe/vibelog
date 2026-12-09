@@ -99,7 +99,7 @@ def alignment(s=TWIST0, err=ERR0):
     """Mean leftover angle (degrees) over all nodes, measured against node 0's frame.
 
     none: leave the stored vectors as they are.
-    global: best single rotation (circular mean of the frame offsets from node 0).
+    global: circular mean of the frame offsets from node 0 (minimizes mean 1 - cos(d_i - q)).
     per_node: carry every node to node 0 along the shorter arc with the same noisy edges.
     """
     d = theta(np.arange(N), s) - theta(0, s)
@@ -110,7 +110,7 @@ def alignment(s=TWIST0, err=ERR0):
     for i in range(N):
         steps, _ = path(i, 0, "short")
         e = sum(sign * np.radians(err) * float(wobble(k)) for k, sign in steps)
-        per += abs(e)
+        per += abs(float(wrap(e)))
     per /= N
     return {"none_deg": float(np.degrees(none)), "global_deg": float(np.degrees(glob)), "per_node_deg": float(np.degrees(per)), "q": float(q)}
 

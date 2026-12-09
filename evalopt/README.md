@@ -52,8 +52,9 @@ Run 0 is the trajectory shown on the page; it was fixed before the runs. "Final"
 
 - A toy: the tastes are simple rules on style, so they are much easier to learn than real human preferences. The gains are larger than the paper's, which says nothing about the method.
 - The starting rubric ("helpful and accurate") scores below 50% for some tastes because Jev rates longer answers higher; that is a property of this setup, not a general finding.
-- Labels follow the style requested from the writing model, not a measurement of the finished text, so some answers do not match their label.
-- Single run shown; the validation set (24 pairs) is small, so accept/reject decisions are noisy.
+- Labels follow the style requested from the writing model, not a measurement of the finished text, so many answers do not match their label (e.g., 53 of 98 `short`-spec answers exceed the 35-word target, with a median of 38 and a maximum of 145 words).
+- Single run shown; the validation set (24 pairs) is small, so accept/reject decisions are noisy and can saturate early (in `careful-run0`, step 1 hits 24/24 on validation, preventing steps 2–8 from improving on val unless they also improve on feedback).
+- The 12 feedback pairs come from only 4 questions, so evolved rubrics sometimes cite topic-specific terms from those 4 questions (e.g., `concrete-run0` mentions "Rayleigh scattering, creditor claim, equity, principal").
 - Direction text stored in `results/` was cut at 200 characters when saved; `build_page_data.py` trims it to a whole sentence for display.
 
 ## Reproduce

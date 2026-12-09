@@ -105,7 +105,9 @@ def main():
         f = WORK / f'landmarks-{b}.json'
         if not f.exists():
             continue
-        for key, v in json.load(open(f)).items():
+        with open(f) as fh:
+            lm_data = json.load(fh)
+        for key, v in lm_data.items():
             idx = query_knn(lat[b], np.array(v['latent'], dtype=np.float32))
             lm = landmarks.setdefault(key, {'label': v['label'], 'repo': v['repo'], 'pos': {}, 'neighbours': {}})
             lm['pos'][LABELS[b]] = base[idx].mean(0)

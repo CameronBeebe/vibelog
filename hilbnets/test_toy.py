@@ -64,6 +64,14 @@ def test_default_state_matches_the_page():
     assert (round(a["none_deg"], 1), round(a["global_deg"], 1), round(a["per_node_deg"], 1)) == (42.0, 35.2, 2.1)
 
 
+def test_per_node_alignment_wraps_large_transport_errors():
+    # Geodesic angle error on S^1 must stay within [0, 180] degrees even for large per-hop errors.
+    # At err=180, unwrapped gives ~184.5 deg (over 180); wrapped gives ~82.3 deg.
+    a = toy.alignment(s=1.0, err=180.0)
+    assert 0.0 <= a["per_node_deg"] <= 180.0
+    assert abs(a["per_node_deg"] - 82.319641) < 1e-3
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
