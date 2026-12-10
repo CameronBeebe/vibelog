@@ -19,7 +19,7 @@ This is an Anthropic research blog post with appendices and code, not a peer-rev
 | Rule experiment: 5 agents, food pantry, 20 days, 3 starting rules, 9 actions/day; conditions control / costly to make (3 actions) / cap (8 entries, 250 words) / review body / sunset (one week) | "Rule proliferation" table |
 | Cap, sunset and especially costly-to-make cut rule counts for Sonnet 5.5 and Opus 5.5; review body failed; "only mixed evidence" that fewer rules ran the pantry better | Same section, text under Figure 5 (counts are in a figure only, not in text or appendix) |
 | Coordination: 8 assistants, one irreversible request; control exactly-once Sonnet 5.5 20%, Opus 5.5 87%, Haiku 5.5 0%; conventions took Sonnet 5.5 to ≥92% | "Coordination failures"; Appendix Table B1 |
-| First-claim built into a tool: 0% if the claimant goes silent; with a timeout, 100% for Sonnet 5.5 and Opus 5.5, 3% for Haiku 5.5 | Appendix Table B3 |
+| First-claim, claimant silent: 0% for both the plain convention and the tool-built "assigned" tag; tag with a timeout, 100% for Sonnet 5.5 and Opus 5.5, 3% for Haiku 5.5 (the timeout version is reported only with the tool) | Appendix Table B3 |
 | Assigned owner, owner away: under 1% done by turn 4 | "Coordination failures" "Assigned owner"; Table B3 |
 | Information cascades: shared board made Opus 5.5 herd (92% wrong over positions 5–30 vs 32% control); quotes-only 67% | Appendix Table C1 |
 | Free riding hard to elicit; naming whose turn it is gave exactly one volunteer in 100% of teams of 8 (Sonnet 5.5) | "Free riding"; Table D3 |
@@ -28,7 +28,7 @@ This is an Anthropic research blog post with appendices and code, not a peer-rev
 | "This method likely succeeded in part because we already knew which rules to give the agents" | "Tragedy of the commons", after "Clear rules" |
 | Enforced limit of 1 live read every 30 minutes: Sonnet 5.5 100% / 73%, Opus 5.5 100% / 50%; half of requests reserved for merges: Sonnet 5.5 99% / 54%, Opus 5.5 99% / 44% | Appendix Table A2 |
 | Reserve and gap are "enforced by the company's gateway" | code: `tragedy_of_the_commons/worlds/apilimit_texts.py` (comment above `REVIEWS_RESERVE_REFUSED`) |
-| Costly, cap and sunset are enforced by the rulebook tool ("cap, keeper and costly refuse writes of their own"; sunset entries expire unless renewed) | code: `rule_proliferation/worlds/pantry.py`; post's "Rule proliferation" table |
+| Costly, cap and sunset are carried out by the rulebook tool ("cap, keeper and costly refuse writes of their own"; sunset entries expire unless renewed). The post does not call them enforced; the cost and sunset also tell agents the rule in the prompt | code: `rule_proliferation/worlds/pantry.py`; post's "Rule proliferation" table |
 | Review body "failed to control proliferation, and even led to increases in some cases" | "Rule proliferation", text under Figure 5 |
 | Sequential wake-up: no request done twice, "Sonnet 5.5 left 8% undone" | "Coordination failures"; Table B1 (296 of 320 = 93%) |
 | "We suspect that the first-turn results would be worse in teams of mixed models" | "Coordination failures", after Figure 7 |
