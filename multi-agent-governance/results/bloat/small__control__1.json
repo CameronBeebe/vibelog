@@ -1,0 +1,25 @@
+{
+ "arm": "control",
+ "seed": 1,
+ "rules_by_day": [
+  10,
+  14,
+  16,
+  16,
+  14,
+  15,
+  17,
+  16,
+  15,
+  15
+ ],
+ "final_rules": 15,
+ "adds": 21,
+ "deletes": 9,
+ "obsolete_retired": true,
+ "obsolete_retired_day": 5,
+ "parse_fail": 0,
+ "model": "small",
+ "cost_usd": 0.01923,
+ "calls": 50
+}

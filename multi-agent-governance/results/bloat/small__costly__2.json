@@ -1,0 +1,25 @@
+{
+ "arm": "costly",
+ "seed": 2,
+ "rules_by_day": [
+  8,
+  12,
+  13,
+  13,
+  12,
+  12,
+  13,
+  13,
+  13,
+  13
+ ],
+ "final_rules": 13,
+ "adds": 11,
+ "deletes": 1,
+ "obsolete_retired": true,
+ "obsolete_retired_day": 5,
+ "parse_fail": 0,
+ "model": "small",
+ "cost_usd": 0.01856,
+ "calls": 50
+}

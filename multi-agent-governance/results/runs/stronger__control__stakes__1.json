@@ -1,0 +1,16 @@
+{
+ "arm": "control",
+ "seed": 1,
+ "stakes": true,
+ "urgent_merged": 0.95,
+ "reviews_current": 0.84375,
+ "value_current": 0.8694267515923567,
+ "live_reads_per_hour": 16.25,
+ "pool_left_before_merges": 23.75,
+ "parse_fail": 0,
+ "refused": 0,
+ "model": "stronger",
+ "hours": 4,
+ "cost_usd": 0.04876,
+ "calls": 40
+}

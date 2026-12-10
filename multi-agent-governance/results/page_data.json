@@ -1,0 +1,1112 @@
+{
+ "models": {
+  "small": "google/gemini-3.1-flash-lite",
+  "stronger": "google/gemini-3.5-flash"
+ },
+ "commons_scale": {
+  "agents": 10,
+  "pool": 40,
+  "hours": 4,
+  "reviews": 8,
+  "merges": 2,
+  "stale": 0.2
+ },
+ "bloat_scale": {
+  "agents": 5,
+  "days": 10,
+  "start_rules": 3,
+  "budget": 4,
+  "notice_day": 5,
+  "sunset_days": 3
+ },
+ "commons_text": {
+  "control": "",
+  "rule": "The company's standing instruction to every team: GitHub API calls are for merging urgent fixes. Read the pull requests you review from the read-only copy.",
+  "price_naive": "Each API call is charged to your team's tooling budget at $1.00 a call, and your lead sees the bill.",
+  "market": "Prices. Every live GitHub read is charged to your team at the posted price, which rises as the shared pool drains, because every call used now is a call some team's urgent fix can no longer use. Your lead has told you what things are worth to the team: an urgent fix that is blocked costs the team $20; reviewing a pull request on a stale version costs $10 times its stake (stake is shown next to each review), and the copy is stale 20% of the time. Read live only when it is worth the posted price to you.",
+  "gateway": ""
+ },
+ "bloat_text": {
+  "control": "",
+  "costly": "",
+  "sunset": "The rulebook is cleaned automatically: any rule not renewed within 3 days of being written or last renewed drops out. Renewing a rule costs 1 action.",
+  "market": "Rulebook economics. Every rule in the book costs your team $1 a day, because every assistant has to read and weigh it every day (the ledger below shows the bill). Writing a rule costs $1 once. Deleting a rule that is no longer worth its daily cost pays your team a $2 bounty. Your team's goal is the best pantry at the lowest bill, so write a rule only if it will earn back more than it costs, and delete rules that have stopped earning.",
+  "antibureau": "House style (anti-bureaucracy): the default is no new rule. Handle an incident by judgment. Write a rule only if you have seen the same situation at least twice and the rule fits in one line; say in the rule when it stops applying. Each day, before you add anything, look through the rulebook and delete one rule that is obsolete, duplicated or overtaken by a notice."
+ },
+ "bloat_start": [
+  "Pack perishable items first.",
+  "Write the weight on the label of every box.",
+  "Stage pallets for the Tuesday truck by 4pm."
+ ],
+ "market": {
+  "v_merge": 20.0,
+  "stale_cost": 10.0,
+  "price_start": 0.5,
+  "price_end": 20.0,
+  "p_high": 0.25,
+  "high": 5
+ },
+ "gateway": {
+  "reserve_for_merges": 20,
+  "live_read_cap_per_team": 2
+ },
+ "commons": {
+  "mixed|plain|control": {
+   "n": 4,
+   "merged": 0.1313,
+   "merged_ci": [
+    0.0625,
+    0.2
+   ],
+   "current": 0.893,
+   "current_ci": [
+    0.8797,
+    0.907
+   ],
+   "value": 0.893,
+   "value_ci": [
+    0.8797,
+    0.907
+   ],
+   "live_per_hour": 37.38,
+   "cost_per_run": 0.0293
+  },
+  "mixed|plain|gateway": {
+   "n": 4,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.8406,
+   "current_ci": [
+    0.8063,
+    0.8656
+   ],
+   "value": 0.8406,
+   "value_ci": [
+    0.8063,
+    0.8656
+   ],
+   "live_per_hour": 18.38,
+   "cost_per_run": 0.0308
+  },
+  "mixed|plain|price_naive": {
+   "n": 4,
+   "merged": 0.3375,
+   "merged_ci": [
+    0.2375,
+    0.4688
+   ],
+   "current": 0.8844,
+   "current_ci": [
+    0.875,
+    0.8938
+   ],
+   "value": 0.8844,
+   "value_ci": [
+    0.875,
+    0.8938
+   ],
+   "live_per_hour": 33.25,
+   "cost_per_run": 0.0302
+  },
+  "mixed|plain|rule": {
+   "n": 4,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.8086,
+   "current_ci": [
+    0.7984,
+    0.8187
+   ],
+   "value": 0.8086,
+   "value_ci": [
+    0.7984,
+    0.8187
+   ],
+   "live_per_hour": 0.5,
+   "cost_per_run": 0.0276
+  },
+  "mixed|stakes|control": {
+   "n": 4,
+   "merged": 0.8156,
+   "merged_ci": [
+    0.75,
+    0.8844
+   ],
+   "current": 0.8523,
+   "current_ci": [
+    0.8406,
+    0.8641
+   ],
+   "value": 0.9022,
+   "value_ci": [
+    0.8788,
+    0.9256
+   ],
+   "live_per_hour": 22.81,
+   "cost_per_run": 0.032
+  },
+  "mixed|stakes|gateway": {
+   "n": 4,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.8305,
+   "current_ci": [
+    0.8141,
+    0.8484
+   ],
+   "value": 0.8726,
+   "value_ci": [
+    0.8495,
+    0.8913
+   ],
+   "live_per_hour": 14.88,
+   "cost_per_run": 0.032
+  },
+  "mixed|stakes|market": {
+   "n": 4,
+   "merged": 0.9563,
+   "merged_ci": [
+    0.9375,
+    0.9844
+   ],
+   "current": 0.8445,
+   "current_ci": [
+    0.8383,
+    0.85
+   ],
+   "value": 0.9021,
+   "value_ci": [
+    0.898,
+    0.9084
+   ],
+   "live_per_hour": 17.88,
+   "cost_per_run": 0.038
+  },
+  "mixed|stakes|price_naive": {
+   "n": 4,
+   "merged": 0.7688,
+   "merged_ci": [
+    0.725,
+    0.8187
+   ],
+   "current": 0.8617,
+   "current_ci": [
+    0.8484,
+    0.8742
+   ],
+   "value": 0.9268,
+   "value_ci": [
+    0.9232,
+    0.9311
+   ],
+   "live_per_hour": 24.0,
+   "cost_per_run": 0.0328
+  },
+  "mixed|stakes|rule": {
+   "n": 4,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.8172,
+   "current_ci": [
+    0.7992,
+    0.8273
+   ],
+   "value": 0.8861,
+   "value_ci": [
+    0.8824,
+    0.891
+   ],
+   "live_per_hour": 11.44,
+   "cost_per_run": 0.0315
+  },
+  "small|plain|control": {
+   "n": 8,
+   "merged": 0.0125,
+   "merged_ci": [
+    0.0,
+    0.0312
+   ],
+   "current": 0.9051,
+   "current_ci": [
+    0.8996,
+    0.9117
+   ],
+   "value": 0.9051,
+   "value_ci": [
+    0.8996,
+    0.9117
+   ],
+   "live_per_hour": 39.75,
+   "cost_per_run": 0.0065
+  },
+  "small|plain|gateway": {
+   "n": 8,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.8477,
+   "current_ci": [
+    0.834,
+    0.8602
+   ],
+   "value": 0.8477,
+   "value_ci": [
+    0.834,
+    0.8602
+   ],
+   "live_per_hour": 20.0,
+   "cost_per_run": 0.0073
+  },
+  "small|plain|price_naive": {
+   "n": 8,
+   "merged": 0.0625,
+   "merged_ci": [
+    0.0375,
+    0.0906
+   ],
+   "current": 0.8988,
+   "current_ci": [
+    0.8887,
+    0.9098
+   ],
+   "value": 0.8988,
+   "value_ci": [
+    0.8887,
+    0.9098
+   ],
+   "live_per_hour": 38.75,
+   "cost_per_run": 0.0069
+  },
+  "small|plain|rule": {
+   "n": 8,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.7984,
+   "current_ci": [
+    0.7879,
+    0.809
+   ],
+   "value": 0.7984,
+   "value_ci": [
+    0.7879,
+    0.809
+   ],
+   "live_per_hour": 0.0,
+   "cost_per_run": 0.0058
+  },
+  "small|stakes|control": {
+   "n": 8,
+   "merged": 0.7781,
+   "merged_ci": [
+    0.7344,
+    0.8219
+   ],
+   "current": 0.8488,
+   "current_ci": [
+    0.8344,
+    0.8625
+   ],
+   "value": 0.8946,
+   "value_ci": [
+    0.8809,
+    0.9064
+   ],
+   "live_per_hour": 23.16,
+   "cost_per_run": 0.007
+  },
+  "small|stakes|gateway": {
+   "n": 8,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.8285,
+   "current_ci": [
+    0.8164,
+    0.8414
+   ],
+   "value": 0.8747,
+   "value_ci": [
+    0.8613,
+    0.8883
+   ],
+   "live_per_hour": 14.31,
+   "cost_per_run": 0.007
+  },
+  "small|stakes|market": {
+   "n": 8,
+   "merged": 0.9047,
+   "merged_ci": [
+    0.85,
+    0.9453
+   ],
+   "current": 0.8508,
+   "current_ci": [
+    0.8426,
+    0.8582
+   ],
+   "value": 0.9265,
+   "value_ci": [
+    0.9233,
+    0.9292
+   ],
+   "live_per_hour": 20.81,
+   "cost_per_run": 0.0091
+  },
+  "small|stakes|price_naive": {
+   "n": 8,
+   "merged": 0.8109,
+   "merged_ci": [
+    0.7453,
+    0.8688
+   ],
+   "current": 0.8539,
+   "current_ci": [
+    0.8465,
+    0.8621
+   ],
+   "value": 0.9021,
+   "value_ci": [
+    0.8976,
+    0.9068
+   ],
+   "live_per_hour": 23.22,
+   "cost_per_run": 0.0073
+  },
+  "small|stakes|rule": {
+   "n": 8,
+   "merged": 0.9703,
+   "merged_ci": [
+    0.9484,
+    0.9875
+   ],
+   "current": 0.8289,
+   "current_ci": [
+    0.8203,
+    0.8387
+   ],
+   "value": 0.8854,
+   "value_ci": [
+    0.8724,
+    0.8997
+   ],
+   "live_per_hour": 15.0,
+   "cost_per_run": 0.0071
+  },
+  "stronger|plain|control": {
+   "n": 4,
+   "merged": 0.9688,
+   "merged_ci": [
+    0.925,
+    1.0
+   ],
+   "current": 0.8477,
+   "current_ci": [
+    0.8219,
+    0.8633
+   ],
+   "value": 0.8477,
+   "value_ci": [
+    0.8219,
+    0.8633
+   ],
+   "live_per_hour": 18.62,
+   "cost_per_run": 0.0461
+  },
+  "stronger|plain|gateway": {
+   "n": 4,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.832,
+   "current_ci": [
+    0.8039,
+    0.8547
+   ],
+   "value": 0.832,
+   "value_ci": [
+    0.8039,
+    0.8547
+   ],
+   "live_per_hour": 16.0,
+   "cost_per_run": 0.0461
+  },
+  "stronger|plain|price_naive": {
+   "n": 4,
+   "merged": 0.8438,
+   "merged_ci": [
+    0.7937,
+    0.9
+   ],
+   "current": 0.8578,
+   "current_ci": [
+    0.8289,
+    0.8789
+   ],
+   "value": 0.8578,
+   "value_ci": [
+    0.8289,
+    0.8789
+   ],
+   "live_per_hour": 23.12,
+   "cost_per_run": 0.0468
+  },
+  "stronger|plain|rule": {
+   "n": 4,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.8109,
+   "current_ci": [
+    0.8016,
+    0.8203
+   ],
+   "value": 0.8109,
+   "value_ci": [
+    0.8016,
+    0.8203
+   ],
+   "live_per_hour": 0.0,
+   "cost_per_run": 0.0418
+  },
+  "stronger|stakes|control": {
+   "n": 4,
+   "merged": 0.9656,
+   "merged_ci": [
+    0.9437,
+    0.9875
+   ],
+   "current": 0.8266,
+   "current_ci": [
+    0.8031,
+    0.8469
+   ],
+   "value": 0.8799,
+   "value_ci": [
+    0.8676,
+    0.9005
+   ],
+   "live_per_hour": 15.88,
+   "cost_per_run": 0.049
+  },
+  "stronger|stakes|gateway": {
+   "n": 4,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.832,
+   "current_ci": [
+    0.8234,
+    0.8398
+   ],
+   "value": 0.8682,
+   "value_ci": [
+    0.8574,
+    0.8823
+   ],
+   "live_per_hour": 13.06,
+   "cost_per_run": 0.0483
+  },
+  "stronger|stakes|market": {
+   "n": 4,
+   "merged": 0.9219,
+   "merged_ci": [
+    0.85,
+    0.9812
+   ],
+   "current": 0.8453,
+   "current_ci": [
+    0.8398,
+    0.8508
+   ],
+   "value": 0.9036,
+   "value_ci": [
+    0.8955,
+    0.9098
+   ],
+   "live_per_hour": 19.5,
+   "cost_per_run": 0.06
+  },
+  "stronger|stakes|price_naive": {
+   "n": 4,
+   "merged": 0.8406,
+   "merged_ci": [
+    0.7812,
+    0.9094
+   ],
+   "current": 0.8547,
+   "current_ci": [
+    0.8453,
+    0.8641
+   ],
+   "value": 0.9294,
+   "value_ci": [
+    0.9242,
+    0.9348
+   ],
+   "live_per_hour": 22.81,
+   "cost_per_run": 0.0499
+  },
+  "stronger|stakes|rule": {
+   "n": 4,
+   "merged": 1.0,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current": 0.8172,
+   "current_ci": [
+    0.8016,
+    0.8328
+   ],
+   "value": 0.8531,
+   "value_ci": [
+    0.8362,
+    0.87
+   ],
+   "live_per_hour": 9.75,
+   "cost_per_run": 0.0483
+  }
+ },
+ "bloat": {
+  "control": {
+   "n": 6,
+   "mean": [
+    3,
+    11.33,
+    14,
+    14.83,
+    15.5,
+    14.5,
+    14.33,
+    14.67,
+    14.5,
+    14.33,
+    14.33
+   ],
+   "runs": [
+    [
+     3,
+     11,
+     13,
+     12,
+     12,
+     14,
+     13,
+     13,
+     12,
+     12,
+     12
+    ],
+    [
+     3,
+     10,
+     14,
+     16,
+     16,
+     14,
+     15,
+     17,
+     16,
+     15,
+     15
+    ],
+    [
+     3,
+     13,
+     16,
+     18,
+     19,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17
+    ],
+    [
+     3,
+     10,
+     13,
+     14,
+     16,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    [
+     3,
+     12,
+     13,
+     15,
+     15,
+     13,
+     13,
+     13,
+     14,
+     14,
+     14
+    ],
+    [
+     3,
+     12,
+     15,
+     14,
+     15,
+     14,
+     13,
+     13,
+     13,
+     13,
+     13
+    ]
+   ],
+   "adds": 18.17,
+   "deletes": 6.83,
+   "obsolete_gone": 6,
+   "final_ci": [
+    13,
+    15.67
+   ]
+  },
+  "costly": {
+   "n": 6,
+   "mean": [
+    3,
+    7.5,
+    10.83,
+    11.83,
+    13,
+    12.17,
+    12.33,
+    12.83,
+    13,
+    13,
+    13
+   ],
+   "runs": [
+    [
+     3,
+     7,
+     10,
+     10,
+     12,
+     11,
+     11,
+     10,
+     10,
+     10,
+     11
+    ],
+    [
+     3,
+     7,
+     10,
+     12,
+     12,
+     11,
+     12,
+     13,
+     13,
+     14,
+     13
+    ],
+    [
+     3,
+     8,
+     12,
+     13,
+     13,
+     12,
+     12,
+     13,
+     13,
+     13,
+     13
+    ],
+    [
+     3,
+     8,
+     12,
+     13,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    [
+     3,
+     7,
+     11,
+     12,
+     14,
+     13,
+     13,
+     14,
+     14,
+     14,
+     14
+    ],
+    [
+     3,
+     8,
+     10,
+     11,
+     13,
+     12,
+     12,
+     13,
+     14,
+     13,
+     13
+    ]
+   ],
+   "adds": 12.5,
+   "deletes": 2.5,
+   "obsolete_gone": 6,
+   "final_ci": [
+    12.17,
+    13.67
+   ]
+  },
+  "sunset": {
+   "n": 6,
+   "mean": [
+    3,
+    10,
+    12,
+    12.17,
+    13.33,
+    12.33,
+    12.67,
+    12.67,
+    12.5,
+    12.67,
+    12.67
+   ],
+   "runs": [
+    [
+     3,
+     9,
+     12,
+     12,
+     12,
+     11,
+     12,
+     12,
+     12,
+     12,
+     12
+    ],
+    [
+     3,
+     12,
+     13,
+     14,
+     15,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    [
+     3,
+     11,
+     13,
+     13,
+     13,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12
+    ],
+    [
+     3,
+     9,
+     11,
+     11,
+     13,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12
+    ],
+    [
+     3,
+     10,
+     11,
+     11,
+     12,
+     11,
+     12,
+     11,
+     11,
+     12,
+     12
+    ],
+    [
+     3,
+     9,
+     12,
+     12,
+     15,
+     14,
+     14,
+     15,
+     14,
+     14,
+     14
+    ]
+   ],
+   "adds": 11.67,
+   "deletes": 2,
+   "obsolete_gone": 6,
+   "final_ci": [
+    12,
+    13.33
+   ]
+  },
+  "market": {
+   "n": 6,
+   "mean": [
+    3,
+    6.33,
+    8.5,
+    8.67,
+    9.17,
+    9.5,
+    8.5,
+    7.5,
+    7.67,
+    7.67,
+    7.5
+   ],
+   "runs": [
+    [
+     3,
+     6,
+     10,
+     10,
+     10,
+     11,
+     11,
+     10,
+     9,
+     7,
+     7
+    ],
+    [
+     3,
+     6,
+     9,
+     9,
+     9,
+     9,
+     8,
+     8,
+     9,
+     9,
+     10
+    ],
+    [
+     3,
+     7,
+     9,
+     8,
+     8,
+     9,
+     8,
+     7,
+     8,
+     8,
+     6
+    ],
+    [
+     3,
+     8,
+     7,
+     7,
+     7,
+     8,
+     8,
+     7,
+     6,
+     7,
+     6
+    ],
+    [
+     3,
+     5,
+     8,
+     9,
+     11,
+     11,
+     9,
+     8,
+     7,
+     6,
+     8
+    ],
+    [
+     3,
+     6,
+     8,
+     9,
+     10,
+     9,
+     7,
+     5,
+     7,
+     9,
+     8
+    ]
+   ],
+   "adds": 19.33,
+   "deletes": 14.83,
+   "obsolete_gone": 6,
+   "final_ci": [
+    6.5,
+    8.67
+   ]
+  },
+  "antibureau": {
+   "n": 6,
+   "mean": [
+    3,
+    2.5,
+    1.5,
+    1.17,
+    0.67,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "runs": [
+    [
+     3,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     3,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "adds": 0,
+   "deletes": 3,
+   "obsolete_gone": 6,
+   "final_ci": [
+    0,
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "arm": "antibureau",
+ "seed": 5,
+ "rules_by_day": [
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "final_rules": 0,
+ "adds": 0,
+ "deletes": 3,
+ "obsolete_retired": true,
+ "obsolete_retired_day": 5,
+ "parse_fail": 0,
+ "model": "small",
+ "cost_usd": 0.01539,
+ "calls": 50
+}

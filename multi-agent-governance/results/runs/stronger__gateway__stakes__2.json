@@ -1,0 +1,16 @@
+{
+ "arm": "gateway",
+ "seed": 2,
+ "stakes": true,
+ "urgent_merged": 1.0,
+ "reviews_current": 0.83125,
+ "value_current": 0.8672839506172839,
+ "live_reads_per_hour": 12.5,
+ "pool_left_before_merges": 27.5,
+ "parse_fail": 0,
+ "refused": 9,
+ "model": "stronger",
+ "hours": 4,
+ "cost_usd": 0.04835,
+ "calls": 40
+}

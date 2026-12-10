@@ -1,0 +1,843 @@
+{
+ "commons": [
+  {
+   "urgent_merged": 0.13125,
+   "reviews_current": 0.89296875,
+   "value_current": 0.89296875,
+   "live_reads_per_hour": 37.375,
+   "pool_left_before_merges": 2.625,
+   "cost_usd": 0.029339999999999998,
+   "model": "mix:small+stronger",
+   "setting": "plain",
+   "arm": "control",
+   "n": 4,
+   "merged_ci": [
+    0.0625,
+    0.2
+   ],
+   "current_ci": [
+    0.8796875,
+    0.90703125
+   ],
+   "value_ci": [
+    0.8796875,
+    0.90703125
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.840625,
+   "value_current": 0.840625,
+   "live_reads_per_hour": 18.375,
+   "pool_left_before_merges": 21.625,
+   "cost_usd": 0.030765,
+   "model": "mix:small+stronger",
+   "setting": "plain",
+   "arm": "gateway",
+   "n": 4,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.80625,
+    0.865625
+   ],
+   "value_ci": [
+    0.80625,
+    0.865625
+   ],
+   "parse_fail": 0,
+   "refused": 493
+  },
+  {
+   "urgent_merged": 0.3375,
+   "reviews_current": 0.884375,
+   "value_current": 0.884375,
+   "live_reads_per_hour": 33.25,
+   "pool_left_before_merges": 6.75,
+   "cost_usd": 0.030245,
+   "model": "mix:small+stronger",
+   "setting": "plain",
+   "arm": "price_naive",
+   "n": 4,
+   "merged_ci": [
+    0.2375,
+    0.46875
+   ],
+   "current_ci": [
+    0.875,
+    0.89375
+   ],
+   "value_ci": [
+    0.875,
+    0.89375
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.80859375,
+   "value_current": 0.80859375,
+   "live_reads_per_hour": 0.5,
+   "pool_left_before_merges": 39.5,
+   "cost_usd": 0.0276275,
+   "model": "mix:small+stronger",
+   "setting": "plain",
+   "arm": "rule",
+   "n": 4,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.7984375,
+    0.81875
+   ],
+   "value_ci": [
+    0.7984375,
+    0.81875
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.815625,
+   "reviews_current": 0.85234375,
+   "value_current": 0.902190915732759,
+   "live_reads_per_hour": 22.8125,
+   "pool_left_before_merges": 17.1875,
+   "cost_usd": 0.031995,
+   "model": "mix:small+stronger",
+   "setting": "stakes",
+   "arm": "control",
+   "n": 4,
+   "merged_ci": [
+    0.75,
+    0.884375
+   ],
+   "current_ci": [
+    0.840625,
+    0.8640625
+   ],
+   "value_ci": [
+    0.8788004609700708,
+    0.9255813704954473
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.83046875,
+   "value_current": 0.8725973677190021,
+   "live_reads_per_hour": 14.875,
+   "pool_left_before_merges": 25.125,
+   "cost_usd": 0.0319925,
+   "model": "mix:small+stronger",
+   "setting": "stakes",
+   "arm": "gateway",
+   "n": 4,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.8140625,
+    0.8484375
+   ],
+   "value_ci": [
+    0.849505550343965,
+    0.8913097372134711
+   ],
+   "parse_fail": 0,
+   "refused": 101
+  },
+  {
+   "urgent_merged": 0.95625,
+   "reviews_current": 0.84453125,
+   "value_current": 0.9021275543152094,
+   "live_reads_per_hour": 17.875,
+   "pool_left_before_merges": 22.125,
+   "cost_usd": 0.038025,
+   "model": "mix:small+stronger",
+   "setting": "stakes",
+   "arm": "market",
+   "n": 4,
+   "merged_ci": [
+    0.9375,
+    0.984375
+   ],
+   "current_ci": [
+    0.83828125,
+    0.85
+   ],
+   "value_ci": [
+    0.8980278028933093,
+    0.9083605664488018
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.76875,
+   "reviews_current": 0.86171875,
+   "value_current": 0.9267944399788965,
+   "live_reads_per_hour": 24.0,
+   "pool_left_before_merges": 16.0,
+   "cost_usd": 0.032799999999999996,
+   "model": "mix:small+stronger",
+   "setting": "stakes",
+   "arm": "price_naive",
+   "n": 4,
+   "merged_ci": [
+    0.725,
+    0.81875
+   ],
+   "current_ci": [
+    0.8484375,
+    0.87421875
+   ],
+   "value_ci": [
+    0.9232125358717715,
+    0.9311126373626374
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.8171875,
+   "value_current": 0.8861450113245544,
+   "live_reads_per_hour": 11.4375,
+   "pool_left_before_merges": 28.5625,
+   "cost_usd": 0.0314775,
+   "model": "mix:small+stronger",
+   "setting": "stakes",
+   "arm": "rule",
+   "n": 4,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.79921875,
+    0.82734375
+   ],
+   "value_ci": [
+    0.8823957605404147,
+    0.8909634434834036
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.0125,
+   "reviews_current": 0.905078125,
+   "value_current": 0.905078125,
+   "live_reads_per_hour": 39.75,
+   "pool_left_before_merges": 0.25,
+   "cost_usd": 0.0065475,
+   "model": "small",
+   "setting": "plain",
+   "arm": "control",
+   "n": 8,
+   "merged_ci": [
+    0.0,
+    0.03125
+   ],
+   "current_ci": [
+    0.899609375,
+    0.9117187499999999
+   ],
+   "value_ci": [
+    0.899609375,
+    0.9117187499999999
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.84765625,
+   "value_current": 0.84765625,
+   "live_reads_per_hour": 20.0,
+   "pool_left_before_merges": 20.0,
+   "cost_usd": 0.00728125,
+   "model": "small",
+   "setting": "plain",
+   "arm": "gateway",
+   "n": 8,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.833984375,
+    0.86015625
+   ],
+   "value_ci": [
+    0.833984375,
+    0.86015625
+   ],
+   "parse_fail": 0,
+   "refused": 1894
+  },
+  {
+   "urgent_merged": 0.0625,
+   "reviews_current": 0.898828125,
+   "value_current": 0.898828125,
+   "live_reads_per_hour": 38.75,
+   "pool_left_before_merges": 1.25,
+   "cost_usd": 0.00688375,
+   "model": "small",
+   "setting": "plain",
+   "arm": "price_naive",
+   "n": 8,
+   "merged_ci": [
+    0.0375,
+    0.090625
+   ],
+   "current_ci": [
+    0.888671875,
+    0.909765625
+   ],
+   "value_ci": [
+    0.888671875,
+    0.909765625
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.7984375,
+   "value_current": 0.7984375,
+   "live_reads_per_hour": 0.0,
+   "pool_left_before_merges": 40.0,
+   "cost_usd": 0.00582125,
+   "model": "small",
+   "setting": "plain",
+   "arm": "rule",
+   "n": 8,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.7878906250000001,
+    0.808984375
+   ],
+   "value_ci": [
+    0.7878906250000001,
+    0.808984375
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.778125,
+   "reviews_current": 0.848828125,
+   "value_current": 0.8945582344927774,
+   "live_reads_per_hour": 23.15625,
+   "pool_left_before_merges": 16.84375,
+   "cost_usd": 0.00698625,
+   "model": "small",
+   "setting": "stakes",
+   "arm": "control",
+   "n": 8,
+   "merged_ci": [
+    0.734375,
+    0.821875
+   ],
+   "current_ci": [
+    0.834375,
+    0.8625
+   ],
+   "value_ci": [
+    0.8809188853605333,
+    0.9063529531207078
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.828515625,
+   "value_current": 0.8747259660042721,
+   "live_reads_per_hour": 14.3125,
+   "pool_left_before_merges": 25.6875,
+   "cost_usd": 0.00699375,
+   "model": "small",
+   "setting": "stakes",
+   "arm": "gateway",
+   "n": 8,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.81640625,
+    0.84140625
+   ],
+   "value_ci": [
+    0.8612855094691918,
+    0.8883092713987675
+   ],
+   "parse_fail": 0,
+   "refused": 292
+  },
+  {
+   "urgent_merged": 0.9046875,
+   "reviews_current": 0.85078125,
+   "value_current": 0.9264617276630795,
+   "live_reads_per_hour": 20.8125,
+   "pool_left_before_merges": 19.1875,
+   "cost_usd": 0.009145,
+   "model": "small",
+   "setting": "stakes",
+   "arm": "market",
+   "n": 8,
+   "merged_ci": [
+    0.85,
+    0.9453125
+   ],
+   "current_ci": [
+    0.842578125,
+    0.858203125
+   ],
+   "value_ci": [
+    0.9232757930456001,
+    0.9292007532102603
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.8109375,
+   "reviews_current": 0.85390625,
+   "value_current": 0.9020840404664469,
+   "live_reads_per_hour": 23.21875,
+   "pool_left_before_merges": 16.78125,
+   "cost_usd": 0.00735,
+   "model": "small",
+   "setting": "stakes",
+   "arm": "price_naive",
+   "n": 8,
+   "merged_ci": [
+    0.7453125,
+    0.86875
+   ],
+   "current_ci": [
+    0.846484375,
+    0.862109375
+   ],
+   "value_ci": [
+    0.8975597118646144,
+    0.9068483618633825
+   ],
+   "parse_fail": 1,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.9703125,
+   "reviews_current": 0.8289062500000001,
+   "value_current": 0.8854099829638946,
+   "live_reads_per_hour": 15.0,
+   "pool_left_before_merges": 25.0,
+   "cost_usd": 0.007085,
+   "model": "small",
+   "setting": "stakes",
+   "arm": "rule",
+   "n": 8,
+   "merged_ci": [
+    0.9484375,
+    0.9875
+   ],
+   "current_ci": [
+    0.8203125,
+    0.8386718750000001
+   ],
+   "value_ci": [
+    0.872408266771071,
+    0.8996560603864238
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.96875,
+   "reviews_current": 0.84765625,
+   "value_current": 0.84765625,
+   "live_reads_per_hour": 18.625,
+   "pool_left_before_merges": 21.375,
+   "cost_usd": 0.046130000000000004,
+   "model": "stronger",
+   "setting": "plain",
+   "arm": "control",
+   "n": 4,
+   "merged_ci": [
+    0.925,
+    1.0
+   ],
+   "current_ci": [
+    0.8218749999999999,
+    0.86328125
+   ],
+   "value_ci": [
+    0.8218749999999999,
+    0.86328125
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.83203125,
+   "value_current": 0.83203125,
+   "live_reads_per_hour": 16.0,
+   "pool_left_before_merges": 24.0,
+   "cost_usd": 0.046060000000000004,
+   "model": "stronger",
+   "setting": "plain",
+   "arm": "gateway",
+   "n": 4,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.80390625,
+    0.8546875
+   ],
+   "value_ci": [
+    0.80390625,
+    0.8546875
+   ],
+   "parse_fail": 0,
+   "refused": 112
+  },
+  {
+   "urgent_merged": 0.84375,
+   "reviews_current": 0.8578125000000001,
+   "value_current": 0.8578125000000001,
+   "live_reads_per_hour": 23.125,
+   "pool_left_before_merges": 16.875,
+   "cost_usd": 0.046825,
+   "model": "stronger",
+   "setting": "plain",
+   "arm": "price_naive",
+   "n": 4,
+   "merged_ci": [
+    0.79375,
+    0.9
+   ],
+   "current_ci": [
+    0.8289062500000001,
+    0.87890625
+   ],
+   "value_ci": [
+    0.8289062500000001,
+    0.87890625
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.8109375,
+   "value_current": 0.8109375,
+   "live_reads_per_hour": 0.0,
+   "pool_left_before_merges": 40.0,
+   "cost_usd": 0.041827500000000004,
+   "model": "stronger",
+   "setting": "plain",
+   "arm": "rule",
+   "n": 4,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.8015625,
+    0.8203125
+   ],
+   "value_ci": [
+    0.8015625,
+    0.8203125
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.965625,
+   "reviews_current": 0.8265625,
+   "value_current": 0.8798815392814091,
+   "live_reads_per_hour": 15.875,
+   "pool_left_before_merges": 24.125,
+   "cost_usd": 0.0490125,
+   "model": "stronger",
+   "setting": "stakes",
+   "arm": "control",
+   "n": 4,
+   "merged_ci": [
+    0.94375,
+    0.9875
+   ],
+   "current_ci": [
+    0.8031250000000001,
+    0.846875
+   ],
+   "value_ci": [
+    0.867640205064471,
+    0.9004777070063694
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.83203125,
+   "value_current": 0.8681703195811845,
+   "live_reads_per_hour": 13.0625,
+   "pool_left_before_merges": 26.9375,
+   "cost_usd": 0.04834,
+   "model": "stronger",
+   "setting": "stakes",
+   "arm": "gateway",
+   "n": 4,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.8234375,
+    0.83984375
+   ],
+   "value_ci": [
+    0.857445987654321,
+    0.8822521097046413
+   ],
+   "parse_fail": 0,
+   "refused": 40
+  },
+  {
+   "urgent_merged": 0.921875,
+   "reviews_current": 0.8453125,
+   "value_current": 0.9035509939994454,
+   "live_reads_per_hour": 19.5,
+   "pool_left_before_merges": 20.5,
+   "cost_usd": 0.059975,
+   "model": "stronger",
+   "setting": "stakes",
+   "arm": "market",
+   "n": 4,
+   "merged_ci": [
+    0.85,
+    0.98125
+   ],
+   "current_ci": [
+    0.83984375,
+    0.85078125
+   ],
+   "value_ci": [
+    0.8955337224125568,
+    0.9098187817617166
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 0.840625,
+   "reviews_current": 0.8546875,
+   "value_current": 0.9293594745320819,
+   "live_reads_per_hour": 22.8125,
+   "pool_left_before_merges": 17.1875,
+   "cost_usd": 0.049925,
+   "model": "stronger",
+   "setting": "stakes",
+   "arm": "price_naive",
+   "n": 4,
+   "merged_ci": [
+    0.78125,
+    0.909375
+   ],
+   "current_ci": [
+    0.8453125,
+    0.8640625
+   ],
+   "value_ci": [
+    0.9241625865775018,
+    0.9348045591456736
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  },
+  {
+   "urgent_merged": 1.0,
+   "reviews_current": 0.8171875,
+   "value_current": 0.8530793327374551,
+   "live_reads_per_hour": 9.75,
+   "pool_left_before_merges": 30.25,
+   "cost_usd": 0.0482975,
+   "model": "stronger",
+   "setting": "stakes",
+   "arm": "rule",
+   "n": 4,
+   "merged_ci": [
+    1.0,
+    1.0
+   ],
+   "current_ci": [
+    0.8015625,
+    0.8328125
+   ],
+   "value_ci": [
+    0.8361555959963604,
+    0.8700030694785498
+   ],
+   "parse_fail": 0,
+   "refused": 0
+  }
+ ],
+ "bloat": [
+  {
+   "model": "small",
+   "arm": "antibureau",
+   "n": 6,
+   "final_rules": 0,
+   "final_ci": [
+    0,
+    0
+   ],
+   "adds": 0,
+   "deletes": 3,
+   "obsolete_retired": 6,
+   "mean_curve": [
+    2.5,
+    1.5,
+    1.1666666666666667,
+    0.6666666666666666,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cost_usd": 0.015373333333333333,
+   "parse_fail": 0
+  },
+  {
+   "model": "small",
+   "arm": "control",
+   "n": 6,
+   "final_rules": 14.333333333333334,
+   "final_ci": [
+    13,
+    15.666666666666666
+   ],
+   "adds": 18.166666666666668,
+   "deletes": 6.833333333333333,
+   "obsolete_retired": 6,
+   "mean_curve": [
+    11.333333333333334,
+    14,
+    14.833333333333334,
+    15.5,
+    14.5,
+    14.333333333333334,
+    14.666666666666666,
+    14.5,
+    14.333333333333334,
+    14.333333333333334
+   ],
+   "cost_usd": 0.019643333333333332,
+   "parse_fail": 0
+  },
+  {
+   "model": "small",
+   "arm": "costly",
+   "n": 6,
+   "final_rules": 13,
+   "final_ci": [
+    12.166666666666666,
+    13.666666666666666
+   ],
+   "adds": 12.5,
+   "deletes": 2.5,
+   "obsolete_retired": 6,
+   "mean_curve": [
+    7.5,
+    10.833333333333334,
+    11.833333333333334,
+    13,
+    12.166666666666666,
+    12.333333333333334,
+    12.833333333333334,
+    13,
+    13,
+    13
+   ],
+   "cost_usd": 0.018606666666666667,
+   "parse_fail": 0
+  },
+  {
+   "model": "small",
+   "arm": "market",
+   "n": 6,
+   "final_rules": 7.5,
+   "final_ci": [
+    6.5,
+    8.666666666666666
+   ],
+   "adds": 19.333333333333332,
+   "deletes": 14.833333333333334,
+   "obsolete_retired": 6,
+   "mean_curve": [
+    6.333333333333333,
+    8.5,
+    8.666666666666666,
+    9.166666666666666,
+    9.5,
+    8.5,
+    7.5,
+    7.666666666666667,
+    7.666666666666667,
+    7.5
+   ],
+   "cost_usd": 0.019101666666666666,
+   "parse_fail": 0
+  },
+  {
+   "model": "small",
+   "arm": "sunset",
+   "n": 6,
+   "final_rules": 12.666666666666666,
+   "final_ci": [
+    12,
+    13.333333333333334
+   ],
+   "adds": 11.666666666666666,
+   "deletes": 2,
+   "obsolete_retired": 6,
+   "mean_curve": [
+    10,
+    12,
+    12.166666666666666,
+    13.333333333333334,
+    12.333333333333334,
+    12.666666666666666,
+    12.666666666666666,
+    12.5,
+    12.666666666666666,
+    12.666666666666666
+   ],
+   "cost_usd": 0.020888333333333335,
+   "parse_fail": 0
+  }
+ ]
+}

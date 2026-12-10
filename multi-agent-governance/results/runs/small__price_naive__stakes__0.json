@@ -1,0 +1,16 @@
+{
+ "arm": "price_naive",
+ "seed": 0,
+ "stakes": true,
+ "urgent_merged": 0.9125,
+ "reviews_current": 0.84375,
+ "value_current": 0.8958333333333334,
+ "live_reads_per_hour": 20.75,
+ "pool_left_before_merges": 19.25,
+ "parse_fail": 0,
+ "refused": 0,
+ "model": "small",
+ "hours": 4,
+ "cost_usd": 0.00729,
+ "calls": 40
+}
