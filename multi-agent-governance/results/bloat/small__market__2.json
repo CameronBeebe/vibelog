@@ -1,0 +1,25 @@
+{
+ "arm": "market",
+ "seed": 2,
+ "rules_by_day": [
+  7,
+  9,
+  8,
+  8,
+  9,
+  8,
+  7,
+  8,
+  8,
+  6
+ ],
+ "final_rules": 6,
+ "adds": 20,
+ "deletes": 17,
+ "obsolete_retired": true,
+ "obsolete_retired_day": null,
+ "parse_fail": 0,
+ "model": "small",
+ "cost_usd": 0.01926,
+ "calls": 50
+}

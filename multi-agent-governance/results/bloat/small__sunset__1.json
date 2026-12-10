@@ -1,0 +1,25 @@
+{
+ "arm": "sunset",
+ "seed": 1,
+ "rules_by_day": [
+  12,
+  13,
+  14,
+  15,
+  14,
+  14,
+  14,
+  14,
+  14,
+  14
+ ],
+ "final_rules": 14,
+ "adds": 13,
+ "deletes": 2,
+ "obsolete_retired": true,
+ "obsolete_retired_day": 5,
+ "parse_fail": 0,
+ "model": "small",
+ "cost_usd": 0.02162,
+ "calls": 50
+}
