@@ -1,15 +1,17 @@
-# Freehand: a bare harness vs. a scaffolded one, on cheap models
+# Freehand: a bare harness vs. a scaffolded one, on cheap models (thread: + JAZ)
 
-VibeLog post: [sciphi.pro/vibelog/freehand](https://sciphi.pro/vibelog/freehand/). Research code for it lives in this folder.
+VibeLog post: [sciphi.pro/vibelog/freehand](https://sciphi.pro/vibelog/freehand/). Research code for it lives in this folder. The post is a thread: it started with Freehand (Dec 8) and gained a JAZ update (Dec 11).
 
 ## TL;DR
 
-About the paper: Zeng et al., [*Freehand: The Bitter Lesson Comes to Agent Harnesses*](https://arxiv.org/abs/2612.02442) (Microsoft Research and universities, Dec 2026), checked against the full paper, not the abstract or social posts. Where each claim comes from: [`sources/claims.md`](sources/claims.md).
+About the paper: Zeng et al., [*Freehand: The Bitter Lesson Comes to Agent Harnesses*](https://arxiv.org/abs/2612.02442) (Microsoft Research and universities, Dec 2026), checked against the full paper (v2, Dec 9, 2026), not the abstract or social posts. Where each claim comes from: [`sources/claims.md`](sources/claims.md).
 
 - **What they did (the paper):** Freehand is a deliberately bare agent harness: one `bash` tool whose timeouts the model sets, its own history as an editable file, a one-line status after each turn (context size, tokens, cost, time), and a ~200-word prompt with no workflow rules. They compared it with each model’s own vendor harness (Codex, Claude Code, Gemini CLI) and with OpenCode, Pi and DeepSeek Harness, on five benchmarks with GPT-6-astra, Claude Opus 5.5 and, on Terminal-Bench 4 only, Gemini 4 Carbon.
-- **What they found:** in all 11 model-benchmark settings Freehand scored higher and cost less than the vendor harness: +5.1 points on average, and $3.73 vs. $7.34 per task (49% lower). In a separate same-machine rerun (44 tasks, two models) the other four harnesses took 17–62% longer. **Where it stops:** on Terminal-Bench 4 with three lower-tier models (GPT-6 Sol, Claude Sonnet 5.5, DeepSeek V4.1 Flash), the first-party harness scored 5.1–6.7 points higher than Freehand.
+- **What they found:** in all 11 model-benchmark settings Freehand scored higher and cost less than the vendor harness: +5.1 points on average, and $3.89 vs. $7.14 per task (45% lower; v1 of the paper said 49%, v2 re-priced the costs). In a separate same-machine rerun (44 tasks, two models) the other four harnesses took 17–62% longer. **Where it stops:** on Terminal-Bench 4 with three lower-tier models (GPT-6 Sol, Claude Sonnet 5.5, DeepSeek V4.1 Flash), the first-party harness scored 5.1–6.7 points higher than Freehand.
 - **The authors’ own caveats:** single-setting score leads on the two small benchmarks (63 and 70 tasks) are statistically underpowered, and only 4 of the 11 first-party score comparisons survive multiple-comparison correction (the pooled gain is significant, p < 0.001). The GPT-6 family reversal is borderline (p = 0.053). Costs are at list prices and runtimes are normalized.
 - **What this demo adds (our own numbers, not the paper’s):** 72 runs (6 per task, model and harness) on two Gemini models, much smaller than the paper’s. The bare harness passed 35 of 36 runs, the scaffolded one 30 of 36. The bare harness was cheaper in 4 of the 6 task–model cells, by up to 11× on the 30-second build, where the scaffold’s fixed 12-second timeout forced workarounds (none of the 12 scaffolded build runs actually ran a 30-second background build; see Caveats). On the bug fix, the stronger model cost more per run with the bare harness ($0.11 vs. $0.08), while 4 of its 5 failures ended mid-thought or empty (see Caveats). Neither harness exercised context editing or auto-compaction on these short tasks. No sign of the paper’s lower-tier reversal here, but six runs per cell can neither support nor refute it.
+- **Update, Dec 11: JAZ, a second minimal harness (the paper, not ours):** Li et al. (MIT CSAIL), [*Harness as a Language*](https://arxiv.org/abs/2609.26891) (NeurIPS 2026 workshop paper, v3 Nov 26), give the model one primitive, `invoke`: a call whose body the model writes in Python at call time, which can itself call `invoke`, with every input and the REPL history held as variables. When its context fills, the agent delegates the rest of the work to a sub-`invoke` and passes the whole history by reference. With GPT-5.4 nano on the 207 far-recall tasks of StuLife it passed 72.5% vs. 38.5% for the same loop without history-as-a-variable and 61.5–66.6% for Letta/MemGPT, at $15.6 vs. $45–94 per run; on AppWorld self-improvement it scored 74.2% vs. 69.9–74.9% for ACE, at $20.9 vs. $30.6–116.1. **Where it stops:** one model family, two benchmarks, and a "prompt-only" setup that still runs on host hooks (budgets, a recursion limit, a context-window warning, a return guard). It does not compare itself with a bare bash loop, and the two papers do not cite each other.
+- **What the JAZ toy adds (our own arithmetic, not a measurement):** `jaz_toy.py` compares three ways to get past the context window: a preset harness that compacts at a threshold, a Freehand-style loop that prunes its own history, and a JAZ-style loop that delegates with the history passed by reference. The two lossy arms get the same odds on purpose; the JAZ arm loses nothing but may fail to search. It also shows what the host still enforces: a total budget on every arm and, for JAZ, a recursion limit, which caps session length because each tail-recursive delegation nests one level deeper (the paper's example reached depth 66).
 
 ## What is in this folder
 
@@ -19,12 +21,15 @@ About the paper: Zeng et al., [*Freehand: The Bitter Lesson Comes to Agent Harne
 | `tasks.py` | Three tiny tasks, each with a script that checks the end state |
 | `run_matrix.py` | Runs every task × model × harness cell N times; one JSON file per run in `results/runs/` |
 | `build_page_data.py` | Turns the raw runs into the small JSON and static table the page loads |
+| `jaz_toy.py` | The JAZ-update toy: expected-value arithmetic for three ways to outlast the context window, and the host limits (budget, recursion depth) that stay outside the model. No model calls |
+| `test_jaz_toy.py` | Offline unit tests for the toy |
 | `smoke.py` | Run one task under one harness with one model, and print the steps |
 | `test_freehand.py` | Offline unit tests (no network, no key) |
 | `prompts/freehand_prompt.md` | The authors' ~200-word prompt, MIT licence, unchanged except for its two placeholders (the transcript path and the image note) |
 | `prompts/scaffolded_prompt.md` | The workflow prompt of the scaffolded harness, written for this demo |
+| `results/jaz_toy_grid.json` | 64 fixed cases from `jaz_toy.py`; the page's JavaScript is tested against it so both implementations agree |
 | `results/runs/` | The 72 raw runs behind the page (steps, tokens, cost, outcome) |
-| `sources/claims.md` | Each TL;DR claim and the section, table or page of the paper it comes from |
+| `sources/claims.md` | Each TL;DR claim and the section, table or page of the paper it comes from, for Freehand (checked against v2, with the v1 → v2 differences) and for JAZ |
 
 ## Method
 
@@ -60,14 +65,43 @@ See the table on the page, or `results/runs/`. Short version: the bare harness p
 - Across all 72 saved runs, `context_edits` was 0 (the 36 bare runs never edited `transcript.json`) and scaffolded auto-compaction (`20,000` tokens) never triggered, so this matrix tests prompt + bash/timeout differences rather than context self-management.
 - Nothing on the page calls a model live. A live re-run would need a Worker route plus a sandbox to run the model's commands in; `api.sciphi.pro` has only the Ashby policy endpoint today.
 
+## JAZ update (Dec 11, 2026): method
+
+**Question.** Freehand's argument is that a harness should decide less. JAZ ([arXiv:2609.26891](https://arxiv.org/abs/2609.26891)) is another minimal harness, but its minimality is different: instead of a shell and a file, a Python REPL in which a model-written function, `invoke`, can call itself. Does that change what the host has to enforce, and what survives a session far longer than the context window?
+
+**What `invoke` is, from the paper.** `invoke(task=..., df=..., web_search=...)` hands named inputs (data, instructions and tools are treated alike) to a model, which writes the body of the call as Python in a REPL. Two consequences (§2.2): recursive sub-agents are the default (`invoke` inside the model's own code), and everything the model sees, including its own REPL history (`__history__`), is a variable it can pass, search or slice. Hooks, not workflows, hold the constraints: `BudgetPool` (a cost budget shared by all sub-invokes), `RecursionLimit`, `IterationLimit`, `ContextWindowWarning`, `ValidateReturn`, `ReturnType` (§3). Source and page for every number: [`sources/claims.md`](sources/claims.md).
+
+```python
+# pseudocode after the paper's Fig. 1 and §4.1 (not the jaz-lang/jaz API verbatim)
+with BudgetPool(max_cost=1.0):                    # host: scoped, shared by every sub-invoke
+    plots = invoke(ReturnType(list[Figure]),      # host: validates what comes back
+                   task="Analyze data `df` and produce plots.",
+                   df=df, web_search=web_search)  # named inputs; the model writes the body
+# inside the model-written body, sub-agents are ordinary code:
+#   for kind in ["PCA", "t-SNE"]: plots.append(invoke(task=f"Produce a {kind} plot.", df=df))
+# when the context is 70% full (ContextWindowWarning), the model is told to hand over by reference:
+#   return invoke(**inputs, prev_history=__history__, prev_progress_summary=..., next_steps=...)
+```
+
+**The toy.** `jaz_toy.py` is expected-value arithmetic, no model calls. A fact is stated at turn 0; the question comes `gap` turns later. The context is squeezed (or delegated) every `window x 70% / tokens-per-turn` turns, 70 turns by default.
+
+- *preset* and *bare* (Freehand-style): each squeeze keeps the fact with probability `keep` (default 70%), so recall after *n* squeezes is `keep^n`. They get identical odds by design. Freehand's paper does not say whether a model-chosen prune keeps more or fewer facts than a threshold summary, and our own runs never exercised context editing (see Results above), so this stays open.
+- *jaz*: nothing is thrown away, because the history is passed by reference; the fact is found if the agent thinks to search for it (`search`, default 80%; the paper has one data point, task #1244, 5 of 6 runs).
+- *Host*: a total budget (in model calls) stops every arm; a recursion limit stops only JAZ, at the turn where the next delegation would exceed it, because depth is 1 + the number of delegations (the paper's StuLife example reached depth 66 after 65).
+
+**Assumptions** (all arbitrary, all parameters): 1k tokens per turn, a 100k window, one fact, `keep` 70%, `search` 80%. At `keep` = 95% squeezing still beats searching up to four squeezes (0.95^4 = 81% vs. 80%); the toy shows where the lines cross, it does not say which side real models are on.
+
 ## Reproduce
 
 ```sh
 # needs: python 3.10+, bubblewrap (bwrap) and nsenter on Linux, and an OpenRouter key in the environment
 export OPENROUTER_API_KEY=...      # never commit it; the code reads it only from the environment
-python3 -m unittest -v             # offline tests
+python3 -m unittest -v             # offline tests (Freehand harness + the JAZ toy), 29 in all
 python3 run_matrix.py --n 6 --workers 8     # about $1.5 and 10-20 minutes; skips runs that already exist
 python3 build_page_data.py /path/to/sciphi-pro/vibelog/freehand
+# the JAZ toy needs no key and no sandbox:
+python3 jaz_toy.py --gap 300 --keep 0.7 --search 0.8 --max-depth 10 --budget 500
+python3 jaz_toy.py --write-grid results/jaz_toy_grid.json   # cross-check cases for the page's JavaScript
 ```
 
 Without bubblewrap the harness falls back to plain subprocesses in a throwaway directory with a clean environment, which is **not** a sandbox: only do that on a disposable machine.
@@ -75,4 +109,5 @@ Without bubblewrap the harness falls back to plain subprocesses in a throwaway d
 ## Sources
 
 - Paper: [arXiv:2612.02442](https://arxiv.org/abs/2612.02442) · code (MIT): [microsoft/FreeHand](https://github.com/microsoft/FreeHand) · project page: [microsoft.github.io/FreeHand](https://microsoft.github.io/FreeHand/)
+- JAZ: [arXiv:2609.26891](https://arxiv.org/abs/2609.26891) (v3) · code: [jaz-lang/jaz](https://github.com/jaz-lang/jaz) · evaluations: [jaz-lang/jaz-evals](https://github.com/jaz-lang/jaz-evals) (we read the paper; we did not run either)
 - Page: [sciphi.pro/vibelog/freehand](https://sciphi.pro/vibelog/freehand/)
