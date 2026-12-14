@@ -80,3 +80,33 @@ What the paper does **not** show (our reading, not the authors'): any comparison
 ## The toy (`jaz_toy.py`)
 
 Everything it prints is its own expected-value arithmetic, not a measurement and not the paper's. Inputs taken from the papers: squeeze/delegate at 70% of the window (JAZ App. C.2.2); depth +1 per tail-recursive delegation (JAZ §4.1 "Analysis", depth 66 after 65 delegations); host keeps budgets/permissions/sandboxing (Freehand p. 3, p. 14). Made-up assumptions, all on sliders: 1k tokens per turn, a 100k window, a 70% chance a summary or prune keeps the fact, an 80% chance a JAZ agent thinks to search its history (the paper has one data point: 5 of 6 runs on task #1244).
+
+## MiniMax Code update (arXiv:2612.13801, v1, Dec 8, 2026)
+
+Checked against the arXiv v1 PDF (53 pages; printed page numbers match PDF pages). Page = printed page.
+
+| Claim | Where |
+| --- | --- |
+| Title *MiniMax Code: Harness Engineering for Agent Efficiency*; harnesses "often dismissed as thin wrappers around a model" | Title; abstract, p. 1 |
+| Same M4 checkpoint across eight harnesses on 230 tasks: Claude Code, oh-my-pi, MiniMax Code, OpenCode, Codex, DeepSeek Harness, pi, Hermes Agent; each on its native defaults | §6.5, p. 37; Table 15, p. 37 |
+| Scores: 58.18, 57.64, 57.59, 56.96, 56.90, 56.87, 54.19, 53.89 (%). Raw tokens per task (M): 48.23, 23.82, 20.68, 25.70, 21.31, 24.01, 17.35, 23.62. Weighted τ per task (M): 11.16, 6.14, 5.01, 6.04, 5.03, 6.03, 4.21, 5.62 | Table 15, p. 37 |
+| Top six within 1.31 pt (56.87%–58.18%); tokens up to 2.3× (20.68M vs. 48.23M), 2.8× across all eight | §1, p. 3 |
+| MiniMax Code vs. Claude Code: ΔQ −0.59 pt [−3.65, +2.46]; 57.1% fewer raw tokens; τ −55.1% (5.01M vs. 11.16M). No harness scores higher on fewer tokens | §6.5, p. 37; abstract, p. 1 |
+| pi uses 16.1% fewer raw tokens but trails by 3.40 pt [−0.45, +7.46] | §6.5, p. 37 |
+| τ weights cached input at αc = 0.2 and output at αo = 4 | §2.2, Eq. 3; Table 15 caption, p. 37 |
+| Repeated context bill: L_j = S + D_j + H_j + u_j; sum ≈ N(S + D̄ + ū) + g·N(N−1)/2 | §2.2, Eq. 5, p. 7 |
+| 162 MCP tools (32 servers) occupy 46,168 estimated tokens per request | §1.1, p. 3; §3.1, p. 11 |
+| Tool Search defers extension tools past 27.5k tokens or 64 tools; ~2.0k-token catalog; tool_search (BM25), mcp_invoke | §3.2, pp. 12–13; Fig. 9, p. 13 |
+| Tool Search, 162 tools, M4: input 1,016k → 545k; cost −43.8% [−64.3, −25.8]; pass +4.5 pt [−0.5, +10.5]; requests 13.3 → 16.8; call errors 0.13 → 0.26 per session | Table 3, p. 14; §3.2, p. 13 |
+| Prefix freeze: byte-identical prefixes after a tool change 0% → 100% across 54 paired sessions; uncached input −95.9%; skills catalog frozen per window | §3.2, p. 13; §3.4, p. 15; Table 5, p. 16 |
+| PTC: tokens per run −23% (internal coding, 150 tasks; score 49.1 → 51.1) and −44% (GDPval, 63 tasks; score 81.9 → 80.2, −1.7 pt); GDPval reported as a cost-saving quality trade-off | §3.3, p. 15; Table 4, p. 15 |
+| Compaction at 0.6 L_max with retrieval: main-request cost 0.74× default; score unchanged; retrieval off drops score 0.65 → 0.47 (adapted BEAM, M3.1-Flash) | §3.5; Table 6, p. 18 |
+| Browser programs −40% tokens on WebArena Verified, computer use −51% on OSWorld 2.1, at higher scores | §9, p. 41 |
+| Cross-model: Tool Search G_tok 2.02 (M3.1-Flash), 1.85 (DeepSeek-V4.1-Flash-1017), 1.87 (M4); window freeze model-independent; argument repair 3.15% → 0.46% on M3.1-Flash, absorbed on newer models | §6.4, Table 14, p. 36 |
+| Coordinator "Bunny"; converted attention ratios 0.352×, 0.803×, 0.600× (K = 3) and 0.316×, 0.667×, 0.509× (K = 5) vs. matched single-session arms; no sign reversal across 45 settings | §4.1, p. 22; §4.3, pp. 26–27; Table 26, p. 52; §9, p. 41 |
+| M4 coordinator + Flash workers: price-weighted cost −55% to −77% on 111 tasks, point estimates without formal equivalence | §9, p. 41; §4.4, p. 27 |
+| Deferred MCP 285 → 12 tokens per tool; break-even reuse rate ~23× lower; leverage layer observational | §9, p. 41; §8.2, p. 40 |
+| Limitations: only Tool Search suite and 79-task release gate pre-specified ε; eight-harness snapshot is a single run on native defaults including retries; development overlap on WebArena Verified/OSWorld; verifier-accepted tasks as value proxy; list-price scenario | §8.2, pp. 39–40 |
+| Runtime open source under MIT; builds on MIT pi (pi-mono) | abstract; §1.1, p. 4; §1.3, p. 4 |
+
+What the paper does **not** show (our reading, not the authors'): any citation of Freehand or JAZ; any independent rerun of the eight-harness comparison; human-timed attention.
