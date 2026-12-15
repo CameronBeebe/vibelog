@@ -1,0 +1,3372 @@
+{
+  "asOf": "2026-12-15",
+  "readersAsOf": "2026-12-15",
+  "readersSince": "2026-12-08",
+  "sweepPosts": 3,
+  "range": [
+    "2026-12-08",
+    "2026-12-15"
+  ],
+  "posts": {
+    "alignment": {
+      "title": "Where should alignment research go?",
+      "published": "2026-12-11",
+      "updated": "2026-12-14",
+      "days": [
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "editDays": 2,
+      "heat": 1.579,
+      "label": "hot",
+      "updates": 0,
+      "kinds": {
+        "tldr": 0,
+        "demo": 2,
+        "fix": 0,
+        "other": 14,
+        "sweeps": 12
+      },
+      "countedCommits": 16,
+      "views7": 21,
+      "views30": 21
+    },
+    "assay": {
+      "title": "Did the edit help, or did the score just go up?",
+      "published": "2026-12-11",
+      "updated": "2026-12-11",
+      "days": [
+        "2026-12-11"
+      ],
+      "editDays": 1,
+      "heat": 0.673,
+      "label": "quiet",
+      "updates": 0,
+      "kinds": {
+        "tldr": 3,
+        "demo": 2,
+        "fix": 0,
+        "other": 0,
+        "sweeps": 11
+      },
+      "countedCommits": 3,
+      "views7": 8,
+      "views30": 8
+    },
+    "context": {
+      "title": "Who manages the context: harness or model?",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "days": [
+        "2026-12-08"
+      ],
+      "editDays": 1,
+      "heat": 0.5,
+      "label": "quiet",
+      "updates": 0,
+      "kinds": {
+        "tldr": 2,
+        "demo": 2,
+        "fix": 0,
+        "other": 0,
+        "sweeps": 24
+      },
+      "countedCommits": 2,
+      "views7": 12,
+      "views30": 12
+    },
+    "evalopt": {
+      "title": "Watch a judge’s rubric learn a taste",
+      "published": "2026-12-08",
+      "updated": "2026-12-15",
+      "days": [
+        "2026-12-08",
+        "2026-12-15"
+      ],
+      "editDays": 2,
+      "heat": 1.5,
+      "label": "active",
+      "updates": 0,
+      "kinds": {
+        "tldr": 0,
+        "demo": 2,
+        "fix": 0,
+        "other": 1,
+        "sweeps": 20
+      },
+      "countedCommits": 3,
+      "views7": 6,
+      "views30": 6
+    },
+    "freehand": {
+      "title": "Does a bare agent harness beat a scaffolded one?",
+      "published": "2026-12-08",
+      "updated": "2026-12-14",
+      "days": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-14"
+      ],
+      "editDays": 4,
+      "heat": 2.631,
+      "label": "hot",
+      "updates": 2,
+      "kinds": {
+        "tldr": 8,
+        "demo": 4,
+        "fix": 2,
+        "other": 0,
+        "sweeps": 22
+      },
+      "countedCommits": 8,
+      "views7": 14,
+      "views30": 14
+    },
+    "hilbnets": {
+      "title": "HilbNets: align, then compare",
+      "published": "2026-12-08",
+      "updated": "2026-12-09",
+      "days": [
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "editDays": 2,
+      "heat": 1.052,
+      "label": "active",
+      "updates": 0,
+      "kinds": {
+        "tldr": 4,
+        "demo": 3,
+        "fix": 0,
+        "other": 0,
+        "sweeps": 24
+      },
+      "countedCommits": 5,
+      "views7": 8,
+      "views30": 8
+    },
+    "jev-pydantic-dspy": {
+      "title": "Jev, DSPy and Pydantic tooling",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "days": [
+        "2026-12-15"
+      ],
+      "editDays": 1,
+      "heat": 1,
+      "label": "quiet",
+      "updates": 0,
+      "kinds": {
+        "tldr": 6,
+        "demo": 9,
+        "fix": 1,
+        "other": 4,
+        "sweeps": 2
+      },
+      "countedCommits": 14,
+      "views7": 14,
+      "views30": 14
+    },
+    "multi-agent-governance": {
+      "title": "Rules, prices or plumbing? Governing a team of agents",
+      "published": "2026-12-10",
+      "updated": "2026-12-15",
+      "days": [
+        "2026-12-10",
+        "2026-12-15"
+      ],
+      "editDays": 2,
+      "heat": 1.61,
+      "label": "hot",
+      "updates": 0,
+      "kinds": {
+        "tldr": 2,
+        "demo": 5,
+        "fix": 2,
+        "other": 1,
+        "sweeps": 13
+      },
+      "countedCommits": 7,
+      "views7": 7,
+      "views30": 7
+    },
+    "theta-map": {
+      "title": "A map of 50,000 neural networks, by their weights",
+      "published": "2026-12-08",
+      "updated": "2026-12-09",
+      "days": [
+        "2026-12-08",
+        "2026-12-09"
+      ],
+      "editDays": 2,
+      "heat": 1.052,
+      "label": "active",
+      "updates": 0,
+      "kinds": {
+        "tldr": 4,
+        "demo": 8,
+        "fix": 2,
+        "other": 2,
+        "sweeps": 23
+      },
+      "countedCommits": 12,
+      "views7": 8,
+      "views30": 8
+    }
+  },
+  "events": [
+    {
+      "slug": "alignment",
+      "date": "2026-12-11",
+      "sec": 1797027393,
+      "where": "repo",
+      "hash": "474e2c8",
+      "subject": "Reproduce the alignment VibeLog from pinned paired judgments",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-11",
+      "sec": 1797027912,
+      "where": "site",
+      "hash": "2a84c4d",
+      "subject": "Add alignment research article, interactive VibeLog and blind paper review",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-11",
+      "sec": 1797029347,
+      "where": "site",
+      "hash": "9144694",
+      "subject": "Lead VibeLog with the directional finding and five checks before the interactive comparison",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-11",
+      "sec": 1797029628,
+      "where": "site",
+      "hash": "252f423",
+      "subject": "Ask readers where they would spend their next month of alignment research",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-12",
+      "sec": 1797030261,
+      "where": "site",
+      "hash": "7d22513",
+      "subject": "Make alignment a full VibeLog article and group the four cybernetics pages in one menu",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797243010,
+      "where": "site",
+      "hash": "4252b33",
+      "subject": "Open the alignment article with the research question and retire the email hypothetical",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797243097,
+      "where": "site",
+      "hash": "7e90387",
+      "subject": "Make the case for preserving runtime controls across model releases",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797243214,
+      "where": "site",
+      "hash": "55b8f0c",
+      "subject": "Frame alignment through cybernetics and make the inference from papers to effort explicit",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797244149,
+      "where": "site",
+      "hash": "ebdd05e",
+      "subject": "Connect inductive bias and No Free Lunch to the cost of missing a paper",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797244447,
+      "where": "site",
+      "hash": "d71337a",
+      "subject": "Distinguish choosing a value surface from training a model to support multiple tradeoffs",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797244559,
+      "where": "site",
+      "hash": "9f10976",
+      "subject": "Ask how to revise alignment objectives when a review exposes an omission",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797244766,
+      "where": "site",
+      "hash": "0b4e744",
+      "subject": "Distinguish learning preferences, steering at inference and auditing missed outcomes",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797245077,
+      "where": "site",
+      "hash": "ae77358",
+      "subject": "Connect feedback across the model lifecycle to Beer’s Viable System Model",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797252871,
+      "where": "site",
+      "hash": "65fd554",
+      "subject": "Frame alignment as ongoing negotiation and illustrate how feedback shapes trajectories",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797253451,
+      "where": "site",
+      "hash": "b4af18a",
+      "subject": "Use Cameron’s framing of user intent, harness control and negotiated values, with Hayek citations",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797259493,
+      "where": "site",
+      "hash": "fd410ee",
+      "subject": "Shorten the alignment headline, update publication metadata and distinguish printed Hayek pages from scan locators",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797260944,
+      "where": "site",
+      "hash": "131f5aa",
+      "subject": "Restore Cameron’s original opening sentence in the alignment article",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797264272,
+      "where": "site",
+      "hash": "cf00f02",
+      "subject": "Site-wide Ask the corpus: one index, one endpoint, one box on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797276443,
+      "where": "site",
+      "hash": "9ac0fa4",
+      "subject": "Ask the corpus: float the site-wide box as a bottom-right launcher and panel",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-14",
+      "sec": 1797278139,
+      "where": "site",
+      "hash": "b97c9c3",
+      "subject": "Ask the corpus: launcher on every page, per-page example questions, full-page /ask/ view, and new corpus sources",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-15",
+      "sec": 1797323680,
+      "where": "site",
+      "hash": "55e6fd3",
+      "subject": "Ask /ask/: suggested questions as chips in a theme card with CSS-only radio tabs",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-15",
+      "sec": 1797325892,
+      "where": "site",
+      "hash": "2d6815d",
+      "subject": "Ask the corpus: replace the widget's small Full search link with a visible Ask in full view arrow link",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-15",
+      "sec": 1797326157,
+      "where": "site",
+      "hash": "bfb4dd1",
+      "subject": "Ask /ask/: put the whole Ask feature in one card like the old Ask the sources card; add highlight-to-ask",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-15",
+      "sec": 1797326601,
+      "where": "site",
+      "hash": "9895e8c",
+      "subject": "Ask the corpus: keep the Ask in full view link in the panel header so it stays visible while reading results",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-15",
+      "sec": 1797328378,
+      "where": "site",
+      "hash": "c2069f1",
+      "subject": "Ask the corpus: expand small highlight-to-ask selections to the sentences they touch",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-15",
+      "sec": 1797330030,
+      "where": "site",
+      "hash": "a47fc09",
+      "subject": "Ask the corpus: ignore actions while a search is pending, and leave quote labels out of expanded selections",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "alignment",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-11",
+      "sec": 1796983685,
+      "where": "repo",
+      "hash": "cd7ab2b",
+      "subject": "assay: toy shop comparing outcome-only tests with ASSAY's paired gate (arXiv:2612.17171)",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-11",
+      "sec": 1796983690,
+      "where": "site",
+      "hash": "89e12c5",
+      "subject": "VibeLog: ASSAY post (test harness edits where they act; toy shop vs outcome-only tests)",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-11",
+      "sec": 1796983780,
+      "where": "site",
+      "hash": "48125f6",
+      "subject": "VibeLog ASSAY: shorter lede and TL;DR source line so the toy starts within a phone screen",
+      "kinds": [
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-14",
+      "sec": 1797264272,
+      "where": "site",
+      "hash": "cf00f02",
+      "subject": "Site-wide Ask the corpus: one index, one endpoint, one box on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-14",
+      "sec": 1797276443,
+      "where": "site",
+      "hash": "9ac0fa4",
+      "subject": "Ask the corpus: float the site-wide box as a bottom-right launcher and panel",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-14",
+      "sec": 1797278139,
+      "where": "site",
+      "hash": "b97c9c3",
+      "subject": "Ask the corpus: launcher on every page, per-page example questions, full-page /ask/ view, and new corpus sources",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-15",
+      "sec": 1797323680,
+      "where": "site",
+      "hash": "55e6fd3",
+      "subject": "Ask /ask/: suggested questions as chips in a theme card with CSS-only radio tabs",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-15",
+      "sec": 1797325892,
+      "where": "site",
+      "hash": "2d6815d",
+      "subject": "Ask the corpus: replace the widget's small Full search link with a visible Ask in full view arrow link",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-15",
+      "sec": 1797326157,
+      "where": "site",
+      "hash": "bfb4dd1",
+      "subject": "Ask /ask/: put the whole Ask feature in one card like the old Ask the sources card; add highlight-to-ask",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-15",
+      "sec": 1797326601,
+      "where": "site",
+      "hash": "9895e8c",
+      "subject": "Ask the corpus: keep the Ask in full view link in the panel header so it stays visible while reading results",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-15",
+      "sec": 1797328378,
+      "where": "site",
+      "hash": "c2069f1",
+      "subject": "Ask the corpus: expand small highlight-to-ask selections to the sentences they touch",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-15",
+      "sec": 1797330030,
+      "where": "site",
+      "hash": "a47fc09",
+      "subject": "Ask the corpus: ignore actions while a search is pending, and leave quote labels out of expanded selections",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "assay",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-08",
+      "sec": 1796768844,
+      "where": "repo",
+      "hash": "4aa7566",
+      "subject": "context: NOOA compaction toy, reference sim and README with TL;DR",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-08",
+      "sec": 1796769743,
+      "where": "site",
+      "hash": "51409c1",
+      "subject": "Add VibeLog post /vibelog/context/: toy model of harness-driven vs model-driven context management (NVIDIA arXiv:2611.34147)",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-08",
+      "sec": 1796769916,
+      "where": "site",
+      "hash": "8ad33a4",
+      "subject": "VibeLog: list freehand, evalopt, context and hilbnets on the index; register routes (PAGE_PATHS, sitemap, llms.txt, llms-full.txt, markdown); shorter HilbNets TL;DR with a sources toggle; TL;DR headings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796803330,
+      "where": "site",
+      "hash": "fe68fbb",
+      "subject": "VibeLog posts: show started and last-updated dates",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796803342,
+      "where": "site",
+      "hash": "e777e2d",
+      "subject": "VibeLog: refresh post markdown snapshots (started/updated dates)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796808192,
+      "where": "site",
+      "hash": "ff338a9",
+      "subject": "Nav: add VibeLog tab on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796808581,
+      "where": "site",
+      "hash": "9a18a64",
+      "subject": "Nav: label Perplexity as PPL",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796811889,
+      "where": "repo",
+      "hash": "8030184",
+      "subject": "fix: address math, harness, simulation, and trace-reporting audit findings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796812021,
+      "where": "site",
+      "hash": "09106f7",
+      "subject": "fix(vibelog): sync math, sim, and trace-caveat audit fixes with vibelog#1",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796812973,
+      "where": "repo",
+      "hash": "38fdb65",
+      "subject": "docs: add SciPhi-lens geometry, holonomy, and requisite-variety notes",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796812977,
+      "where": "site",
+      "hash": "5538dce",
+      "subject": "docs(vibelog): add SciPhi-lens geometry, holonomy, and requisite-variety notes",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796825135,
+      "where": "repo",
+      "hash": "f546ac1",
+      "subject": "fix: address PR review items across context, freehand, hilbnets, and theta-map",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-09",
+      "sec": 1796825138,
+      "where": "site",
+      "hash": "ead4ac6",
+      "subject": "fix(vibelog): address PR review items across context, freehand, hilbnets, and theta-map",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-10",
+      "sec": 1796919731,
+      "where": "site",
+      "hash": "3be042a",
+      "subject": "VibeLog: collapsible TL;DR bullets (native details/summary)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-12",
+      "sec": 1797030261,
+      "where": "site",
+      "hash": "7d22513",
+      "subject": "Make alignment a full VibeLog article and group the four cybernetics pages in one menu",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-14",
+      "sec": 1797264272,
+      "where": "site",
+      "hash": "cf00f02",
+      "subject": "Site-wide Ask the corpus: one index, one endpoint, one box on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-14",
+      "sec": 1797276443,
+      "where": "site",
+      "hash": "9ac0fa4",
+      "subject": "Ask the corpus: float the site-wide box as a bottom-right launcher and panel",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-14",
+      "sec": 1797278139,
+      "where": "site",
+      "hash": "b97c9c3",
+      "subject": "Ask the corpus: launcher on every page, per-page example questions, full-page /ask/ view, and new corpus sources",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-15",
+      "sec": 1797323680,
+      "where": "site",
+      "hash": "55e6fd3",
+      "subject": "Ask /ask/: suggested questions as chips in a theme card with CSS-only radio tabs",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-15",
+      "sec": 1797325892,
+      "where": "site",
+      "hash": "2d6815d",
+      "subject": "Ask the corpus: replace the widget's small Full search link with a visible Ask in full view arrow link",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-15",
+      "sec": 1797326157,
+      "where": "site",
+      "hash": "bfb4dd1",
+      "subject": "Ask /ask/: put the whole Ask feature in one card like the old Ask the sources card; add highlight-to-ask",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-15",
+      "sec": 1797326601,
+      "where": "site",
+      "hash": "9895e8c",
+      "subject": "Ask the corpus: keep the Ask in full view link in the panel header so it stays visible while reading results",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-15",
+      "sec": 1797328378,
+      "where": "site",
+      "hash": "c2069f1",
+      "subject": "Ask the corpus: expand small highlight-to-ask selections to the sentences they touch",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-15",
+      "sec": 1797330030,
+      "where": "site",
+      "hash": "a47fc09",
+      "subject": "Ask the corpus: ignore actions while a search is pending, and leave quote labels out of expanded selections",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "context",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-08",
+      "sec": 1796769146,
+      "where": "repo",
+      "hash": "c02680e",
+      "subject": "evalopt: toy rubric optimization with Jev, data, results and README with TL;DR",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-08",
+      "sec": 1796769743,
+      "where": "site",
+      "hash": "df44649",
+      "subject": "VibeLog post: EvalOpt, watch a judge's rubric learn a taste (precomputed Jev trajectories, no live calls)",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-08",
+      "sec": 1796769916,
+      "where": "site",
+      "hash": "8ad33a4",
+      "subject": "VibeLog: list freehand, evalopt, context and hilbnets on the index; register routes (PAGE_PATHS, sitemap, llms.txt, llms-full.txt, markdown); shorter HilbNets TL;DR with a sources toggle; TL;DR headings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-09",
+      "sec": 1796803330,
+      "where": "site",
+      "hash": "fe68fbb",
+      "subject": "VibeLog posts: show started and last-updated dates",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-09",
+      "sec": 1796803342,
+      "where": "site",
+      "hash": "e777e2d",
+      "subject": "VibeLog: refresh post markdown snapshots (started/updated dates)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-09",
+      "sec": 1796808192,
+      "where": "site",
+      "hash": "ff338a9",
+      "subject": "Nav: add VibeLog tab on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-09",
+      "sec": 1796808581,
+      "where": "site",
+      "hash": "9a18a64",
+      "subject": "Nav: label Perplexity as PPL",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-09",
+      "sec": 1796811889,
+      "where": "repo",
+      "hash": "8030184",
+      "subject": "fix: address math, harness, simulation, and trace-reporting audit findings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-09",
+      "sec": 1796812021,
+      "where": "site",
+      "hash": "09106f7",
+      "subject": "fix(vibelog): sync math, sim, and trace-caveat audit fixes with vibelog#1",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-10",
+      "sec": 1796919731,
+      "where": "site",
+      "hash": "3be042a",
+      "subject": "VibeLog: collapsible TL;DR bullets (native details/summary)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-12",
+      "sec": 1797030261,
+      "where": "site",
+      "hash": "7d22513",
+      "subject": "Make alignment a full VibeLog article and group the four cybernetics pages in one menu",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-14",
+      "sec": 1797264272,
+      "where": "site",
+      "hash": "cf00f02",
+      "subject": "Site-wide Ask the corpus: one index, one endpoint, one box on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-14",
+      "sec": 1797276443,
+      "where": "site",
+      "hash": "9ac0fa4",
+      "subject": "Ask the corpus: float the site-wide box as a bottom-right launcher and panel",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-14",
+      "sec": 1797278139,
+      "where": "site",
+      "hash": "b97c9c3",
+      "subject": "Ask the corpus: launcher on every page, per-page example questions, full-page /ask/ view, and new corpus sources",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797323680,
+      "where": "site",
+      "hash": "55e6fd3",
+      "subject": "Ask /ask/: suggested questions as chips in a theme card with CSS-only radio tabs",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797325892,
+      "where": "site",
+      "hash": "2d6815d",
+      "subject": "Ask the corpus: replace the widget's small Full search link with a visible Ask in full view arrow link",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797326157,
+      "where": "site",
+      "hash": "bfb4dd1",
+      "subject": "Ask /ask/: put the whole Ask feature in one card like the old Ask the sources card; add highlight-to-ask",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797326601,
+      "where": "site",
+      "hash": "9895e8c",
+      "subject": "Ask the corpus: keep the Ask in full view link in the panel header so it stays visible while reading results",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797328378,
+      "where": "site",
+      "hash": "c2069f1",
+      "subject": "Ask the corpus: expand small highlight-to-ask selections to the sentences they touch",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797330030,
+      "where": "site",
+      "hash": "a47fc09",
+      "subject": "Ask the corpus: ignore actions while a search is pending, and leave quote labels out of expanded selections",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797331983,
+      "where": "site",
+      "hash": "619fd72",
+      "subject": "Evalopt test: only treat long sk- tokens as API keys",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "evalopt",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-08",
+      "sec": 1796769651,
+      "where": "repo",
+      "hash": "26910a3",
+      "subject": "freehand: bare vs scaffolded harness runs, data and README with TL;DR",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-08",
+      "sec": 1796769743,
+      "where": "site",
+      "hash": "595e207",
+      "subject": "VibeLog post: Freehand, bare vs scaffolded agent harness on cheap models (precomputed runs, static table, replay)",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-08",
+      "sec": 1796769916,
+      "where": "site",
+      "hash": "8ad33a4",
+      "subject": "VibeLog: list freehand, evalopt, context and hilbnets on the index; register routes (PAGE_PATHS, sitemap, llms.txt, llms-full.txt, markdown); shorter HilbNets TL;DR with a sources toggle; TL;DR headings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796803330,
+      "where": "site",
+      "hash": "fe68fbb",
+      "subject": "VibeLog posts: show started and last-updated dates",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796803342,
+      "where": "site",
+      "hash": "e777e2d",
+      "subject": "VibeLog: refresh post markdown snapshots (started/updated dates)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796808192,
+      "where": "site",
+      "hash": "ff338a9",
+      "subject": "Nav: add VibeLog tab on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796808581,
+      "where": "site",
+      "hash": "9a18a64",
+      "subject": "Nav: label Perplexity as PPL",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796811889,
+      "where": "repo",
+      "hash": "8030184",
+      "subject": "fix: address math, harness, simulation, and trace-reporting audit findings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796812021,
+      "where": "site",
+      "hash": "09106f7",
+      "subject": "fix(vibelog): sync math, sim, and trace-caveat audit fixes with vibelog#1",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796825135,
+      "where": "repo",
+      "hash": "f546ac1",
+      "subject": "fix: address PR review items across context, freehand, hilbnets, and theta-map",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796825138,
+      "where": "site",
+      "hash": "ead4ac6",
+      "subject": "fix(vibelog): address PR review items across context, freehand, hilbnets, and theta-map",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796826464,
+      "where": "site",
+      "hash": "268b31f",
+      "subject": "VibeLog tidy: reader-followable Theta §5.1 citation, accurate offset wording, exact freehand failure count",
+      "kinds": [
+        "tldr",
+        "fix"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-09",
+      "sec": 1796826477,
+      "where": "repo",
+      "hash": "c4d48b4",
+      "subject": "Tidy: reader-followable Theta §5.1 citation, accurate offset wording, exact freehand failure count",
+      "kinds": [
+        "tldr",
+        "fix"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-10",
+      "sec": 1796919731,
+      "where": "site",
+      "hash": "3be042a",
+      "subject": "VibeLog: collapsible TL;DR bullets (native details/summary)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-11",
+      "sec": 1796983684,
+      "where": "repo",
+      "hash": "11f146c",
+      "subject": "freehand: add JAZ update (recursive invoke toy), re-check against Freehand v2 (45% cost)",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-11",
+      "sec": 1796983997,
+      "where": "site",
+      "hash": "17d0946",
+      "subject": "vibelog/freehand: add JAZ update (recursive invoke toy, host limits), re-check Freehand numbers against v2 (45% cost)",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-12",
+      "sec": 1797030261,
+      "where": "site",
+      "hash": "7d22513",
+      "subject": "Make alignment a full VibeLog article and group the four cybernetics pages in one menu",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-14",
+      "sec": 1797263300,
+      "where": "repo",
+      "hash": "ab6c1e6",
+      "subject": "freehand: add MiniMax Code update to the thread (README TL;DR, claims with page references)",
+      "kinds": [
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-14",
+      "sec": 1797263303,
+      "where": "site",
+      "hash": "58def77",
+      "subject": "vibelog/freehand: add MiniMax Code update (same M4 in eight harnesses, context-bill mechanisms, labelled pseudocode)",
+      "kinds": [
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-14",
+      "sec": 1797264272,
+      "where": "site",
+      "hash": "cf00f02",
+      "subject": "Site-wide Ask the corpus: one index, one endpoint, one box on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-14",
+      "sec": 1797276443,
+      "where": "site",
+      "hash": "9ac0fa4",
+      "subject": "Ask the corpus: float the site-wide box as a bottom-right launcher and panel",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-14",
+      "sec": 1797278139,
+      "where": "site",
+      "hash": "b97c9c3",
+      "subject": "Ask the corpus: launcher on every page, per-page example questions, full-page /ask/ view, and new corpus sources",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-15",
+      "sec": 1797323680,
+      "where": "site",
+      "hash": "55e6fd3",
+      "subject": "Ask /ask/: suggested questions as chips in a theme card with CSS-only radio tabs",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-15",
+      "sec": 1797325892,
+      "where": "site",
+      "hash": "2d6815d",
+      "subject": "Ask the corpus: replace the widget's small Full search link with a visible Ask in full view arrow link",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-15",
+      "sec": 1797326157,
+      "where": "site",
+      "hash": "bfb4dd1",
+      "subject": "Ask /ask/: put the whole Ask feature in one card like the old Ask the sources card; add highlight-to-ask",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-15",
+      "sec": 1797326601,
+      "where": "site",
+      "hash": "9895e8c",
+      "subject": "Ask the corpus: keep the Ask in full view link in the panel header so it stays visible while reading results",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-15",
+      "sec": 1797328378,
+      "where": "site",
+      "hash": "c2069f1",
+      "subject": "Ask the corpus: expand small highlight-to-ask selections to the sentences they touch",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-15",
+      "sec": 1797330030,
+      "where": "site",
+      "hash": "a47fc09",
+      "subject": "Ask the corpus: ignore actions while a search is pending, and leave quote labels out of expanded selections",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "freehand",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-08",
+      "sec": 1796768583,
+      "where": "repo",
+      "hash": "e27b09c",
+      "subject": "hilbnets: toy, reference implementation, TL;DR with sources",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-08",
+      "sec": 1796769743,
+      "where": "site",
+      "hash": "e40f1f3",
+      "subject": "VibeLog post: HilbNets, align then compare (ring toy with TL;DR of the paper's results)",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-08",
+      "sec": 1796769916,
+      "where": "site",
+      "hash": "8ad33a4",
+      "subject": "VibeLog: list freehand, evalopt, context and hilbnets on the index; register routes (PAGE_PATHS, sitemap, llms.txt, llms-full.txt, markdown); shorter HilbNets TL;DR with a sources toggle; TL;DR headings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-08",
+      "sec": 1796769927,
+      "where": "site",
+      "hash": "2e2fd33",
+      "subject": "VibeLog: refresh HilbNets markdown snapshot",
+      "kinds": [
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-08",
+      "sec": 1796770258,
+      "where": "repo",
+      "hash": "225057d",
+      "subject": "hilbnets: shorter TL;DR matching the page",
+      "kinds": [
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796803330,
+      "where": "site",
+      "hash": "fe68fbb",
+      "subject": "VibeLog posts: show started and last-updated dates",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796803342,
+      "where": "site",
+      "hash": "e777e2d",
+      "subject": "VibeLog: refresh post markdown snapshots (started/updated dates)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796808192,
+      "where": "site",
+      "hash": "ff338a9",
+      "subject": "Nav: add VibeLog tab on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796808581,
+      "where": "site",
+      "hash": "9a18a64",
+      "subject": "Nav: label Perplexity as PPL",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796811595,
+      "where": "site",
+      "hash": "6388053",
+      "subject": "Phones: full-width About Ask field, wrapping Representations tabs, 24px touch targets",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796811889,
+      "where": "repo",
+      "hash": "8030184",
+      "subject": "fix: address math, harness, simulation, and trace-reporting audit findings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796812021,
+      "where": "site",
+      "hash": "09106f7",
+      "subject": "fix(vibelog): sync math, sim, and trace-caveat audit fixes with vibelog#1",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796812973,
+      "where": "repo",
+      "hash": "38fdb65",
+      "subject": "docs: add SciPhi-lens geometry, holonomy, and requisite-variety notes",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796812977,
+      "where": "site",
+      "hash": "5538dce",
+      "subject": "docs(vibelog): add SciPhi-lens geometry, holonomy, and requisite-variety notes",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796825135,
+      "where": "repo",
+      "hash": "f546ac1",
+      "subject": "fix: address PR review items across context, freehand, hilbnets, and theta-map",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-09",
+      "sec": 1796825138,
+      "where": "site",
+      "hash": "ead4ac6",
+      "subject": "fix(vibelog): address PR review items across context, freehand, hilbnets, and theta-map",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-10",
+      "sec": 1796919731,
+      "where": "site",
+      "hash": "3be042a",
+      "subject": "VibeLog: collapsible TL;DR bullets (native details/summary)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-12",
+      "sec": 1797030261,
+      "where": "site",
+      "hash": "7d22513",
+      "subject": "Make alignment a full VibeLog article and group the four cybernetics pages in one menu",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-14",
+      "sec": 1797264272,
+      "where": "site",
+      "hash": "cf00f02",
+      "subject": "Site-wide Ask the corpus: one index, one endpoint, one box on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-14",
+      "sec": 1797276443,
+      "where": "site",
+      "hash": "9ac0fa4",
+      "subject": "Ask the corpus: float the site-wide box as a bottom-right launcher and panel",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-14",
+      "sec": 1797278139,
+      "where": "site",
+      "hash": "b97c9c3",
+      "subject": "Ask the corpus: launcher on every page, per-page example questions, full-page /ask/ view, and new corpus sources",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-15",
+      "sec": 1797323680,
+      "where": "site",
+      "hash": "55e6fd3",
+      "subject": "Ask /ask/: suggested questions as chips in a theme card with CSS-only radio tabs",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-15",
+      "sec": 1797325892,
+      "where": "site",
+      "hash": "2d6815d",
+      "subject": "Ask the corpus: replace the widget's small Full search link with a visible Ask in full view arrow link",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-15",
+      "sec": 1797326157,
+      "where": "site",
+      "hash": "bfb4dd1",
+      "subject": "Ask /ask/: put the whole Ask feature in one card like the old Ask the sources card; add highlight-to-ask",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-15",
+      "sec": 1797326601,
+      "where": "site",
+      "hash": "9895e8c",
+      "subject": "Ask the corpus: keep the Ask in full view link in the panel header so it stays visible while reading results",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-15",
+      "sec": 1797328378,
+      "where": "site",
+      "hash": "c2069f1",
+      "subject": "Ask the corpus: expand small highlight-to-ask selections to the sentences they touch",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-15",
+      "sec": 1797330030,
+      "where": "site",
+      "hash": "a47fc09",
+      "subject": "Ask the corpus: ignore actions while a search is pending, and leave quote labels out of expanded selections",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "hilbnets",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797324551,
+      "where": "repo",
+      "hash": "9c7fd11",
+      "subject": "jev-pydantic-dspy: research code for the Jev / Pydantic / DSPy comparison (VibeLog thread, part 1)",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797324562,
+      "where": "site",
+      "hash": "4e1c907",
+      "subject": "vibelog/jev-pydantic-dspy: draft first post of the Jev / Pydantic / DSPy thread (preview only; headline and framing placeholders for Cameron)",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797325861,
+      "where": "site",
+      "hash": "94f4b4f",
+      "subject": "vibelog/jev-pydantic-dspy: use the page stylesheet class names so cards, notes and snippets are styled",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797325917,
+      "where": "site",
+      "hash": "c90694f",
+      "subject": "vibelog/jev-pydantic-dspy: separate snippet block class from its container so the snippet picker works",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797325964,
+      "where": "site",
+      "hash": "1b8aaf1",
+      "subject": "vibelog/jev-pydantic-dspy: narrower passage column and a swipe hint on phones",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797326015,
+      "where": "site",
+      "hash": "ed39513",
+      "subject": "vibelog/jev-pydantic-dspy: bump asset version",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797326078,
+      "where": "site",
+      "hash": "c5e0d60",
+      "subject": "vibelog/jev-pydantic-dspy: fixed table layout on phones so the per-pair numbers are reachable",
+      "kinds": [
+        "demo",
+        "fix"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797326129,
+      "where": "site",
+      "hash": "b7a6125",
+      "subject": "vibelog/jev-pydantic-dspy: set the passage column width from the header row on phones",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797328129,
+      "where": "site",
+      "hash": "68bf1bd",
+      "subject": "vibelog/jev-pydantic-dspy: title the post \"Jev, DSPy and Pydantic tooling\" (descriptive, can change later)",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797328133,
+      "where": "repo",
+      "hash": "3a449ff",
+      "subject": "jev-pydantic-dspy: README title \"Jev, DSPy and Pydantic tooling\"",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797329148,
+      "where": "site",
+      "hash": "e3c7896",
+      "subject": "vibelog/jev-pydantic-dspy: add Cameron's framing line",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797329863,
+      "where": "site",
+      "hash": "c63c724",
+      "subject": "VibeLog: publish \"Jev, DSPy and Pydantic tooling\" (/vibelog/jev-pydantic-dspy/) and register it in the index, sitemap, llms.txt, PAGE_PATHS and Ask examples",
+      "kinds": [
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797330145,
+      "where": "site",
+      "hash": "4b52d8f",
+      "subject": "vibelog/jev-pydantic-dspy: rebuild from a fresh pipeline run; TL;DR, key numbers and latency text now regenerate from summary.json; link the code on main",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797330166,
+      "where": "repo",
+      "hash": "f314d14",
+      "subject": "jev-pydantic-dspy: add rerun.py (one-command relabel/rerun and page rebuild); refresh results from a pipeline run",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "jev-pydantic-dspy",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-10",
+      "sec": 1796903831,
+      "where": "repo",
+      "hash": "c0e7f18",
+      "subject": "multi-agent-governance: rulebook and rate-limit toys after Anthropic's multi-agent governance study",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-10",
+      "sec": 1796903840,
+      "where": "site",
+      "hash": "ce13918",
+      "subject": "VibeLog: Rules, prices or plumbing? Governing a team of agents",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-10",
+      "sec": 1796904129,
+      "where": "site",
+      "hash": "507b09e",
+      "subject": "VibeLog multi-agent-governance: fact-check fixes",
+      "kinds": [
+        "demo",
+        "fix"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-10",
+      "sec": 1796904132,
+      "where": "repo",
+      "hash": "fce1d79",
+      "subject": "multi-agent-governance: fact-check fixes to README and claims",
+      "kinds": [
+        "fix"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-10",
+      "sec": 1796919731,
+      "where": "site",
+      "hash": "3be042a",
+      "subject": "VibeLog: collapsible TL;DR bullets (native details/summary)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-12",
+      "sec": 1797030261,
+      "where": "site",
+      "hash": "7d22513",
+      "subject": "Make alignment a full VibeLog article and group the four cybernetics pages in one menu",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-14",
+      "sec": 1797264272,
+      "where": "site",
+      "hash": "cf00f02",
+      "subject": "Site-wide Ask the corpus: one index, one endpoint, one box on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-14",
+      "sec": 1797276443,
+      "where": "site",
+      "hash": "9ac0fa4",
+      "subject": "Ask the corpus: float the site-wide box as a bottom-right launcher and panel",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-14",
+      "sec": 1797278139,
+      "where": "site",
+      "hash": "b97c9c3",
+      "subject": "Ask the corpus: launcher on every page, per-page example questions, full-page /ask/ view, and new corpus sources",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797323680,
+      "where": "site",
+      "hash": "55e6fd3",
+      "subject": "Ask /ask/: suggested questions as chips in a theme card with CSS-only radio tabs",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797325892,
+      "where": "site",
+      "hash": "2d6815d",
+      "subject": "Ask the corpus: replace the widget's small Full search link with a visible Ask in full view arrow link",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797326157,
+      "where": "site",
+      "hash": "bfb4dd1",
+      "subject": "Ask /ask/: put the whole Ask feature in one card like the old Ask the sources card; add highlight-to-ask",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797326601,
+      "where": "site",
+      "hash": "9895e8c",
+      "subject": "Ask the corpus: keep the Ask in full view link in the panel header so it stays visible while reading results",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797328378,
+      "where": "site",
+      "hash": "c2069f1",
+      "subject": "Ask the corpus: expand small highlight-to-ask selections to the sentences they touch",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797330030,
+      "where": "site",
+      "hash": "a47fc09",
+      "subject": "Ask the corpus: ignore actions while a search is pending, and leave quote labels out of expanded selections",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797331256,
+      "where": "site",
+      "hash": "185c55a",
+      "subject": "Let readers test what counts as a smaller rulebook",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797331261,
+      "where": "site",
+      "hash": "d1c25ca",
+      "subject": "Regenerate governance article Markdown",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797336748,
+      "where": "site",
+      "hash": "0aa969d",
+      "subject": "Governance VibeLog: fit the six-run comparison table on phones",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "multi-agent-governance",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-08",
+      "sec": 1796749577,
+      "where": "site",
+      "hash": "b1205b9",
+      "subject": "Add /theta-map/: interactive map of 50,000 networks placed by Weight Space Labs' Theta",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-08",
+      "sec": 1796749788,
+      "where": "site",
+      "hash": "b80d218",
+      "subject": "theta-map: square stage, legend and readouts beside the map on wide screens, non-overlapping landmark labels, build README",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-08",
+      "sec": 1796752078,
+      "where": "site",
+      "hash": "906e551",
+      "subject": "theta-map: landmarks (ResNet-18, ResNet-18 on CIFAR-10, Whisper tiny, MiniLM) embedded at 200M, 1B and 3B",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-08",
+      "sec": 1796756003,
+      "where": "site",
+      "hash": "84a80c6",
+      "subject": "theta-map: per-label distance matrix (exact mean pairwise cosine distance in 128-d, all 50k) below the map; map fits a 1280x800 first view",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-08",
+      "sec": 1796757691,
+      "where": "site",
+      "hash": "e233d18",
+      "subject": "Add /vibe-lab/ index and move the Theta map to /vibe-lab/theta-map/ (first vibe post); old /theta-map/ removed with no redirect",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-08",
+      "sec": 1796757785,
+      "where": "site",
+      "hash": "547de23",
+      "subject": "Vibe-post badge reads 'Vibe post · quick experiment'; drop the duplicate note line",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-08",
+      "sec": 1796768413,
+      "where": "site",
+      "hash": "b98ee09",
+      "subject": "Rename /vibe-lab/ to /vibelog/ (VibeLog); add index explainer and Theta-map TL;DR; move build scripts to the vibelog repo; add VibeLog how-to and listing test",
+      "kinds": [
+        "demo",
+        "tldr"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-08",
+      "sec": 1796768711,
+      "where": "repo",
+      "hash": "d5ab892",
+      "subject": "theta-map: build scripts and README with TL;DR",
+      "kinds": [
+        "tldr",
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796803328,
+      "where": "repo",
+      "hash": "6f075d5",
+      "subject": "README: interactive TL;DRs, threads and the activity meter; curated by The SciPhi Initiative",
+      "kinds": [
+        "other"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796803330,
+      "where": "site",
+      "hash": "fe68fbb",
+      "subject": "VibeLog posts: show started and last-updated dates",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796803342,
+      "where": "site",
+      "hash": "e777e2d",
+      "subject": "VibeLog: refresh post markdown snapshots (started/updated dates)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796808192,
+      "where": "site",
+      "hash": "ff338a9",
+      "subject": "Nav: add VibeLog tab on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796808581,
+      "where": "site",
+      "hash": "9a18a64",
+      "subject": "Nav: label Perplexity as PPL",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796811595,
+      "where": "site",
+      "hash": "6388053",
+      "subject": "Phones: full-width About Ask field, wrapping Representations tabs, 24px touch targets",
+      "kinds": [
+        "demo"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796811889,
+      "where": "repo",
+      "hash": "8030184",
+      "subject": "fix: address math, harness, simulation, and trace-reporting audit findings",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796812021,
+      "where": "site",
+      "hash": "09106f7",
+      "subject": "fix(vibelog): sync math, sim, and trace-caveat audit fixes with vibelog#1",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796812973,
+      "where": "repo",
+      "hash": "38fdb65",
+      "subject": "docs: add SciPhi-lens geometry, holonomy, and requisite-variety notes",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796812977,
+      "where": "site",
+      "hash": "5538dce",
+      "subject": "docs(vibelog): add SciPhi-lens geometry, holonomy, and requisite-variety notes",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796825135,
+      "where": "repo",
+      "hash": "f546ac1",
+      "subject": "fix: address PR review items across context, freehand, hilbnets, and theta-map",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796825138,
+      "where": "site",
+      "hash": "ead4ac6",
+      "subject": "fix(vibelog): address PR review items across context, freehand, hilbnets, and theta-map",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796826464,
+      "where": "site",
+      "hash": "268b31f",
+      "subject": "VibeLog tidy: reader-followable Theta §5.1 citation, accurate offset wording, exact freehand failure count",
+      "kinds": [
+        "tldr",
+        "fix"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-09",
+      "sec": 1796826477,
+      "where": "repo",
+      "hash": "c4d48b4",
+      "subject": "Tidy: reader-followable Theta §5.1 citation, accurate offset wording, exact freehand failure count",
+      "kinds": [
+        "tldr",
+        "fix"
+      ],
+      "counted": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-10",
+      "sec": 1796919731,
+      "where": "site",
+      "hash": "3be042a",
+      "subject": "VibeLog: collapsible TL;DR bullets (native details/summary)",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-12",
+      "sec": 1797030261,
+      "where": "site",
+      "hash": "7d22513",
+      "subject": "Make alignment a full VibeLog article and group the four cybernetics pages in one menu",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-14",
+      "sec": 1797264272,
+      "where": "site",
+      "hash": "cf00f02",
+      "subject": "Site-wide Ask the corpus: one index, one endpoint, one box on every page",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-14",
+      "sec": 1797276443,
+      "where": "site",
+      "hash": "9ac0fa4",
+      "subject": "Ask the corpus: float the site-wide box as a bottom-right launcher and panel",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-14",
+      "sec": 1797278139,
+      "where": "site",
+      "hash": "b97c9c3",
+      "subject": "Ask the corpus: launcher on every page, per-page example questions, full-page /ask/ view, and new corpus sources",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-15",
+      "sec": 1797323680,
+      "where": "site",
+      "hash": "55e6fd3",
+      "subject": "Ask /ask/: suggested questions as chips in a theme card with CSS-only radio tabs",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-15",
+      "sec": 1797325892,
+      "where": "site",
+      "hash": "2d6815d",
+      "subject": "Ask the corpus: replace the widget's small Full search link with a visible Ask in full view arrow link",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-15",
+      "sec": 1797326157,
+      "where": "site",
+      "hash": "bfb4dd1",
+      "subject": "Ask /ask/: put the whole Ask feature in one card like the old Ask the sources card; add highlight-to-ask",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-15",
+      "sec": 1797326601,
+      "where": "site",
+      "hash": "9895e8c",
+      "subject": "Ask the corpus: keep the Ask in full view link in the panel header so it stays visible while reading results",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-15",
+      "sec": 1797328378,
+      "where": "site",
+      "hash": "c2069f1",
+      "subject": "Ask the corpus: expand small highlight-to-ask selections to the sentences they touch",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-15",
+      "sec": 1797330030,
+      "where": "site",
+      "hash": "a47fc09",
+      "subject": "Ask the corpus: ignore actions while a search is pending, and leave quote labels out of expanded selections",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-15",
+      "sec": 1797332110,
+      "where": "site",
+      "hash": "f65de57",
+      "subject": "Web Analytics: the Worker adds the Cloudflare beacon to every HTML page; remove the 21 hardcoded copies",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    },
+    {
+      "slug": "theta-map",
+      "date": "2026-12-15",
+      "sec": 1797337456,
+      "where": "site",
+      "hash": "ecb312c",
+      "subject": "VibeLog: git-derived dates, relative heat, cookieless view counts, generated index and post lists",
+      "kinds": [
+        "sweep"
+      ],
+      "counted": false,
+      "sweep": true
+    }
+  ],
+  "steering": [
+    {
+      "date": "2026-12-09",
+      "kind": "comment",
+      "text": "Posts don't have to be one per paper: direct follow-ups or closely related papers (e.g. the Plato's Key theme) can iterate on one VibeLog thread. No pick/pass given yet for the three picks.",
+      "source": "pipeline.md",
+      "line": 26,
+      "section": "Cameron's comment on 2026-12-09 picks",
+      "posts": []
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "flag",
+      "text": "2026-12-09: Cameron asked about the MIT JAZ paper (recursive agents via Python `invoke`), https://arxiv.org/abs/2609.26891 | harness engineering | not yet developed; candidate for harness thread with Freehand.",
+      "source": "pipeline.md",
+      "line": 27,
+      "section": "Cameron's comment on 2026-12-09 picks",
+      "posts": [
+        "freehand"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "flag",
+      "text": "2026-12-09: Cameron flagged Philipp Schmid's talk (1 bash tool, 574-token system prompt) https://x.com/_philschmid/status/2130539342699667668 | harness thread candidate with Freehand + JAZ",
+      "source": "pipeline.md",
+      "line": 28,
+      "section": "Cameron's comment on 2026-12-09 picks",
+      "posts": [
+        "freehand"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "review",
+      "text": "Review (sciphi-pro #44 + vibelog #1): not merge-ready yet",
+      "url": "https://github.com/CameronBeebe/sciphi-pro/pull/44#issuecomment-7553179178",
+      "source": "sciphi-pro PR #44 review comment",
+      "posts": []
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "pick",
+      "text": "Anthropic, \"The political economy of multi-agent governance\" (Hall, Wang, Zou, McCain, Ganguli; Dec 9, 2026): https://www.anthropic.com/research/multi-agent-governance | code: https://github.com/anthropics/multi-agent-political-economy (Apache-2.0) | thread: https://x.com/ahall_research/status/2130724703157273020 | multi-agent coordination, Hayek's knowledge problem, open adaptive systems, harness mechanics vs rules vs incentives | toy + live cheap-model demo | picked by Cameron (design + prototype drafted in vibelog-repo branch `multi-agent-governance`, not pushed)",
+      "source": "pipeline.md",
+      "line": 38,
+      "section": "2026-12-10 — Cameron-initiated pick (not from the daily scan)",
+      "posts": [
+        "multi-agent-governance"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "preference",
+      "text": "Cameron's wording, verbatim: \"we could try a vibelog building on this with e.g. anti-bureaucratic pro-coordination pro-market incentive skills...\"",
+      "source": "pipeline.md",
+      "line": 39,
+      "section": "2026-12-10 — Cameron-initiated pick (not from the daily scan)",
+      "posts": []
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "decision",
+      "text": "His reason (his framing): pro-market, anti-bureaucratic, pro-coordination incentive skills as a direct test of the paper's \"rules beat incentives\" takeaway.",
+      "source": "pipeline.md",
+      "line": 40,
+      "section": "2026-12-10 — Cameron-initiated pick (not from the daily scan)",
+      "posts": []
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "scope",
+      "text": "Added scope from Cameron (relayed Dec 10): check whether Anthropic tried harness-level mechanics (scaffolding around the agents, not prompts); if they skipped them, add a harness-mechanics arm next to the rules and incentives arms.",
+      "source": "pipeline.md",
+      "line": 41,
+      "section": "2026-12-10 — Cameron-initiated pick (not from the daily scan)",
+      "posts": [
+        "multi-agent-governance"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "pr",
+      "text": "VibeLog: collapsible TL;DR bullets: Makes the TL;DR on every VibeLog post collapsible, as you asked: \"some of the Tldrs on vibelog are quite long and I have to scroll past to get to interactive. We can make them expandable (or nests of expandable since each bullet doesn't need to show all at once…)\".",
+      "url": "https://github.com/CameronBeebe/sciphi-pro/pull/46",
+      "source": "sciphi-pro PR #46",
+      "posts": []
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "preference",
+      "text": "Cameron's wording, verbatim: \"lets keep on harness stuff, i've seen many people referencing the freehand paper, so i think i need to prioritize time there. i just haven't seen a coherent explicit argument why harnesses will be obsolete, i think this is partly due to usage of the word... because i just don't see how the harness can be obsoleted so i feel like i'm missing their argument or we are talking past\"",
+      "source": "pipeline.md",
+      "line": 51,
+      "section": "2026-12-11 — Cameron's preference",
+      "posts": [
+        "freehand"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "preference",
+      "text": "Effect: keep VibeLog on harness topics; prioritize the Freehand paper (2612.02442, already developed) and the \"harnesses will be obsolete\" discourse. Dec 11 pick 2 (ASSAY 2612.17171) and the earlier harness picks (HarnessNet 2612.12582, HarnessTax 2612.05657) fit this priority; no explicit pick/pass on the Dec 9–11 scan picks. Pick 1 (Jev typed plans) and pick 3 (collusion) are not harness-first.",
+      "source": "pipeline.md",
+      "line": 52,
+      "section": "2026-12-11 — Cameron's preference",
+      "posts": [
+        "assay",
+        "freehand"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "preference",
+      "text": "Related: his X posts the same morning (10:31 and 10:37 CET) quoting @jack's \"the harness only exists to make up for current model gaps\": https://x.com/BeebsMemes/status/2131321052236063108 and https://x.com/BeebsMemes/status/2131322466068820421. Saved verbatim in /workspace/notes/harness-obsolescence.md.",
+      "source": "pipeline.md",
+      "line": 53,
+      "section": "2026-12-11 — Cameron's preference",
+      "posts": []
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "pick",
+      "text": "2026-12-11: Picked ASSAY (arXiv:2612.17171) — top harness-research pick from Dec 11 scan; built in sciphi-pro #47 and vibelog #3. Also picked JAZ (arXiv:2609.26891) to fold into the Freehand harness thread.",
+      "source": "pipeline.md",
+      "line": 54,
+      "section": "2026-12-11 — Cameron's preference",
+      "posts": [
+        "assay",
+        "freehand"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "flag",
+      "text": "The Interplay of Harness Design and Post-Training in LLM Agents (Kim, Choi, Lee, Jun, Kim, Park; Jun/Sep 2026): https://arxiv.org/abs/2606.25447 | harness engineering, post-training under tool-environment shifts (ALFWorld) | candidate (flagged by Cameron, \"yes add that to the pipe\")",
+      "source": "pipeline.md",
+      "line": 65,
+      "section": "2026-12-12 — Cameron-flagged candidate",
+      "posts": []
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "commit",
+      "text": "Restore Cameron’s original opening sentence in the alignment article",
+      "posts": [
+        "alignment"
+      ],
+      "url": "https://github.com/CameronBeebe/sciphi-pro/commit/131f5aa1477dbd9ca3781b76d1c7eb912bf859cf",
+      "hash": "131f5aa",
+      "source": "commit 131f5aa"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "commit",
+      "text": "Use Cameron’s framing of user intent, harness control and negotiated values, with Hayek citations",
+      "posts": [
+        "alignment"
+      ],
+      "url": "https://github.com/CameronBeebe/sciphi-pro/commit/b4af18a2a8de3f7c29a81d44b7779c9108fe4c38",
+      "hash": "b4af18a",
+      "source": "commit b4af18a"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "pick",
+      "text": "Picked MiniMax Code: Harness Engineering for Agent Efficiency (MiniMax, arXiv:2612.13801, v1 Dec 8): https://arxiv.org/abs/2612.13801 | surfaced by Cameron from alphaXiv on X (https://x.com/askalphaxiv/status/2132479643408322990) | harness engineering; fits his harness-is-the-product view | Cameron said \"yes\" to adding it to the Freehand harness thread, like JAZ. Added as the thread's second update (sciphi-pro 58def77, vibelog ab6c1e6).",
+      "source": "pipeline.md",
+      "line": 82,
+      "section": "2026-12-14 — Cameron-flagged pick (via X)",
+      "posts": [
+        "freehand"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "flag",
+      "text": "2026-12-14 21:09 CET, Cameron flagged (interest, not yet picked): Scaler 1, a rank-32 LoRA on Inkling-2-Mini for \"Weight-Space Programming\", where a model inspects a neural net and writes Python directly against its weights (252 held-out tasks, solves 112 -> 151). https://x.com/HassamAbdulGani/status/2132316546626408677. Cameron: \"we should be thinking about this stuff too and how to leverage/experiment\". Ties: harness-vs-weights view, effective representations (regressions within a rotation).",
+      "source": "pipeline.md",
+      "line": 84,
+      "section": "2026-12-14 — Cameron-flagged pick (via X)",
+      "posts": []
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "pick",
+      "text": "2026-12-14 21:09 CET, Cameron PICKED for VibeLog candidate list: NVIDIA cuOpt agent skill (coding agent turns an optimization problem into a reusable algorithm; production-planning optimality gap 86.2% -> 0.67%). https://x.com/NVIDIAAI/status/2132536467008504119. Angle: agent + skill + solver (harness) producing the result, not the model alone; toy planning problem with shrinking optimality gap. Note: cuOpt needs NVIDIA GPU or NVIDIA hosted service, not Cloudflare Workers.",
+      "source": "pipeline.md",
+      "line": 86,
+      "section": "2026-12-14 — Cameron-flagged pick (via X)",
+      "posts": []
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "pick",
+      "text": "2026-12-14 21:12 CET, Cameron PICKED Scaler 1 weight-space programming (https://x.com/HassamAbdulGani/status/2132316546626408677) as HIGH priority, \"start cooking on\". Angle: harness vs weights; tie to his two-regressions-within-a-rotation illustration.",
+      "source": "pipeline.md",
+      "line": 88,
+      "section": "2026-12-14 — Cameron-flagged pick (via X)",
+      "posts": []
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "commit",
+      "text": "vibelog/jev-pydantic-dspy: add Cameron's framing line",
+      "posts": [
+        "jev-pydantic-dspy"
+      ],
+      "url": "https://github.com/CameronBeebe/sciphi-pro/commit/e3c78962e3eff2304f27903a19fb5af039e320fc",
+      "hash": "e3c7896",
+      "source": "commit e3c7896"
+    }
+  ],
+  "tips": {
+    "src": "https://ai.google/static/documents/AIinScience2.0.pdf",
+    "title": "AI in Science: Early Insights, v2",
+    "ideas": [
+      {
+        "text": "Split the pipeline by tool type. Use the LLM for scanning, TL;DR and drafting. Use deterministic code for extraction, chunking, counts and checks, the way specialized tools handle prediction while agents handle evaluation (pp. 19, 22)."
+      },
+      {
+        "text": "Add a verification stage run by an agent, with a fixed checklist. Check every TL;DR claim and number against the paper text, and every demo against its stated behaviour. Agents already spend about 12% of their tasks on data audits, testing and review (p. 28). Verification is where time is lost (p. 35)."
+      },
+      {
+        "text": "Let a cheap first pass over-generate, then audit it. For corpus indexing and claim extraction, collect candidates broadly, then have a model audit each one, as the report's detector did before removing 3.9% false positives (p. 57)."
+      },
+      {
+        "text": "Evaluate classifiers at the right granularity. For page-hint or task labels, score coarse labels separately from fine ones, and expect accuracy to drop with depth (67% → 24%, p. 56). Use synthetic validation sets with positive and negative controls, as the report did (pp. 54, 56)."
+      },
+      {
+        "text": "Budget for loops. Build and eval steps for demos are iterative: computational workflows loop 60–80% more than average (p. 30). Make the build → check → fix loop automatic, with a cap on rounds."
+      },
+      {
+        "text": "Keep Cameron as the judge. The report expects the human role to shift to \"choosing the question, assessing the outputs and deciding next steps\" (p. 43). The pipeline should end with a short review packet: claims, sources, demo and eval results, rather than publishing on its own."
+      }
+    ]
+  },
+  "stages": [
+    {
+      "id": "scan",
+      "name": "Paper scan",
+      "who": "agent: daily scan proposes papers",
+      "evidence": [
+        {
+          "src": "pipeline",
+          "found": true
+        },
+        {
+          "src": "repoReadme",
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "name": "Pick",
+      "who": "Cameron picks",
+      "evidence": [
+        {
+          "src": "pipeline",
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "tldr",
+      "name": "TL;DR",
+      "who": "agent drafts; checked against the paper",
+      "evidence": [
+        {
+          "src": "repoReadme",
+          "found": true
+        },
+        {
+          "src": "docs",
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "demo",
+      "name": "Demo",
+      "who": "agent builds",
+      "evidence": [
+        {
+          "src": "repoReadme",
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "name": "Checks",
+      "who": "scripts and tests",
+      "evidence": [
+        {
+          "src": "docs",
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Review",
+      "who": "Cameron reviews",
+      "evidence": [
+        {
+          "src": "docs",
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "publish",
+      "name": "Publish",
+      "who": "merge to main; Cloudflare Workers Builds deploys",
+      "evidence": [
+        {
+          "src": "docs",
+          "found": true
+        }
+      ]
+    }
+  ]
+}
