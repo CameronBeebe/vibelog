@@ -1,4 +1,4 @@
-# Jev, Pydantic and DSPy: one small judgment through each stack
+# Jev, DSPy and Pydantic tooling
 
 Research code behind the first post of a VibeLog thread comparing Jev, Pydantic and DSPy and their combinations: sciphi.pro/vibelog/jev-pydantic-dspy/ (preview while in review). It is a living comparison: later posts will add tasks, stacks and runs.
 
