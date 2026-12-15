@@ -9,7 +9,7 @@
    "label": "Raw Jev (stdlib HTTP)",
    "all": {
     "n": 24,
-    "brier": 0.0232,
+    "brier": 0.0231,
     "correct": 23,
     "review": 1,
     "wrong": 0,
@@ -18,15 +18,15 @@
    },
    "test": {
     "n": 12,
-    "brier": 0.0193,
+    "brier": 0.0157,
     "correct": 12,
     "review": 0,
     "wrong": 0,
     "accuracy": 1.0,
     "accuracy_decided": 1.0
    },
-   "median_seconds": 0.119,
-   "wall_seconds": 0.3,
+   "median_seconds": 0.122,
+   "wall_seconds": 0.89,
    "mean_input_tokens": 443,
    "cost_usd_per_case": 1.861e-05,
    "loc": 8,
@@ -37,7 +37,7 @@
    "label": "Jev + Pydantic validation",
    "all": {
     "n": 24,
-    "brier": 0.0252,
+    "brier": 0.0265,
     "correct": 23,
     "review": 1,
     "wrong": 0,
@@ -46,26 +46,26 @@
    },
    "test": {
     "n": 12,
-    "brier": 0.019,
+    "brier": 0.0201,
     "correct": 12,
     "review": 0,
     "wrong": 0,
     "accuracy": 1.0,
     "accuracy_decided": 1.0
    },
-   "median_seconds": 0.123,
-   "wall_seconds": 0.35,
+   "median_seconds": 0.129,
+   "wall_seconds": 1.22,
    "mean_input_tokens": 443,
    "cost_usd_per_case": 1.861e-05,
    "loc": 9,
-   "mean_abs_diff_vs_raw": 0.0071,
-   "max_abs_diff_vs_raw": 0.04
+   "mean_abs_diff_vs_raw": 0.0092,
+   "max_abs_diff_vs_raw": 0.05
   },
   "pydantic_ai": {
    "label": "Pydantic AI with Jev",
    "all": {
     "n": 24,
-    "brier": 0.0293,
+    "brier": 0.0294,
     "correct": 22,
     "review": 2,
     "wrong": 0,
@@ -74,26 +74,26 @@
    },
    "test": {
     "n": 12,
-    "brier": 0.0271,
+    "brier": 0.0268,
     "correct": 12,
     "review": 0,
     "wrong": 0,
     "accuracy": 1.0,
     "accuracy_decided": 1.0
    },
-   "median_seconds": 0.133,
-   "wall_seconds": 0.82,
+   "median_seconds": 0.248,
+   "wall_seconds": 1.4,
    "mean_input_tokens": 398,
    "cost_usd_per_case": 1.672e-05,
    "loc": 10,
-   "mean_abs_diff_vs_raw": 0.0521,
-   "max_abs_diff_vs_raw": 0.17
+   "mean_abs_diff_vs_raw": 0.0517,
+   "max_abs_diff_vs_raw": 0.18
   },
   "pai_desc": {
    "label": "Pydantic AI, criteria in the description",
    "all": {
     "n": 24,
-    "brier": 0.0273,
+    "brier": 0.0272,
     "correct": 22,
     "review": 2,
     "wrong": 0,
@@ -102,26 +102,26 @@
    },
    "test": {
     "n": 12,
-    "brier": 0.0251,
+    "brier": 0.023,
     "correct": 12,
     "review": 0,
     "wrong": 0,
     "accuracy": 1.0,
     "accuracy_decided": 1.0
    },
-   "median_seconds": 0.123,
-   "wall_seconds": 0.3,
+   "median_seconds": 0.4,
+   "wall_seconds": 1.81,
    "mean_input_tokens": 473,
    "cost_usd_per_case": 1.987e-05,
    "loc": 10,
-   "mean_abs_diff_vs_raw": 0.0312,
-   "max_abs_diff_vs_raw": 0.13
+   "mean_abs_diff_vs_raw": 0.025,
+   "max_abs_diff_vs_raw": 0.11
   },
   "dspy": {
    "label": "DSPy with Jev",
    "all": {
     "n": 24,
-    "brier": 0.0246,
+    "brier": 0.0233,
     "correct": 23,
     "review": 1,
     "wrong": 0,
@@ -130,48 +130,48 @@
    },
    "test": {
     "n": 12,
-    "brier": 0.0194,
+    "brier": 0.0175,
     "correct": 12,
     "review": 0,
     "wrong": 0,
     "accuracy": 1.0,
     "accuracy_decided": 1.0
    },
-   "median_seconds": 0.231,
-   "wall_seconds": 0.88,
+   "median_seconds": 0.239,
+   "wall_seconds": 2.58,
    "mean_input_tokens": null,
    "cost_usd_per_case": null,
    "loc": 14,
-   "mean_abs_diff_vs_raw": 0.0192,
-   "max_abs_diff_vs_raw": 0.09
+   "mean_abs_diff_vs_raw": 0.0158,
+   "max_abs_diff_vs_raw": 0.07
   },
   "evals": {
    "label": "Pydantic Evals, Jev as judge",
    "all": {
     "n": 24,
-    "brier": 0.0272,
-    "correct": 23,
-    "review": 1,
+    "brier": 0.0306,
+    "correct": 21,
+    "review": 3,
     "wrong": 0,
-    "accuracy": 0.958,
+    "accuracy": 0.875,
     "accuracy_decided": 1.0
    },
    "test": {
     "n": 12,
-    "brier": 0.0244,
-    "correct": 12,
-    "review": 0,
+    "brier": 0.0276,
+    "correct": 11,
+    "review": 1,
     "wrong": 0,
-    "accuracy": 1.0,
+    "accuracy": 0.917,
     "accuracy_decided": 1.0
    },
-   "median_seconds": 0.226,
-   "wall_seconds": 0.58,
+   "median_seconds": 0.26,
+   "wall_seconds": 2.35,
    "mean_input_tokens": null,
    "cost_usd_per_case": null,
    "loc": 13,
-   "mean_abs_diff_vs_raw": 0.0546,
-   "max_abs_diff_vs_raw": 0.18
+   "mean_abs_diff_vs_raw": 0.0537,
+   "max_abs_diff_vs_raw": 0.2
   }
  },
  "repeat_noise": {
@@ -189,19 +189,19 @@
    "split": "tune",
    "borderline": false,
    "supports": {
-    "raw": 0.94,
-    "jev_pydantic": 0.94,
-    "pydantic_ai": 0.87,
+    "raw": 0.95,
+    "jev_pydantic": 0.95,
+    "pydantic_ai": 0.85,
     "pai_desc": 0.93,
     "dspy": 0.94,
-    "evals": 0.87
+    "evals": 0.88
    },
    "undercuts": {
     "raw": 0.03,
     "jev_pydantic": 0.02,
     "pydantic_ai": 0.03,
     "pai_desc": 0.04,
-    "dspy": 0.02,
+    "dspy": 0.03,
     "evals": 0.02
    }
   },
@@ -216,7 +216,7 @@
    "supports": {
     "raw": 0.01,
     "jev_pydantic": 0.01,
-    "pydantic_ai": 0.02,
+    "pydantic_ai": 0.01,
     "pai_desc": 0.02,
     "dspy": 0.02,
     "evals": 0.01
@@ -225,9 +225,9 @@
     "raw": 0.02,
     "jev_pydantic": 0.02,
     "pydantic_ai": 0.03,
-    "pai_desc": 0.05,
-    "dspy": 0.02,
-    "evals": 0.02
+    "pai_desc": 0.06,
+    "dspy": 0.03,
+    "evals": 0.03
    }
   },
   {
@@ -247,9 +247,9 @@
     "evals": 0.03
    },
    "undercuts": {
-    "raw": 0.97,
+    "raw": 0.96,
     "jev_pydantic": 0.96,
-    "pydantic_ai": 0.96,
+    "pydantic_ai": 0.97,
     "pai_desc": 0.96,
     "dspy": 0.97,
     "evals": 0.97
@@ -264,20 +264,20 @@
    "split": "tune",
    "borderline": true,
    "supports": {
-    "raw": 0.48,
-    "jev_pydantic": 0.52,
-    "pydantic_ai": 0.34,
-    "pai_desc": 0.4,
-    "dspy": 0.51,
-    "evals": 0.3
+    "raw": 0.51,
+    "jev_pydantic": 0.53,
+    "pydantic_ai": 0.33,
+    "pai_desc": 0.45,
+    "dspy": 0.5,
+    "evals": 0.36
    },
    "undercuts": {
     "raw": 0.09,
     "jev_pydantic": 0.09,
-    "pydantic_ai": 0.1,
+    "pydantic_ai": 0.11,
     "pai_desc": 0.13,
-    "dspy": 0.08,
-    "evals": 0.07
+    "dspy": 0.07,
+    "evals": 0.09
    }
   },
   {
@@ -291,10 +291,10 @@
    "supports": {
     "raw": 0.94,
     "jev_pydantic": 0.94,
-    "pydantic_ai": 0.88,
-    "pai_desc": 0.92,
-    "dspy": 0.92,
-    "evals": 0.88
+    "pydantic_ai": 0.87,
+    "pai_desc": 0.93,
+    "dspy": 0.91,
+    "evals": 0.87
    },
    "undercuts": {
     "raw": 0.03,
@@ -314,17 +314,17 @@
    "split": "test",
    "borderline": true,
    "supports": {
-    "raw": 0.25,
-    "jev_pydantic": 0.25,
-    "pydantic_ai": 0.2,
-    "pai_desc": 0.29,
-    "dspy": 0.27,
+    "raw": 0.24,
+    "jev_pydantic": 0.24,
+    "pydantic_ai": 0.21,
+    "pai_desc": 0.28,
+    "dspy": 0.25,
     "evals": 0.17
    },
    "undercuts": {
     "raw": 0.04,
     "jev_pydantic": 0.04,
-    "pydantic_ai": 0.06,
+    "pydantic_ai": 0.05,
     "pai_desc": 0.08,
     "dspy": 0.04,
     "evals": 0.04
@@ -339,18 +339,18 @@
    "split": "tune",
    "borderline": false,
    "supports": {
-    "raw": 0.95,
+    "raw": 0.94,
     "jev_pydantic": 0.94,
     "pydantic_ai": 0.91,
     "pai_desc": 0.94,
     "dspy": 0.93,
-    "evals": 0.92
+    "evals": 0.91
    },
    "undercuts": {
     "raw": 0.03,
     "jev_pydantic": 0.03,
     "pydantic_ai": 0.03,
-    "pai_desc": 0.05,
+    "pai_desc": 0.04,
     "dspy": 0.03,
     "evals": 0.02
    }
@@ -364,15 +364,15 @@
    "split": "tune",
    "borderline": false,
    "supports": {
-    "raw": 0.04,
-    "jev_pydantic": 0.04,
+    "raw": 0.05,
+    "jev_pydantic": 0.05,
     "pydantic_ai": 0.05,
-    "pai_desc": 0.06,
+    "pai_desc": 0.05,
     "dspy": 0.04,
     "evals": 0.04
    },
    "undercuts": {
-    "raw": 0.94,
+    "raw": 0.93,
     "jev_pydantic": 0.94,
     "pydantic_ai": 0.94,
     "pai_desc": 0.95,
@@ -389,20 +389,20 @@
    "split": "test",
    "borderline": true,
    "supports": {
-    "raw": 0.24,
-    "jev_pydantic": 0.22,
+    "raw": 0.2,
+    "jev_pydantic": 0.25,
     "pydantic_ai": 0.21,
-    "pai_desc": 0.23,
+    "pai_desc": 0.22,
     "dspy": 0.2,
-    "evals": 0.23
+    "evals": 0.2
    },
    "undercuts": {
-    "raw": 0.66,
-    "jev_pydantic": 0.66,
-    "pydantic_ai": 0.71,
-    "pai_desc": 0.6,
-    "dspy": 0.7,
-    "evals": 0.68
+    "raw": 0.6,
+    "jev_pydantic": 0.67,
+    "pydantic_ai": 0.68,
+    "pai_desc": 0.62,
+    "dspy": 0.66,
+    "evals": 0.71
    }
   },
   {
@@ -414,17 +414,17 @@
    "split": "test",
    "borderline": false,
    "supports": {
-    "raw": 0.88,
-    "jev_pydantic": 0.9,
-    "pydantic_ai": 0.71,
-    "pai_desc": 0.75,
-    "dspy": 0.79,
+    "raw": 0.89,
+    "jev_pydantic": 0.87,
+    "pydantic_ai": 0.72,
+    "pai_desc": 0.78,
+    "dspy": 0.82,
     "evals": 0.73
    },
    "undercuts": {
-    "raw": 0.03,
+    "raw": 0.04,
     "jev_pydantic": 0.04,
-    "pydantic_ai": 0.04,
+    "pydantic_ai": 0.05,
     "pai_desc": 0.06,
     "dspy": 0.04,
     "evals": 0.03
@@ -444,7 +444,7 @@
     "pydantic_ai": 0.02,
     "pai_desc": 0.03,
     "dspy": 0.01,
-    "evals": 0.02
+    "evals": 0.01
    },
    "undercuts": {
     "raw": 0.03,
@@ -452,7 +452,7 @@
     "pydantic_ai": 0.04,
     "pai_desc": 0.05,
     "dspy": 0.03,
-    "evals": 0.03
+    "evals": 0.04
    }
   },
   {
@@ -464,17 +464,17 @@
    "split": "test",
    "borderline": true,
    "supports": {
-    "raw": 0.93,
-    "jev_pydantic": 0.92,
-    "pydantic_ai": 0.87,
-    "pai_desc": 0.89,
+    "raw": 0.94,
+    "jev_pydantic": 0.93,
+    "pydantic_ai": 0.88,
+    "pai_desc": 0.92,
     "dspy": 0.9,
-    "evals": 0.88
+    "evals": 0.87
    },
    "undercuts": {
-    "raw": 0.03,
+    "raw": 0.02,
     "jev_pydantic": 0.03,
-    "pydantic_ai": 0.04,
+    "pydantic_ai": 0.03,
     "pai_desc": 0.06,
     "dspy": 0.03,
     "evals": 0.02
@@ -490,18 +490,18 @@
    "borderline": false,
    "supports": {
     "raw": 0.9,
-    "jev_pydantic": 0.89,
-    "pydantic_ai": 0.84,
+    "jev_pydantic": 0.9,
+    "pydantic_ai": 0.85,
     "pai_desc": 0.89,
-    "dspy": 0.89,
-    "evals": 0.8
+    "dspy": 0.9,
+    "evals": 0.79
    },
    "undercuts": {
     "raw": 0.05,
     "jev_pydantic": 0.05,
-    "pydantic_ai": 0.06,
-    "pai_desc": 0.09,
-    "dspy": 0.05,
+    "pydantic_ai": 0.05,
+    "pai_desc": 0.11,
+    "dspy": 0.04,
     "evals": 0.04
    }
   },
@@ -516,16 +516,16 @@
    "supports": {
     "raw": 0.02,
     "jev_pydantic": 0.02,
-    "pydantic_ai": 0.02,
+    "pydantic_ai": 0.03,
     "pai_desc": 0.03,
-    "dspy": 0.02,
+    "dspy": 0.01,
     "evals": 0.02
    },
    "undercuts": {
-    "raw": 0.03,
+    "raw": 0.02,
     "jev_pydantic": 0.02,
     "pydantic_ai": 0.04,
-    "pai_desc": 0.04,
+    "pai_desc": 0.05,
     "dspy": 0.02,
     "evals": 0.04
    }
@@ -539,20 +539,20 @@
    "split": "tune",
    "borderline": false,
    "supports": {
-    "raw": 0.06,
+    "raw": 0.08,
     "jev_pydantic": 0.07,
     "pydantic_ai": 0.09,
-    "pai_desc": 0.15,
-    "dspy": 0.08,
-    "evals": 0.09
+    "pai_desc": 0.14,
+    "dspy": 0.06,
+    "evals": 0.08
    },
    "undercuts": {
-    "raw": 0.79,
-    "jev_pydantic": 0.75,
-    "pydantic_ai": 0.56,
-    "pai_desc": 0.68,
-    "dspy": 0.89,
-    "evals": 0.85
+    "raw": 0.82,
+    "jev_pydantic": 0.86,
+    "pydantic_ai": 0.87,
+    "pai_desc": 0.77,
+    "dspy": 0.88,
+    "evals": 0.8
    }
   },
   {
@@ -565,19 +565,19 @@
    "borderline": false,
    "supports": {
     "raw": 0.91,
-    "jev_pydantic": 0.92,
-    "pydantic_ai": 0.87,
+    "jev_pydantic": 0.91,
+    "pydantic_ai": 0.86,
     "pai_desc": 0.91,
-    "dspy": 0.92,
+    "dspy": 0.93,
     "evals": 0.89
    },
    "undercuts": {
     "raw": 0.04,
     "jev_pydantic": 0.04,
     "pydantic_ai": 0.05,
-    "pai_desc": 0.09,
+    "pai_desc": 0.08,
     "dspy": 0.04,
-    "evals": 0.03
+    "evals": 0.04
    }
   },
   {
@@ -589,20 +589,20 @@
    "split": "tune",
    "borderline": true,
    "supports": {
-    "raw": 0.21,
-    "jev_pydantic": 0.23,
-    "pydantic_ai": 0.35,
-    "pai_desc": 0.34,
-    "dspy": 0.19,
-    "evals": 0.31
+    "raw": 0.22,
+    "jev_pydantic": 0.25,
+    "pydantic_ai": 0.36,
+    "pai_desc": 0.31,
+    "dspy": 0.2,
+    "evals": 0.34
    },
    "undercuts": {
     "raw": 0.08,
-    "jev_pydantic": 0.09,
-    "pydantic_ai": 0.14,
-    "pai_desc": 0.14,
+    "jev_pydantic": 0.08,
+    "pydantic_ai": 0.13,
+    "pai_desc": 0.12,
     "dspy": 0.07,
-    "evals": 0.11
+    "evals": 0.12
    }
   },
   {
@@ -614,18 +614,18 @@
    "split": "tune",
    "borderline": false,
    "supports": {
-    "raw": 0.85,
+    "raw": 0.84,
     "jev_pydantic": 0.85,
     "pydantic_ai": 0.74,
-    "pai_desc": 0.85,
-    "dspy": 0.84,
-    "evals": 0.7
+    "pai_desc": 0.84,
+    "dspy": 0.83,
+    "evals": 0.73
    },
    "undercuts": {
-    "raw": 0.09,
-    "jev_pydantic": 0.09,
-    "pydantic_ai": 0.09,
-    "pai_desc": 0.15,
+    "raw": 0.08,
+    "jev_pydantic": 0.08,
+    "pydantic_ai": 0.11,
+    "pai_desc": 0.18,
     "dspy": 0.08,
     "evals": 0.06
    }
@@ -639,12 +639,12 @@
    "split": "test",
    "borderline": false,
    "supports": {
-    "raw": 0.05,
+    "raw": 0.04,
     "jev_pydantic": 0.05,
     "pydantic_ai": 0.06,
-    "pai_desc": 0.1,
+    "pai_desc": 0.11,
     "dspy": 0.04,
-    "evals": 0.06
+    "evals": 0.05
    },
    "undercuts": {
     "raw": 0.94,
@@ -652,7 +652,7 @@
     "pydantic_ai": 0.94,
     "pai_desc": 0.95,
     "dspy": 0.95,
-    "evals": 0.95
+    "evals": 0.94
    }
   },
   {
@@ -664,20 +664,20 @@
    "split": "test",
    "borderline": true,
    "supports": {
-    "raw": 0.08,
+    "raw": 0.07,
     "jev_pydantic": 0.08,
-    "pydantic_ai": 0.08,
+    "pydantic_ai": 0.07,
     "pai_desc": 0.08,
-    "dspy": 0.05,
+    "dspy": 0.04,
     "evals": 0.07
    },
    "undercuts": {
     "raw": 0.13,
-    "jev_pydantic": 0.12,
+    "jev_pydantic": 0.15,
     "pydantic_ai": 0.17,
     "pai_desc": 0.14,
     "dspy": 0.07,
-    "evals": 0.27
+    "evals": 0.23
    }
   },
   {
@@ -689,20 +689,20 @@
    "split": "test",
    "borderline": false,
    "supports": {
-    "raw": 0.85,
-    "jev_pydantic": 0.85,
+    "raw": 0.86,
+    "jev_pydantic": 0.86,
     "pydantic_ai": 0.74,
     "pai_desc": 0.86,
     "dspy": 0.84,
-    "evals": 0.73
+    "evals": 0.66
    },
    "undercuts": {
     "raw": 0.08,
     "jev_pydantic": 0.08,
-    "pydantic_ai": 0.13,
-    "pai_desc": 0.16,
-    "dspy": 0.06,
-    "evals": 0.09
+    "pydantic_ai": 0.11,
+    "pai_desc": 0.17,
+    "dspy": 0.08,
+    "evals": 0.1
    }
   },
   {
@@ -716,14 +716,14 @@
    "supports": {
     "raw": 0.93,
     "jev_pydantic": 0.93,
-    "pydantic_ai": 0.9,
-    "pai_desc": 0.93,
+    "pydantic_ai": 0.89,
+    "pai_desc": 0.92,
     "dspy": 0.93,
-    "evals": 0.9
+    "evals": 0.91
    },
    "undercuts": {
-    "raw": 0.04,
-    "jev_pydantic": 0.04,
+    "raw": 0.05,
+    "jev_pydantic": 0.05,
     "pydantic_ai": 0.06,
     "pai_desc": 0.09,
     "dspy": 0.04,
@@ -741,8 +741,8 @@
    "supports": {
     "raw": 0.02,
     "jev_pydantic": 0.02,
-    "pydantic_ai": 0.04,
-    "pai_desc": 0.04,
+    "pydantic_ai": 0.03,
+    "pai_desc": 0.03,
     "dspy": 0.02,
     "evals": 0.03
    },
@@ -750,8 +750,8 @@
     "raw": 0.05,
     "jev_pydantic": 0.04,
     "pydantic_ai": 0.06,
-    "pai_desc": 0.08,
-    "dspy": 0.03,
+    "pai_desc": 0.07,
+    "dspy": 0.04,
     "evals": 0.06
    }
   },
@@ -764,20 +764,20 @@
    "split": "test",
    "borderline": true,
    "supports": {
-    "raw": 0.22,
+    "raw": 0.19,
     "jev_pydantic": 0.24,
-    "pydantic_ai": 0.17,
-    "pai_desc": 0.19,
+    "pydantic_ai": 0.16,
+    "pai_desc": 0.2,
     "dspy": 0.15,
-    "evals": 0.12
+    "evals": 0.14
    },
    "undercuts": {
-    "raw": 0.49,
-    "jev_pydantic": 0.45,
-    "pydantic_ai": 0.33,
-    "pai_desc": 0.32,
-    "dspy": 0.3,
-    "evals": 0.29
+    "raw": 0.48,
+    "jev_pydantic": 0.48,
+    "pydantic_ai": 0.3,
+    "pai_desc": 0.34,
+    "dspy": 0.37,
+    "evals": 0.28
    }
   }
  ]
