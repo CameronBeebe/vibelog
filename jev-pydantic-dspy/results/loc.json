@@ -1,0 +1,9 @@
+{
+ "dspy": 14,
+ "evals": 13,
+ "generate_then_judge": 9,
+ "jev_pydantic": 9,
+ "pydantic_ai": 10,
+ "raw": 8,
+ "reanchor": 3
+}

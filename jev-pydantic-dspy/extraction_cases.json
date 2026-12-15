@@ -1,0 +1,26 @@
+{
+  "task": "Extract action items (owner, task) and decisions from a short meeting note.",
+  "label_note": "Gold items and hand-written flawed extractions are the demo author's (an agent). Names are invented.",
+  "cases": [
+    {"id": "m1", "note": "Planning meeting, 3 Dec. Present: Dana, Omar. Dana will send the revised floor plan by Friday. Omar will ask the council about the permit fee before the January meeting. No decision was made on the survey quote.",
+     "gold": {"items": [{"owner": "Dana", "task": "Send the revised floor plan"}, {"owner": "Omar", "task": "Ask the council about the permit fee"}], "decisions": []}},
+    {"id": "m2", "note": "Standup notes. Priya finished the data import. Leo will write the migration script. The team agreed to postpone the launch to March.",
+     "gold": {"items": [{"owner": "Leo", "task": "Write the migration script"}], "decisions": ["Postpone the launch to March"]}},
+    {"id": "m3", "note": "Budget review with Ana and Ben. Ana proposed cutting travel costs; Ben disagreed and no decision was reached. Ben will prepare a comparison of vendors for next week.",
+     "gold": {"items": [{"owner": "Ben", "task": "Prepare a comparison of vendors"}], "decisions": []}},
+    {"id": "m4", "note": "Call with the supplier. Rosa asked for a delivery date. The supplier promised to reply by Monday. Rosa will follow up if there is no reply.",
+     "gold": {"items": [{"owner": "Rosa", "task": "Follow up if there is no reply"}], "decisions": []}},
+    {"id": "m5", "note": "Workshop debrief. Sam will book the room for the next session. Jo will collect feedback forms. We decided to keep the workshop format unchanged.",
+     "gold": {"items": [{"owner": "Sam", "task": "Book the room for the next session"}, {"owner": "Jo", "task": "Collect feedback forms"}], "decisions": ["Keep the workshop format unchanged"]}},
+    {"id": "m6", "note": "Hiring sync. Kim will post the job ad. Lee offered to screen applications, but that was left open. Nobody owns the interview schedule yet.",
+     "gold": {"items": [{"owner": "Kim", "task": "Post the job ad"}], "decisions": []}}
+  ],
+  "flawed": [
+    {"id": "m1-wrong-owner", "case": "m1", "flaw": "wrong owner", "extraction": {"items": [{"owner": "Omar", "task": "Send the revised floor plan"}, {"owner": "Omar", "task": "Ask the council about the permit fee"}], "decisions": []}},
+    {"id": "m1-invented-decision", "case": "m1", "flaw": "non-decision listed as a decision", "extraction": {"items": [{"owner": "Dana", "task": "Send the revised floor plan"}, {"owner": "Omar", "task": "Ask the council about the permit fee"}], "decisions": ["No decision was made on the survey quote"]}},
+    {"id": "m2-missed-item", "case": "m2", "flaw": "missed action item", "extraction": {"items": [], "decisions": ["Postpone the launch to March"]}},
+    {"id": "m3-invented-item", "case": "m3", "flaw": "invented action item", "extraction": {"items": [{"owner": "Ben", "task": "Prepare a comparison of vendors"}, {"owner": "Ana", "task": "Cut travel costs"}], "decisions": []}},
+    {"id": "m4-promise-as-decision", "case": "m4", "flaw": "supplier promise listed as a decision", "extraction": {"items": [{"owner": "Rosa", "task": "Follow up if there is no reply"}], "decisions": ["The supplier will reply by Monday"]}},
+    {"id": "m6-offer-as-item", "case": "m6", "flaw": "open offer listed as an action item", "extraction": {"items": [{"owner": "Kim", "task": "Post the job ad"}, {"owner": "Lee", "task": "Screen applications"}], "decisions": []}}
+  ]
+}

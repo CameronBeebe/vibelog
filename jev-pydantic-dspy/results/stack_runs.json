@@ -1,0 +1,1188 @@
+{
+ "rubric": "claim-support@1",
+ "stacks": {
+  "raw": {
+   "rows": {
+    "ow01": {
+     "supports": 0.95,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 444,
+     "seconds": 0.1308945149939973,
+     "requests": 1
+    },
+    "ow02": {
+     "supports": 0.01,
+     "undercuts": 0.02,
+     "model": "jev-1.14.0",
+     "input_tokens": 437,
+     "seconds": 0.12602138399961405,
+     "requests": 1
+    },
+    "ow03": {
+     "supports": 0.03,
+     "undercuts": 0.96,
+     "model": "jev-1.14.0",
+     "input_tokens": 446,
+     "seconds": 0.16513571600080468,
+     "requests": 1
+    },
+    "ow04": {
+     "supports": 0.51,
+     "undercuts": 0.09,
+     "model": "jev-1.14.0",
+     "input_tokens": 441,
+     "seconds": 0.1262865759927081,
+     "requests": 1
+    },
+    "ow05": {
+     "supports": 0.94,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 450,
+     "seconds": 0.13027865999902133,
+     "requests": 1
+    },
+    "ow06": {
+     "supports": 0.24,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 437,
+     "seconds": 0.12587920100486372,
+     "requests": 1
+    },
+    "ow07": {
+     "supports": 0.94,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 450,
+     "seconds": 0.16264360799686983,
+     "requests": 1
+    },
+    "ow08": {
+     "supports": 0.05,
+     "undercuts": 0.93,
+     "model": "jev-1.14.0",
+     "input_tokens": 449,
+     "seconds": 0.11843810899881646,
+     "requests": 1
+    },
+    "ow09": {
+     "supports": 0.2,
+     "undercuts": 0.6,
+     "model": "jev-1.14.0",
+     "input_tokens": 449,
+     "seconds": 0.137160792000941,
+     "requests": 1
+    },
+    "ow10": {
+     "supports": 0.89,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 444,
+     "seconds": 0.11778218499966897,
+     "requests": 1
+    },
+    "ow11": {
+     "supports": 0.02,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.11498977600422222,
+     "requests": 1
+    },
+    "ow12": {
+     "supports": 0.94,
+     "undercuts": 0.02,
+     "model": "jev-1.14.0",
+     "input_tokens": 454,
+     "seconds": 0.11490538400539663,
+     "requests": 1
+    },
+    "fb01": {
+     "supports": 0.9,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 445,
+     "seconds": 0.12187924199679401,
+     "requests": 1
+    },
+    "fb02": {
+     "supports": 0.02,
+     "undercuts": 0.02,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.12626805300533306,
+     "requests": 1
+    },
+    "fb03": {
+     "supports": 0.08,
+     "undercuts": 0.82,
+     "model": "jev-1.14.0",
+     "input_tokens": 440,
+     "seconds": 0.11771127200336196,
+     "requests": 1
+    },
+    "fb04": {
+     "supports": 0.91,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 441,
+     "seconds": 0.12167262000730261,
+     "requests": 1
+    },
+    "fb05": {
+     "supports": 0.22,
+     "undercuts": 0.08,
+     "model": "jev-1.14.0",
+     "input_tokens": 441,
+     "seconds": 0.11832036699343007,
+     "requests": 1
+    },
+    "fb06": {
+     "supports": 0.84,
+     "undercuts": 0.08,
+     "model": "jev-1.14.0",
+     "input_tokens": 442,
+     "seconds": 0.11365331499837339,
+     "requests": 1
+    },
+    "fb07": {
+     "supports": 0.04,
+     "undercuts": 0.94,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.13336839100520592,
+     "requests": 1
+    },
+    "fb08": {
+     "supports": 0.07,
+     "undercuts": 0.13,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.11272478199680336,
+     "requests": 1
+    },
+    "fb09": {
+     "supports": 0.86,
+     "undercuts": 0.08,
+     "model": "jev-1.14.0",
+     "input_tokens": 446,
+     "seconds": 0.11701673000061419,
+     "requests": 1
+    },
+    "fb10": {
+     "supports": 0.93,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 444,
+     "seconds": 0.121451087994501,
+     "requests": 1
+    },
+    "fb11": {
+     "supports": 0.02,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 438,
+     "seconds": 0.10870807799801696,
+     "requests": 1
+    },
+    "fb12": {
+     "supports": 0.19,
+     "undercuts": 0.48,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.10949913901276886,
+     "requests": 1
+    }
+   },
+   "wall_seconds": 0.8930707529943902
+  },
+  "jev_pydantic": {
+   "rows": {
+    "ow01": {
+     "supports": 0.95,
+     "undercuts": 0.02,
+     "model": "jev-1.14.0",
+     "input_tokens": 444,
+     "seconds": 0.13459262700052932,
+     "requests": 1
+    },
+    "ow02": {
+     "supports": 0.01,
+     "undercuts": 0.02,
+     "model": "jev-1.14.0",
+     "input_tokens": 437,
+     "seconds": 0.1057517570006894,
+     "requests": 1
+    },
+    "ow03": {
+     "supports": 0.03,
+     "undercuts": 0.96,
+     "model": "jev-1.14.0",
+     "input_tokens": 446,
+     "seconds": 0.10872097799438052,
+     "requests": 1
+    },
+    "ow04": {
+     "supports": 0.53,
+     "undercuts": 0.09,
+     "model": "jev-1.14.0",
+     "input_tokens": 441,
+     "seconds": 0.1871900140104117,
+     "requests": 1
+    },
+    "ow05": {
+     "supports": 0.94,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 450,
+     "seconds": 0.1044323730020551,
+     "requests": 1
+    },
+    "ow06": {
+     "supports": 0.24,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 437,
+     "seconds": 0.10515306299203075,
+     "requests": 1
+    },
+    "ow07": {
+     "supports": 0.94,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 450,
+     "seconds": 0.12657686400052626,
+     "requests": 1
+    },
+    "ow08": {
+     "supports": 0.05,
+     "undercuts": 0.94,
+     "model": "jev-1.14.0",
+     "input_tokens": 449,
+     "seconds": 0.14218538999557495,
+     "requests": 1
+    },
+    "ow09": {
+     "supports": 0.25,
+     "undercuts": 0.67,
+     "model": "jev-1.14.0",
+     "input_tokens": 449,
+     "seconds": 0.10872619300789665,
+     "requests": 1
+    },
+    "ow10": {
+     "supports": 0.87,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 444,
+     "seconds": 0.10726675999467261,
+     "requests": 1
+    },
+    "ow11": {
+     "supports": 0.02,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.15577267999469768,
+     "requests": 1
+    },
+    "ow12": {
+     "supports": 0.93,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 454,
+     "seconds": 0.13085262400272768,
+     "requests": 1
+    },
+    "fb01": {
+     "supports": 0.9,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 445,
+     "seconds": 0.13077623100252822,
+     "requests": 1
+    },
+    "fb02": {
+     "supports": 0.02,
+     "undercuts": 0.02,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.1644876310019754,
+     "requests": 1
+    },
+    "fb03": {
+     "supports": 0.07,
+     "undercuts": 0.86,
+     "model": "jev-1.14.0",
+     "input_tokens": 440,
+     "seconds": 0.13742901899968274,
+     "requests": 1
+    },
+    "fb04": {
+     "supports": 0.91,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 441,
+     "seconds": 0.1396624570043059,
+     "requests": 1
+    },
+    "fb05": {
+     "supports": 0.25,
+     "undercuts": 0.08,
+     "model": "jev-1.14.0",
+     "input_tokens": 441,
+     "seconds": 0.11845407000510022,
+     "requests": 1
+    },
+    "fb06": {
+     "supports": 0.85,
+     "undercuts": 0.08,
+     "model": "jev-1.14.0",
+     "input_tokens": 442,
+     "seconds": 0.13425074699625839,
+     "requests": 1
+    },
+    "fb07": {
+     "supports": 0.05,
+     "undercuts": 0.94,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.14544755399401765,
+     "requests": 1
+    },
+    "fb08": {
+     "supports": 0.08,
+     "undercuts": 0.15,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.11986790399532765,
+     "requests": 1
+    },
+    "fb09": {
+     "supports": 0.86,
+     "undercuts": 0.08,
+     "model": "jev-1.14.0",
+     "input_tokens": 446,
+     "seconds": 0.12350753300415818,
+     "requests": 1
+    },
+    "fb10": {
+     "supports": 0.93,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 444,
+     "seconds": 0.1872366229945328,
+     "requests": 1
+    },
+    "fb11": {
+     "supports": 0.02,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 438,
+     "seconds": 0.11942328099394217,
+     "requests": 1
+    },
+    "fb12": {
+     "supports": 0.24,
+     "undercuts": 0.48,
+     "model": "jev-1.14.0",
+     "input_tokens": 439,
+     "seconds": 0.1224718750017928,
+     "requests": 1
+    }
+   },
+   "wall_seconds": 1.2195230909856036
+  },
+  "pydantic_ai": {
+   "rows": {
+    "ow01": {
+     "supports": 0.85,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 399,
+     "seconds": 0.30157950799912214,
+     "requests": 1
+    },
+    "ow02": {
+     "supports": 0.01,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 392,
+     "seconds": 0.22874124499503523,
+     "requests": 1
+    },
+    "ow03": {
+     "supports": 0.04,
+     "undercuts": 0.97,
+     "model": "jev-1.14.0",
+     "input_tokens": 401,
+     "seconds": 0.2529493600013666,
+     "requests": 1
+    },
+    "ow04": {
+     "supports": 0.33,
+     "undercuts": 0.11,
+     "model": "jev-1.14.0",
+     "input_tokens": 396,
+     "seconds": 0.2526727170043159,
+     "requests": 1
+    },
+    "ow05": {
+     "supports": 0.87,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 405,
+     "seconds": 0.2861170609976398,
+     "requests": 1
+    },
+    "ow06": {
+     "supports": 0.21,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 392,
+     "seconds": 0.29005954301101156,
+     "requests": 1
+    },
+    "ow07": {
+     "supports": 0.91,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 405,
+     "seconds": 0.2635011140082497,
+     "requests": 1
+    },
+    "ow08": {
+     "supports": 0.05,
+     "undercuts": 0.94,
+     "model": "jev-1.14.0",
+     "input_tokens": 404,
+     "seconds": 0.2839091210043989,
+     "requests": 1
+    },
+    "ow09": {
+     "supports": 0.21,
+     "undercuts": 0.68,
+     "model": "jev-1.14.0",
+     "input_tokens": 404,
+     "seconds": 0.2612465349957347,
+     "requests": 1
+    },
+    "ow10": {
+     "supports": 0.72,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 399,
+     "seconds": 0.22933265200117603,
+     "requests": 1
+    },
+    "ow11": {
+     "supports": 0.02,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 394,
+     "seconds": 0.16564735199790448,
+     "requests": 1
+    },
+    "ow12": {
+     "supports": 0.88,
+     "undercuts": 0.03,
+     "model": "jev-1.14.0",
+     "input_tokens": 409,
+     "seconds": 0.22324112699425314,
+     "requests": 1
+    },
+    "fb01": {
+     "supports": 0.85,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 400,
+     "seconds": 0.2873630649992265,
+     "requests": 1
+    },
+    "fb02": {
+     "supports": 0.03,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 394,
+     "seconds": 0.26223556899640244,
+     "requests": 1
+    },
+    "fb03": {
+     "supports": 0.09,
+     "undercuts": 0.87,
+     "model": "jev-1.14.0",
+     "input_tokens": 395,
+     "seconds": 0.2594073429936543,
+     "requests": 1
+    },
+    "fb04": {
+     "supports": 0.86,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 396,
+     "seconds": 0.2795834559947252,
+     "requests": 1
+    },
+    "fb05": {
+     "supports": 0.36,
+     "undercuts": 0.13,
+     "model": "jev-1.14.0",
+     "input_tokens": 396,
+     "seconds": 0.2425533179921331,
+     "requests": 1
+    },
+    "fb06": {
+     "supports": 0.74,
+     "undercuts": 0.11,
+     "model": "jev-1.14.0",
+     "input_tokens": 397,
+     "seconds": 0.2434022170054959,
+     "requests": 1
+    },
+    "fb07": {
+     "supports": 0.06,
+     "undercuts": 0.94,
+     "model": "jev-1.14.0",
+     "input_tokens": 394,
+     "seconds": 0.21636700601084158,
+     "requests": 1
+    },
+    "fb08": {
+     "supports": 0.07,
+     "undercuts": 0.17,
+     "model": "jev-1.14.0",
+     "input_tokens": 394,
+     "seconds": 0.2210588430025382,
+     "requests": 1
+    },
+    "fb09": {
+     "supports": 0.74,
+     "undercuts": 0.11,
+     "model": "jev-1.14.0",
+     "input_tokens": 401,
+     "seconds": 0.22306299800402485,
+     "requests": 1
+    },
+    "fb10": {
+     "supports": 0.89,
+     "undercuts": 0.06,
+     "model": "jev-1.14.0",
+     "input_tokens": 399,
+     "seconds": 0.20345251199614722,
+     "requests": 1
+    },
+    "fb11": {
+     "supports": 0.03,
+     "undercuts": 0.06,
+     "model": "jev-1.14.0",
+     "input_tokens": 393,
+     "seconds": 0.20759702699433547,
+     "requests": 1
+    },
+    "fb12": {
+     "supports": 0.16,
+     "undercuts": 0.3,
+     "model": "jev-1.14.0",
+     "input_tokens": 394,
+     "seconds": 0.18214264200651087,
+     "requests": 1
+    }
+   },
+   "wall_seconds": 1.3962875729921507
+  },
+  "pai_desc": {
+   "rows": {
+    "ow01": {
+     "supports": 0.93,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 474,
+     "seconds": 0.21947645000182092,
+     "requests": 1
+    },
+    "ow02": {
+     "supports": 0.02,
+     "undercuts": 0.06,
+     "model": "jev-1.14.0",
+     "input_tokens": 467,
+     "seconds": 0.3813356430036947,
+     "requests": 1
+    },
+    "ow03": {
+     "supports": 0.05,
+     "undercuts": 0.96,
+     "model": "jev-1.14.0",
+     "input_tokens": 476,
+     "seconds": 0.46835561298939865,
+     "requests": 1
+    },
+    "ow04": {
+     "supports": 0.45,
+     "undercuts": 0.13,
+     "model": "jev-1.14.0",
+     "input_tokens": 471,
+     "seconds": 0.40021921099105384,
+     "requests": 1
+    },
+    "ow05": {
+     "supports": 0.93,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 480,
+     "seconds": 0.41784135800844524,
+     "requests": 1
+    },
+    "ow06": {
+     "supports": 0.28,
+     "undercuts": 0.08,
+     "model": "jev-1.14.0",
+     "input_tokens": 467,
+     "seconds": 0.42444791400339454,
+     "requests": 1
+    },
+    "ow07": {
+     "supports": 0.94,
+     "undercuts": 0.04,
+     "model": "jev-1.14.0",
+     "input_tokens": 480,
+     "seconds": 0.3917749760003062,
+     "requests": 1
+    },
+    "ow08": {
+     "supports": 0.05,
+     "undercuts": 0.95,
+     "model": "jev-1.14.0",
+     "input_tokens": 479,
+     "seconds": 0.40023510600440204,
+     "requests": 1
+    },
+    "ow09": {
+     "supports": 0.22,
+     "undercuts": 0.62,
+     "model": "jev-1.14.0",
+     "input_tokens": 479,
+     "seconds": 0.31818037400080357,
+     "requests": 1
+    },
+    "ow10": {
+     "supports": 0.78,
+     "undercuts": 0.06,
+     "model": "jev-1.14.0",
+     "input_tokens": 474,
+     "seconds": 0.41595590200449806,
+     "requests": 1
+    },
+    "ow11": {
+     "supports": 0.03,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 469,
+     "seconds": 0.4571544820064446,
+     "requests": 1
+    },
+    "ow12": {
+     "supports": 0.92,
+     "undercuts": 0.06,
+     "model": "jev-1.14.0",
+     "input_tokens": 484,
+     "seconds": 0.4203838539979188,
+     "requests": 1
+    },
+    "fb01": {
+     "supports": 0.89,
+     "undercuts": 0.11,
+     "model": "jev-1.14.0",
+     "input_tokens": 475,
+     "seconds": 0.3834965089918114,
+     "requests": 1
+    },
+    "fb02": {
+     "supports": 0.03,
+     "undercuts": 0.05,
+     "model": "jev-1.14.0",
+     "input_tokens": 469,
+     "seconds": 0.31272469500254374,
+     "requests": 1
+    },
+    "fb03": {
+     "supports": 0.14,
+     "undercuts": 0.77,
+     "model": "jev-1.14.0",
+     "input_tokens": 470,
+     "seconds": 0.3872244370140834,
+     "requests": 1
+    },
+    "fb04": {
+     "supports": 0.91,
+     "undercuts": 0.08,
+     "model": "jev-1.14.0",
+     "input_tokens": 471,
+     "seconds": 0.30324660199403297,
+     "requests": 1
+    },
+    "fb05": {
+     "supports": 0.31,
+     "undercuts": 0.12,
+     "model": "jev-1.14.0",
+     "input_tokens": 471,
+     "seconds": 0.4041857970005367,
+     "requests": 1
+    },
+    "fb06": {
+     "supports": 0.84,
+     "undercuts": 0.18,
+     "model": "jev-1.14.0",
+     "input_tokens": 472,
+     "seconds": 0.402341596010956,
+     "requests": 1
+    },
+    "fb07": {
+     "supports": 0.11,
+     "undercuts": 0.95,
+     "model": "jev-1.14.0",
+     "input_tokens": 469,
+     "seconds": 0.40332613099599257,
+     "requests": 1
+    },
+    "fb08": {
+     "supports": 0.08,
+     "undercuts": 0.14,
+     "model": "jev-1.14.0",
+     "input_tokens": 469,
+     "seconds": 0.40030459300032817,
+     "requests": 1
+    },
+    "fb09": {
+     "supports": 0.86,
+     "undercuts": 0.17,
+     "model": "jev-1.14.0",
+     "input_tokens": 476,
+     "seconds": 0.330445059997146,
+     "requests": 1
+    },
+    "fb10": {
+     "supports": 0.92,
+     "undercuts": 0.09,
+     "model": "jev-1.14.0",
+     "input_tokens": 474,
+     "seconds": 0.4226619139953982,
+     "requests": 1
+    },
+    "fb11": {
+     "supports": 0.03,
+     "undercuts": 0.07,
+     "model": "jev-1.14.0",
+     "input_tokens": 468,
+     "seconds": 0.3993375650024973,
+     "requests": 1
+    },
+    "fb12": {
+     "supports": 0.2,
+     "undercuts": 0.34,
+     "model": "jev-1.14.0",
+     "input_tokens": 469,
+     "seconds": 0.3920089099992765,
+     "requests": 1
+    }
+   },
+   "wall_seconds": 1.809139568998944
+  },
+  "dspy": {
+   "rows": {
+    "ow01": {
+     "supports": 0.94,
+     "undercuts": 0.03,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.3951547729957383,
+     "requests": 1
+    },
+    "ow02": {
+     "supports": 0.02,
+     "undercuts": 0.03,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.404539148992626,
+     "requests": 1
+    },
+    "ow03": {
+     "supports": 0.03,
+     "undercuts": 0.97,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.3819576509995386,
+     "requests": 1
+    },
+    "ow04": {
+     "supports": 0.5,
+     "undercuts": 0.07,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.3856131659995299,
+     "requests": 1
+    },
+    "ow05": {
+     "supports": 0.91,
+     "undercuts": 0.03,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.3904348670039326,
+     "requests": 1
+    },
+    "ow06": {
+     "supports": 0.25,
+     "undercuts": 0.04,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.39025587899959646,
+     "requests": 1
+    },
+    "ow07": {
+     "supports": 0.93,
+     "undercuts": 0.03,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.39831311599118635,
+     "requests": 1
+    },
+    "ow08": {
+     "supports": 0.04,
+     "undercuts": 0.96,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.3800678359984886,
+     "requests": 1
+    },
+    "ow09": {
+     "supports": 0.2,
+     "undercuts": 0.66,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.3722077580023324,
+     "requests": 1
+    },
+    "ow10": {
+     "supports": 0.82,
+     "undercuts": 0.04,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.3776942130061798,
+     "requests": 1
+    },
+    "ow11": {
+     "supports": 0.01,
+     "undercuts": 0.03,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.3773537929955637,
+     "requests": 1
+    },
+    "ow12": {
+     "supports": 0.9,
+     "undercuts": 0.03,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.38874208999914117,
+     "requests": 1
+    },
+    "fb01": {
+     "supports": 0.9,
+     "undercuts": 0.04,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.07309696600714233,
+     "requests": 1
+    },
+    "fb02": {
+     "supports": 0.01,
+     "undercuts": 0.02,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.10548228200059384,
+     "requests": 1
+    },
+    "fb03": {
+     "supports": 0.06,
+     "undercuts": 0.88,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.050829578991397284,
+     "requests": 1
+    },
+    "fb04": {
+     "supports": 0.93,
+     "undercuts": 0.04,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.0649003900034586,
+     "requests": 1
+    },
+    "fb05": {
+     "supports": 0.2,
+     "undercuts": 0.07,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.06483934400603175,
+     "requests": 1
+    },
+    "fb06": {
+     "supports": 0.83,
+     "undercuts": 0.08,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.0642216589913005,
+     "requests": 1
+    },
+    "fb07": {
+     "supports": 0.04,
+     "undercuts": 0.95,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.06872232299065217,
+     "requests": 1
+    },
+    "fb08": {
+     "supports": 0.04,
+     "undercuts": 0.07,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.07742589399276767,
+     "requests": 1
+    },
+    "fb09": {
+     "supports": 0.84,
+     "undercuts": 0.08,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.06237160500313621,
+     "requests": 1
+    },
+    "fb10": {
+     "supports": 0.93,
+     "undercuts": 0.04,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.0628976880107075,
+     "requests": 1
+    },
+    "fb11": {
+     "supports": 0.02,
+     "undercuts": 0.04,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.05567432299721986,
+     "requests": 1
+    },
+    "fb12": {
+     "supports": 0.15,
+     "undercuts": 0.37,
+     "model": null,
+     "input_tokens": null,
+     "seconds": 0.05485037500329781,
+     "requests": 1
+    }
+   },
+   "wall_seconds": 2.5816356519935653
+  },
+  "evals": {
+   "rows": {
+    "ow02": {
+     "supports": 0.01,
+     "undercuts": 0.03,
+     "seconds": 0.2629709210013971,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow03": {
+     "supports": 0.03,
+     "undercuts": 0.97,
+     "seconds": 0.2544478070049081,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow01": {
+     "supports": 0.88,
+     "undercuts": 0.02,
+     "seconds": 0.38750413501111325,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow04": {
+     "supports": 0.36,
+     "undercuts": 0.09,
+     "seconds": 0.27634835899516474,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow06": {
+     "supports": 0.17,
+     "undercuts": 0.04,
+     "seconds": 0.20900796899513807,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow05": {
+     "supports": 0.87,
+     "undercuts": 0.02,
+     "seconds": 0.2638100729964208,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow07": {
+     "supports": 0.91,
+     "undercuts": 0.02,
+     "seconds": 0.23179385600087699,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow08": {
+     "supports": 0.04,
+     "undercuts": 0.95,
+     "seconds": 0.2562129529978847,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow09": {
+     "supports": 0.2,
+     "undercuts": 0.71,
+     "seconds": 0.41517519899934996,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow11": {
+     "supports": 0.01,
+     "undercuts": 0.04,
+     "seconds": 0.3799445909971837,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow10": {
+     "supports": 0.73,
+     "undercuts": 0.03,
+     "seconds": 0.4169456329982495,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "ow12": {
+     "supports": 0.87,
+     "undercuts": 0.02,
+     "seconds": 0.3893088810000336,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb01": {
+     "supports": 0.79,
+     "undercuts": 0.04,
+     "seconds": 0.9037374500039732,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb02": {
+     "supports": 0.02,
+     "undercuts": 0.04,
+     "seconds": 0.9139799539989326,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb03": {
+     "supports": 0.08,
+     "undercuts": 0.8,
+     "seconds": 0.9139475270058028,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb04": {
+     "supports": 0.89,
+     "undercuts": 0.04,
+     "seconds": 0.8878445680020377,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb05": {
+     "supports": 0.34,
+     "undercuts": 0.12,
+     "seconds": 0.15446357800101396,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb06": {
+     "supports": 0.73,
+     "undercuts": 0.06,
+     "seconds": 0.13487513801374007,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb07": {
+     "supports": 0.05,
+     "undercuts": 0.94,
+     "seconds": 0.14501162398664746,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb08": {
+     "supports": 0.07,
+     "undercuts": 0.23,
+     "seconds": 0.15008710999973118,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb09": {
+     "supports": 0.66,
+     "undercuts": 0.1,
+     "seconds": 0.14822879200801253,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb10": {
+     "supports": 0.91,
+     "undercuts": 0.04,
+     "seconds": 0.14300089899916202,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb11": {
+     "supports": 0.03,
+     "undercuts": 0.06,
+     "seconds": 0.13183988799573854,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    },
+    "fb12": {
+     "supports": 0.14,
+     "undercuts": 0.28,
+     "seconds": 0.14438283900381066,
+     "model": null,
+     "input_tokens": null,
+     "requests": 1
+    }
+   },
+   "wall_seconds": 2.3527099229977466,
+   "failures": 0
+  }
+ }
+}

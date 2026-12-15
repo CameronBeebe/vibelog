@@ -1,0 +1,32 @@
+[
+ {
+  "fault": "probability above 1 (1.7)",
+  "raw": "not noticed",
+  "pydantic": "caught: answers.supports.noul.noul Input should be less than or equal to 1"
+ },
+ {
+  "fault": "probability sent as text ('0.9')",
+  "raw": "not noticed",
+  "pydantic": "caught: answers.supports.noul.noul Input should be a valid number"
+ },
+ {
+  "fault": "answer missing",
+  "raw": "fails: KeyError",
+  "pydantic": "caught: answer ids differ from questions: missing=['undercuts'] extra=[]"
+ },
+ {
+  "fault": "answer of the wrong type (choice for noul)",
+  "raw": "fails: KeyError",
+  "pydantic": "caught: supports: asked noul, got choice"
+ },
+ {
+  "fault": "resolved model missing",
+  "raw": "not noticed",
+  "pydantic": "caught: model Field required"
+ },
+ {
+  "fault": "typo in a request key ('instrctions')",
+  "raw": "not noticed",
+  "pydantic": "caught: questions.supports.noul.instrctions Extra inputs are not permitted"
+ }
+]

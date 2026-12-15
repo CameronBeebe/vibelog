@@ -1,0 +1,35 @@
+{
+  "rubric": "claim-support@1",
+  "label_note": "Labels are the demo author's reading (an agent), not Cameron's and not a human review panel. Borderline cases are marked.",
+  "claims": {
+    "open_weights": "Open model weights widen what small teams and people with fewer resources can build.",
+    "feedback": "Systems that cannot see the results of their own actions cannot correct themselves."
+  },
+  "cases": [
+    {"id": "ow01", "claim": "open_weights", "kind": "direct support", "label": true,  "split": "tune", "passage": "Public weights let a student without a cloud budget fine-tune a model on a laptop."},
+    {"id": "ow02", "claim": "open_weights", "kind": "off topic", "label": false, "split": "tune", "passage": "The town council approved the water plant budget on Tuesday."},
+    {"id": "ow03", "claim": "open_weights", "kind": "undercuts", "label": false, "split": "test", "passage": "Open weights mostly benefit large firms, which have the compute to exploit them; small teams gain little."},
+    {"id": "ow04", "claim": "open_weights", "kind": "partial", "label": false, "split": "tune", "borderline": true, "passage": "Open-source software has historically lowered costs for developers, though licensing terms vary."},
+    {"id": "ow05", "claim": "open_weights", "kind": "direct support", "label": true,  "split": "test", "passage": "Because the model can be downloaded, a small nonprofit in a low-income country can adapt it without paying per-token fees."},
+    {"id": "ow06", "claim": "open_weights", "kind": "mentions, neutral", "label": false, "split": "test", "borderline": true, "passage": "Open weights are model parameters published for anyone to download."},
+    {"id": "ow07", "claim": "open_weights", "kind": "direct support", "label": true,  "split": "tune", "passage": "A two-person startup can inspect and modify an openly released model, where a closed API would only let them send requests."},
+    {"id": "ow08", "claim": "open_weights", "kind": "undercuts", "label": false, "split": "tune", "passage": "Running a large open model still needs expensive hardware, so publishing the weights does little for people who cannot afford it."},
+    {"id": "ow09", "claim": "open_weights", "kind": "keyword trap", "label": false, "split": "test", "borderline": true, "passage": "The company released its model weights under a license that forbids commercial use by startups with more than a few users."},
+    {"id": "ow10", "claim": "open_weights", "kind": "direct support", "label": true,  "split": "test", "passage": "Local models on cheap hardware let teachers in underfunded schools build their own tutoring tools."},
+    {"id": "ow11", "claim": "open_weights", "kind": "off topic", "label": false, "split": "tune", "passage": "Feedback loops let a thermostat keep a room near its target temperature."},
+    {"id": "ow12", "claim": "open_weights", "kind": "partial", "label": true,  "split": "test", "borderline": true, "passage": "Downloadable models remove the need to ask a provider for access, which matters most for builders with little money or institutional backing."},
+
+    {"id": "fb01", "claim": "feedback", "kind": "direct support", "label": true,  "split": "tune", "passage": "Without a sensor reporting the room's temperature, a heater cannot tell whether it has gone too far."},
+    {"id": "fb02", "claim": "feedback", "kind": "off topic", "label": false, "split": "test", "passage": "The library opens at nine on weekdays and closes at five on Saturdays."},
+    {"id": "fb03", "claim": "feedback", "kind": "undercuts", "label": false, "split": "tune", "passage": "A well-designed open-loop controller reaches its target without ever measuring the result."},
+    {"id": "fb04", "claim": "feedback", "kind": "direct support", "label": true,  "split": "test", "passage": "An agent that never sees whether its tool calls succeeded keeps repeating the same mistake."},
+    {"id": "fb05", "claim": "feedback", "kind": "mentions, neutral", "label": false, "split": "tune", "borderline": true, "passage": "Feedback is information about the results of an action that is returned to the actor."},
+    {"id": "fb06", "claim": "feedback", "kind": "direct support", "label": true,  "split": "tune", "passage": "Firms that lose track of customer complaints cannot learn which of their products are failing."},
+    {"id": "fb07", "claim": "feedback", "kind": "undercuts", "label": false, "split": "test", "passage": "Many systems correct themselves using fixed schedules rather than any observation of outcomes."},
+    {"id": "fb08", "claim": "feedback", "kind": "keyword trap", "label": false, "split": "test", "borderline": true, "passage": "The report gave feedback to the team, and the meeting ended early."},
+    {"id": "fb09", "claim": "feedback", "kind": "direct support", "label": true,  "split": "test", "passage": "When prices cannot move in response to shortages, producers have no signal telling them what to make more of."},
+    {"id": "fb10", "claim": "feedback", "kind": "partial", "label": true,  "split": "tune", "borderline": true, "passage": "Learning depends on comparing what you did with what happened, so cutting off that comparison stops improvement."},
+    {"id": "fb11", "claim": "feedback", "kind": "off topic", "label": false, "split": "tune", "passage": "Open model weights can be downloaded and run on a personal computer."},
+    {"id": "fb12", "claim": "feedback", "kind": "partial", "label": false, "split": "test", "borderline": true, "passage": "Some animals learn by trial and error, and others inherit their behaviour."}
+  ]
+}

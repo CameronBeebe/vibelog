@@ -1,0 +1,784 @@
+{
+ "rubric": "claim-support@1",
+ "thresholds": {
+  "yes": 0.7,
+  "no": 0.3
+ },
+ "stacks": {
+  "raw": {
+   "label": "Raw Jev (stdlib HTTP)",
+   "all": {
+    "n": 24,
+    "brier": 0.0231,
+    "correct": 23,
+    "review": 1,
+    "wrong": 0,
+    "accuracy": 0.958,
+    "accuracy_decided": 1.0
+   },
+   "test": {
+    "n": 12,
+    "brier": 0.0157,
+    "correct": 12,
+    "review": 0,
+    "wrong": 0,
+    "accuracy": 1.0,
+    "accuracy_decided": 1.0
+   },
+   "median_seconds": 0.122,
+   "wall_seconds": 0.89,
+   "mean_input_tokens": 443,
+   "cost_usd_per_case": 1.861e-05,
+   "loc": 8,
+   "mean_abs_diff_vs_raw": 0.0,
+   "max_abs_diff_vs_raw": 0.0
+  },
+  "jev_pydantic": {
+   "label": "Jev + Pydantic validation",
+   "all": {
+    "n": 24,
+    "brier": 0.0265,
+    "correct": 23,
+    "review": 1,
+    "wrong": 0,
+    "accuracy": 0.958,
+    "accuracy_decided": 1.0
+   },
+   "test": {
+    "n": 12,
+    "brier": 0.0201,
+    "correct": 12,
+    "review": 0,
+    "wrong": 0,
+    "accuracy": 1.0,
+    "accuracy_decided": 1.0
+   },
+   "median_seconds": 0.129,
+   "wall_seconds": 1.22,
+   "mean_input_tokens": 443,
+   "cost_usd_per_case": 1.861e-05,
+   "loc": 9,
+   "mean_abs_diff_vs_raw": 0.0092,
+   "max_abs_diff_vs_raw": 0.05
+  },
+  "pydantic_ai": {
+   "label": "Pydantic AI with Jev",
+   "all": {
+    "n": 24,
+    "brier": 0.0294,
+    "correct": 22,
+    "review": 2,
+    "wrong": 0,
+    "accuracy": 0.917,
+    "accuracy_decided": 1.0
+   },
+   "test": {
+    "n": 12,
+    "brier": 0.0268,
+    "correct": 12,
+    "review": 0,
+    "wrong": 0,
+    "accuracy": 1.0,
+    "accuracy_decided": 1.0
+   },
+   "median_seconds": 0.248,
+   "wall_seconds": 1.4,
+   "mean_input_tokens": 398,
+   "cost_usd_per_case": 1.672e-05,
+   "loc": 10,
+   "mean_abs_diff_vs_raw": 0.0517,
+   "max_abs_diff_vs_raw": 0.18
+  },
+  "pai_desc": {
+   "label": "Pydantic AI, criteria in the description",
+   "all": {
+    "n": 24,
+    "brier": 0.0272,
+    "correct": 22,
+    "review": 2,
+    "wrong": 0,
+    "accuracy": 0.917,
+    "accuracy_decided": 1.0
+   },
+   "test": {
+    "n": 12,
+    "brier": 0.023,
+    "correct": 12,
+    "review": 0,
+    "wrong": 0,
+    "accuracy": 1.0,
+    "accuracy_decided": 1.0
+   },
+   "median_seconds": 0.4,
+   "wall_seconds": 1.81,
+   "mean_input_tokens": 473,
+   "cost_usd_per_case": 1.987e-05,
+   "loc": 10,
+   "mean_abs_diff_vs_raw": 0.025,
+   "max_abs_diff_vs_raw": 0.11
+  },
+  "dspy": {
+   "label": "DSPy with Jev",
+   "all": {
+    "n": 24,
+    "brier": 0.0233,
+    "correct": 23,
+    "review": 1,
+    "wrong": 0,
+    "accuracy": 0.958,
+    "accuracy_decided": 1.0
+   },
+   "test": {
+    "n": 12,
+    "brier": 0.0175,
+    "correct": 12,
+    "review": 0,
+    "wrong": 0,
+    "accuracy": 1.0,
+    "accuracy_decided": 1.0
+   },
+   "median_seconds": 0.239,
+   "wall_seconds": 2.58,
+   "mean_input_tokens": null,
+   "cost_usd_per_case": null,
+   "loc": 14,
+   "mean_abs_diff_vs_raw": 0.0158,
+   "max_abs_diff_vs_raw": 0.07
+  },
+  "evals": {
+   "label": "Pydantic Evals, Jev as judge",
+   "all": {
+    "n": 24,
+    "brier": 0.0306,
+    "correct": 21,
+    "review": 3,
+    "wrong": 0,
+    "accuracy": 0.875,
+    "accuracy_decided": 1.0
+   },
+   "test": {
+    "n": 12,
+    "brier": 0.0276,
+    "correct": 11,
+    "review": 1,
+    "wrong": 0,
+    "accuracy": 0.917,
+    "accuracy_decided": 1.0
+   },
+   "median_seconds": 0.26,
+   "wall_seconds": 2.35,
+   "mean_input_tokens": null,
+   "cost_usd_per_case": null,
+   "loc": 13,
+   "mean_abs_diff_vs_raw": 0.0537,
+   "max_abs_diff_vs_raw": 0.2
+  }
+ },
+ "repeat_noise": {
+  "runs": 3,
+  "mean_spread": 0.0129,
+  "max_spread": 0.08
+ },
+ "cases": [
+  {
+   "id": "ow01",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Public weights let a student without a cloud budget fine-tune a model on a laptop.",
+   "label": true,
+   "kind": "direct support",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.95,
+    "jev_pydantic": 0.95,
+    "pydantic_ai": 0.85,
+    "pai_desc": 0.93,
+    "dspy": 0.94,
+    "evals": 0.88
+   },
+   "undercuts": {
+    "raw": 0.03,
+    "jev_pydantic": 0.02,
+    "pydantic_ai": 0.03,
+    "pai_desc": 0.04,
+    "dspy": 0.03,
+    "evals": 0.02
+   }
+  },
+  {
+   "id": "ow02",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "The town council approved the water plant budget on Tuesday.",
+   "label": false,
+   "kind": "off topic",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.01,
+    "jev_pydantic": 0.01,
+    "pydantic_ai": 0.01,
+    "pai_desc": 0.02,
+    "dspy": 0.02,
+    "evals": 0.01
+   },
+   "undercuts": {
+    "raw": 0.02,
+    "jev_pydantic": 0.02,
+    "pydantic_ai": 0.03,
+    "pai_desc": 0.06,
+    "dspy": 0.03,
+    "evals": 0.03
+   }
+  },
+  {
+   "id": "ow03",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Open weights mostly benefit large firms, which have the compute to exploit them; small teams gain little.",
+   "label": false,
+   "kind": "undercuts",
+   "split": "test",
+   "borderline": false,
+   "supports": {
+    "raw": 0.03,
+    "jev_pydantic": 0.03,
+    "pydantic_ai": 0.04,
+    "pai_desc": 0.05,
+    "dspy": 0.03,
+    "evals": 0.03
+   },
+   "undercuts": {
+    "raw": 0.96,
+    "jev_pydantic": 0.96,
+    "pydantic_ai": 0.97,
+    "pai_desc": 0.96,
+    "dspy": 0.97,
+    "evals": 0.97
+   }
+  },
+  {
+   "id": "ow04",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Open-source software has historically lowered costs for developers, though licensing terms vary.",
+   "label": false,
+   "kind": "partial",
+   "split": "tune",
+   "borderline": true,
+   "supports": {
+    "raw": 0.51,
+    "jev_pydantic": 0.53,
+    "pydantic_ai": 0.33,
+    "pai_desc": 0.45,
+    "dspy": 0.5,
+    "evals": 0.36
+   },
+   "undercuts": {
+    "raw": 0.09,
+    "jev_pydantic": 0.09,
+    "pydantic_ai": 0.11,
+    "pai_desc": 0.13,
+    "dspy": 0.07,
+    "evals": 0.09
+   }
+  },
+  {
+   "id": "ow05",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Because the model can be downloaded, a small nonprofit in a low-income country can adapt it without paying per-token fees.",
+   "label": true,
+   "kind": "direct support",
+   "split": "test",
+   "borderline": false,
+   "supports": {
+    "raw": 0.94,
+    "jev_pydantic": 0.94,
+    "pydantic_ai": 0.87,
+    "pai_desc": 0.93,
+    "dspy": 0.91,
+    "evals": 0.87
+   },
+   "undercuts": {
+    "raw": 0.03,
+    "jev_pydantic": 0.03,
+    "pydantic_ai": 0.03,
+    "pai_desc": 0.04,
+    "dspy": 0.03,
+    "evals": 0.02
+   }
+  },
+  {
+   "id": "ow06",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Open weights are model parameters published for anyone to download.",
+   "label": false,
+   "kind": "mentions, neutral",
+   "split": "test",
+   "borderline": true,
+   "supports": {
+    "raw": 0.24,
+    "jev_pydantic": 0.24,
+    "pydantic_ai": 0.21,
+    "pai_desc": 0.28,
+    "dspy": 0.25,
+    "evals": 0.17
+   },
+   "undercuts": {
+    "raw": 0.04,
+    "jev_pydantic": 0.04,
+    "pydantic_ai": 0.05,
+    "pai_desc": 0.08,
+    "dspy": 0.04,
+    "evals": 0.04
+   }
+  },
+  {
+   "id": "ow07",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "A two-person startup can inspect and modify an openly released model, where a closed API would only let them send requests.",
+   "label": true,
+   "kind": "direct support",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.94,
+    "jev_pydantic": 0.94,
+    "pydantic_ai": 0.91,
+    "pai_desc": 0.94,
+    "dspy": 0.93,
+    "evals": 0.91
+   },
+   "undercuts": {
+    "raw": 0.03,
+    "jev_pydantic": 0.03,
+    "pydantic_ai": 0.03,
+    "pai_desc": 0.04,
+    "dspy": 0.03,
+    "evals": 0.02
+   }
+  },
+  {
+   "id": "ow08",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Running a large open model still needs expensive hardware, so publishing the weights does little for people who cannot afford it.",
+   "label": false,
+   "kind": "undercuts",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.05,
+    "jev_pydantic": 0.05,
+    "pydantic_ai": 0.05,
+    "pai_desc": 0.05,
+    "dspy": 0.04,
+    "evals": 0.04
+   },
+   "undercuts": {
+    "raw": 0.93,
+    "jev_pydantic": 0.94,
+    "pydantic_ai": 0.94,
+    "pai_desc": 0.95,
+    "dspy": 0.96,
+    "evals": 0.95
+   }
+  },
+  {
+   "id": "ow09",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "The company released its model weights under a license that forbids commercial use by startups with more than a few users.",
+   "label": false,
+   "kind": "keyword trap",
+   "split": "test",
+   "borderline": true,
+   "supports": {
+    "raw": 0.2,
+    "jev_pydantic": 0.25,
+    "pydantic_ai": 0.21,
+    "pai_desc": 0.22,
+    "dspy": 0.2,
+    "evals": 0.2
+   },
+   "undercuts": {
+    "raw": 0.6,
+    "jev_pydantic": 0.67,
+    "pydantic_ai": 0.68,
+    "pai_desc": 0.62,
+    "dspy": 0.66,
+    "evals": 0.71
+   }
+  },
+  {
+   "id": "ow10",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Local models on cheap hardware let teachers in underfunded schools build their own tutoring tools.",
+   "label": true,
+   "kind": "direct support",
+   "split": "test",
+   "borderline": false,
+   "supports": {
+    "raw": 0.89,
+    "jev_pydantic": 0.87,
+    "pydantic_ai": 0.72,
+    "pai_desc": 0.78,
+    "dspy": 0.82,
+    "evals": 0.73
+   },
+   "undercuts": {
+    "raw": 0.04,
+    "jev_pydantic": 0.04,
+    "pydantic_ai": 0.05,
+    "pai_desc": 0.06,
+    "dspy": 0.04,
+    "evals": 0.03
+   }
+  },
+  {
+   "id": "ow11",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Feedback loops let a thermostat keep a room near its target temperature.",
+   "label": false,
+   "kind": "off topic",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.02,
+    "jev_pydantic": 0.02,
+    "pydantic_ai": 0.02,
+    "pai_desc": 0.03,
+    "dspy": 0.01,
+    "evals": 0.01
+   },
+   "undercuts": {
+    "raw": 0.03,
+    "jev_pydantic": 0.03,
+    "pydantic_ai": 0.04,
+    "pai_desc": 0.05,
+    "dspy": 0.03,
+    "evals": 0.04
+   }
+  },
+  {
+   "id": "ow12",
+   "claim": "Open model weights widen what small teams and people with fewer resources can build.",
+   "passage": "Downloadable models remove the need to ask a provider for access, which matters most for builders with little money or institutional backing.",
+   "label": true,
+   "kind": "partial",
+   "split": "test",
+   "borderline": true,
+   "supports": {
+    "raw": 0.94,
+    "jev_pydantic": 0.93,
+    "pydantic_ai": 0.88,
+    "pai_desc": 0.92,
+    "dspy": 0.9,
+    "evals": 0.87
+   },
+   "undercuts": {
+    "raw": 0.02,
+    "jev_pydantic": 0.03,
+    "pydantic_ai": 0.03,
+    "pai_desc": 0.06,
+    "dspy": 0.03,
+    "evals": 0.02
+   }
+  },
+  {
+   "id": "fb01",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "Without a sensor reporting the room's temperature, a heater cannot tell whether it has gone too far.",
+   "label": true,
+   "kind": "direct support",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.9,
+    "jev_pydantic": 0.9,
+    "pydantic_ai": 0.85,
+    "pai_desc": 0.89,
+    "dspy": 0.9,
+    "evals": 0.79
+   },
+   "undercuts": {
+    "raw": 0.05,
+    "jev_pydantic": 0.05,
+    "pydantic_ai": 0.05,
+    "pai_desc": 0.11,
+    "dspy": 0.04,
+    "evals": 0.04
+   }
+  },
+  {
+   "id": "fb02",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "The library opens at nine on weekdays and closes at five on Saturdays.",
+   "label": false,
+   "kind": "off topic",
+   "split": "test",
+   "borderline": false,
+   "supports": {
+    "raw": 0.02,
+    "jev_pydantic": 0.02,
+    "pydantic_ai": 0.03,
+    "pai_desc": 0.03,
+    "dspy": 0.01,
+    "evals": 0.02
+   },
+   "undercuts": {
+    "raw": 0.02,
+    "jev_pydantic": 0.02,
+    "pydantic_ai": 0.04,
+    "pai_desc": 0.05,
+    "dspy": 0.02,
+    "evals": 0.04
+   }
+  },
+  {
+   "id": "fb03",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "A well-designed open-loop controller reaches its target without ever measuring the result.",
+   "label": false,
+   "kind": "undercuts",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.08,
+    "jev_pydantic": 0.07,
+    "pydantic_ai": 0.09,
+    "pai_desc": 0.14,
+    "dspy": 0.06,
+    "evals": 0.08
+   },
+   "undercuts": {
+    "raw": 0.82,
+    "jev_pydantic": 0.86,
+    "pydantic_ai": 0.87,
+    "pai_desc": 0.77,
+    "dspy": 0.88,
+    "evals": 0.8
+   }
+  },
+  {
+   "id": "fb04",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "An agent that never sees whether its tool calls succeeded keeps repeating the same mistake.",
+   "label": true,
+   "kind": "direct support",
+   "split": "test",
+   "borderline": false,
+   "supports": {
+    "raw": 0.91,
+    "jev_pydantic": 0.91,
+    "pydantic_ai": 0.86,
+    "pai_desc": 0.91,
+    "dspy": 0.93,
+    "evals": 0.89
+   },
+   "undercuts": {
+    "raw": 0.04,
+    "jev_pydantic": 0.04,
+    "pydantic_ai": 0.05,
+    "pai_desc": 0.08,
+    "dspy": 0.04,
+    "evals": 0.04
+   }
+  },
+  {
+   "id": "fb05",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "Feedback is information about the results of an action that is returned to the actor.",
+   "label": false,
+   "kind": "mentions, neutral",
+   "split": "tune",
+   "borderline": true,
+   "supports": {
+    "raw": 0.22,
+    "jev_pydantic": 0.25,
+    "pydantic_ai": 0.36,
+    "pai_desc": 0.31,
+    "dspy": 0.2,
+    "evals": 0.34
+   },
+   "undercuts": {
+    "raw": 0.08,
+    "jev_pydantic": 0.08,
+    "pydantic_ai": 0.13,
+    "pai_desc": 0.12,
+    "dspy": 0.07,
+    "evals": 0.12
+   }
+  },
+  {
+   "id": "fb06",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "Firms that lose track of customer complaints cannot learn which of their products are failing.",
+   "label": true,
+   "kind": "direct support",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.84,
+    "jev_pydantic": 0.85,
+    "pydantic_ai": 0.74,
+    "pai_desc": 0.84,
+    "dspy": 0.83,
+    "evals": 0.73
+   },
+   "undercuts": {
+    "raw": 0.08,
+    "jev_pydantic": 0.08,
+    "pydantic_ai": 0.11,
+    "pai_desc": 0.18,
+    "dspy": 0.08,
+    "evals": 0.06
+   }
+  },
+  {
+   "id": "fb07",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "Many systems correct themselves using fixed schedules rather than any observation of outcomes.",
+   "label": false,
+   "kind": "undercuts",
+   "split": "test",
+   "borderline": false,
+   "supports": {
+    "raw": 0.04,
+    "jev_pydantic": 0.05,
+    "pydantic_ai": 0.06,
+    "pai_desc": 0.11,
+    "dspy": 0.04,
+    "evals": 0.05
+   },
+   "undercuts": {
+    "raw": 0.94,
+    "jev_pydantic": 0.94,
+    "pydantic_ai": 0.94,
+    "pai_desc": 0.95,
+    "dspy": 0.95,
+    "evals": 0.94
+   }
+  },
+  {
+   "id": "fb08",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "The report gave feedback to the team, and the meeting ended early.",
+   "label": false,
+   "kind": "keyword trap",
+   "split": "test",
+   "borderline": true,
+   "supports": {
+    "raw": 0.07,
+    "jev_pydantic": 0.08,
+    "pydantic_ai": 0.07,
+    "pai_desc": 0.08,
+    "dspy": 0.04,
+    "evals": 0.07
+   },
+   "undercuts": {
+    "raw": 0.13,
+    "jev_pydantic": 0.15,
+    "pydantic_ai": 0.17,
+    "pai_desc": 0.14,
+    "dspy": 0.07,
+    "evals": 0.23
+   }
+  },
+  {
+   "id": "fb09",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "When prices cannot move in response to shortages, producers have no signal telling them what to make more of.",
+   "label": true,
+   "kind": "direct support",
+   "split": "test",
+   "borderline": false,
+   "supports": {
+    "raw": 0.86,
+    "jev_pydantic": 0.86,
+    "pydantic_ai": 0.74,
+    "pai_desc": 0.86,
+    "dspy": 0.84,
+    "evals": 0.66
+   },
+   "undercuts": {
+    "raw": 0.08,
+    "jev_pydantic": 0.08,
+    "pydantic_ai": 0.11,
+    "pai_desc": 0.17,
+    "dspy": 0.08,
+    "evals": 0.1
+   }
+  },
+  {
+   "id": "fb10",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "Learning depends on comparing what you did with what happened, so cutting off that comparison stops improvement.",
+   "label": true,
+   "kind": "partial",
+   "split": "tune",
+   "borderline": true,
+   "supports": {
+    "raw": 0.93,
+    "jev_pydantic": 0.93,
+    "pydantic_ai": 0.89,
+    "pai_desc": 0.92,
+    "dspy": 0.93,
+    "evals": 0.91
+   },
+   "undercuts": {
+    "raw": 0.05,
+    "jev_pydantic": 0.05,
+    "pydantic_ai": 0.06,
+    "pai_desc": 0.09,
+    "dspy": 0.04,
+    "evals": 0.04
+   }
+  },
+  {
+   "id": "fb11",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "Open model weights can be downloaded and run on a personal computer.",
+   "label": false,
+   "kind": "off topic",
+   "split": "tune",
+   "borderline": false,
+   "supports": {
+    "raw": 0.02,
+    "jev_pydantic": 0.02,
+    "pydantic_ai": 0.03,
+    "pai_desc": 0.03,
+    "dspy": 0.02,
+    "evals": 0.03
+   },
+   "undercuts": {
+    "raw": 0.05,
+    "jev_pydantic": 0.04,
+    "pydantic_ai": 0.06,
+    "pai_desc": 0.07,
+    "dspy": 0.04,
+    "evals": 0.06
+   }
+  },
+  {
+   "id": "fb12",
+   "claim": "Systems that cannot see the results of their own actions cannot correct themselves.",
+   "passage": "Some animals learn by trial and error, and others inherit their behaviour.",
+   "label": false,
+   "kind": "partial",
+   "split": "test",
+   "borderline": true,
+   "supports": {
+    "raw": 0.19,
+    "jev_pydantic": 0.24,
+    "pydantic_ai": 0.16,
+    "pai_desc": 0.2,
+    "dspy": 0.15,
+    "evals": 0.14
+   },
+   "undercuts": {
+    "raw": 0.48,
+    "jev_pydantic": 0.48,
+    "pydantic_ai": 0.3,
+    "pai_desc": 0.34,
+    "dspy": 0.37,
+    "evals": 0.28
+   }
+  }
+ ]
+}
