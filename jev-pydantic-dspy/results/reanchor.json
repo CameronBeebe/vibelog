@@ -1,0 +1,59 @@
+{
+ "fitted_threshold": 0.5,
+ "report": {
+  "train_score_before": 0.9167,
+  "train_score": 0.9167,
+  "fitted": [
+   {
+    "predictor": "self",
+    "field": "supports",
+    "parameter": "threshold",
+    "train_score": 0.9167,
+    "train_score_at_start": 0.9167,
+    "observed": {
+     "calls": 12,
+     "distinct": 11,
+     "min": 0.01,
+     "max": 0.94,
+     "candidates": 12
+    },
+    "fold_check": {
+     "passed": 0,
+     "failed": 1
+    },
+    "train_score_original": 0.9167,
+    "skipped": "fitted behavior did not beat the original"
+   },
+   {
+    "predictor": "self",
+    "field": "undercuts",
+    "parameter": "threshold",
+    "train_score": 0.9167,
+    "train_score_at_start": 0.9167,
+    "observed": {
+     "calls": 12,
+     "distinct": 8,
+     "min": 0.02,
+     "max": 0.96,
+     "candidates": 9
+    },
+    "fold_check": {
+     "passed": 0,
+     "failed": 0
+    },
+    "train_score_original": 0.9167,
+    "skipped": "fitted behavior did not beat the original"
+   }
+  ],
+  "val_score_before": 1.0,
+  "val_score": 1.0
+ },
+ "accuracy_at_0.5": {
+  "tune": 0.9166666666666666,
+  "test": 1.0
+ },
+ "accuracy_at_fitted": {
+  "tune": 0.9166666666666666,
+  "test": 1.0
+ }
+}

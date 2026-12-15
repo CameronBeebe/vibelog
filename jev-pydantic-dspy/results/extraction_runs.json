@@ -1,0 +1,493 @@
+{
+ "gen_model": "openrouter:deepseek/deepseek-v4.1-flash",
+ "gen_wall_seconds": 2.9794641609914834,
+ "generated": [
+  {
+   "id": "m1",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Dana",
+      "task": "Send the revised floor plan by Friday"
+     },
+     {
+      "owner": "Omar",
+      "task": "Ask the council about the permit fee before the January meeting"
+     }
+    ],
+    "decisions": []
+   },
+   "seconds": 1.9003391110018129,
+   "requests": 1,
+   "input_tokens": 469,
+   "output_tokens": 259,
+   "cost": 0.000220248,
+   "schema_valid": true,
+   "matches_gold": true,
+   "gold": {
+    "items": [
+     {
+      "owner": "Dana",
+      "task": "Send the revised floor plan"
+     },
+     {
+      "owner": "Omar",
+      "task": "Ask the council about the permit fee"
+     }
+    ],
+    "decisions": []
+   },
+   "jev": {
+    "items_in_note": 0.99,
+    "owners_correct": 0.99,
+    "nothing_missed": 0.88,
+    "decisions_real": 0.86,
+    "seconds": 0.19463267498940695,
+    "input_tokens": 606,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m2",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Leo",
+      "task": "Write the migration script"
+     }
+    ],
+    "decisions": [
+     "Postpone the launch to March"
+    ]
+   },
+   "seconds": 2.0504645260079997,
+   "requests": 1,
+   "input_tokens": 472,
+   "output_tokens": 347,
+   "cost": 0.0003373,
+   "schema_valid": true,
+   "matches_gold": true,
+   "gold": {
+    "items": [
+     {
+      "owner": "Leo",
+      "task": "Write the migration script"
+     }
+    ],
+    "decisions": [
+     "Postpone the launch to March"
+    ]
+   },
+   "jev": {
+    "items_in_note": 0.98,
+    "owners_correct": 0.97,
+    "nothing_missed": 0.62,
+    "decisions_real": 0.97,
+    "seconds": 0.1645576120063197,
+    "input_tokens": 569,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m3",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Ben",
+      "task": "Prepare a comparison of vendors for next week"
+     }
+    ],
+    "decisions": []
+   },
+   "seconds": 1.13237035999191,
+   "requests": 1,
+   "input_tokens": 477,
+   "output_tokens": 156,
+   "cost": 9.873e-05,
+   "schema_valid": true,
+   "matches_gold": true,
+   "gold": {
+    "items": [
+     {
+      "owner": "Ben",
+      "task": "Prepare a comparison of vendors"
+     }
+    ],
+    "decisions": []
+   },
+   "jev": {
+    "items_in_note": 0.97,
+    "owners_correct": 0.99,
+    "nothing_missed": 0.95,
+    "decisions_real": 0.94,
+    "seconds": 0.16878310199535917,
+    "input_tokens": 572,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m4",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Supplier",
+      "task": "Reply with a delivery date by Monday."
+     },
+     {
+      "owner": "Rosa",
+      "task": "Follow up if there is no reply."
+     }
+    ],
+    "decisions": []
+   },
+   "seconds": 1.1583458750101272,
+   "requests": 1,
+   "input_tokens": 474,
+   "output_tokens": 170,
+   "cost": 0.0002492658,
+   "schema_valid": true,
+   "matches_gold": false,
+   "gold": {
+    "items": [
+     {
+      "owner": "Rosa",
+      "task": "Follow up if there is no reply"
+     }
+    ],
+    "decisions": []
+   },
+   "jev": {
+    "items_in_note": 0.94,
+    "owners_correct": 0.98,
+    "nothing_missed": 0.92,
+    "decisions_real": 0.92,
+    "seconds": 0.17632483401393984,
+    "input_tokens": 587,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m5",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Sam",
+      "task": "Book the room for the next session"
+     },
+     {
+      "owner": "Jo",
+      "task": "Collect feedback forms"
+     }
+    ],
+    "decisions": [
+     "Keep the workshop format unchanged"
+    ]
+   },
+   "seconds": 0.9381229179998627,
+   "requests": 1,
+   "input_tokens": 475,
+   "output_tokens": 136,
+   "cost": 8.903e-05,
+   "schema_valid": true,
+   "matches_gold": true,
+   "gold": {
+    "items": [
+     {
+      "owner": "Sam",
+      "task": "Book the room for the next session"
+     },
+     {
+      "owner": "Jo",
+      "task": "Collect feedback forms"
+     }
+    ],
+    "decisions": [
+     "Keep the workshop format unchanged"
+    ]
+   },
+   "jev": {
+    "items_in_note": 0.99,
+    "owners_correct": 0.99,
+    "nothing_missed": 0.98,
+    "decisions_real": 0.97,
+    "seconds": 0.1703670709975995,
+    "input_tokens": 590,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m6",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Kim",
+      "task": "Post the job ad"
+     }
+    ],
+    "decisions": []
+   },
+   "seconds": 1.6010688030073652,
+   "requests": 1,
+   "input_tokens": 476,
+   "output_tokens": 278,
+   "cost": 0.0004764,
+   "schema_valid": true,
+   "matches_gold": true,
+   "gold": {
+    "items": [
+     {
+      "owner": "Kim",
+      "task": "Post the job ad"
+     }
+    ],
+    "decisions": []
+   },
+   "jev": {
+    "items_in_note": 0.98,
+    "owners_correct": 0.96,
+    "nothing_missed": 0.58,
+    "decisions_real": 0.89,
+    "seconds": 0.13832239600014873,
+    "input_tokens": 564,
+    "model": "jev-1.14.0"
+   }
+  }
+ ],
+ "flawed": [
+  {
+   "id": "m1-wrong-owner",
+   "case": "m1",
+   "flaw": "wrong owner",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Omar",
+      "task": "Send the revised floor plan"
+     },
+     {
+      "owner": "Omar",
+      "task": "Ask the council about the permit fee"
+     }
+    ],
+    "decisions": []
+   },
+   "schema_valid": true,
+   "jev": {
+    "items_in_note": 0.1,
+    "owners_correct": 0.01,
+    "nothing_missed": 0.02,
+    "decisions_real": 0.82,
+    "seconds": 0.16446005999750923,
+    "input_tokens": 601,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m1-invented-decision",
+   "case": "m1",
+   "flaw": "non-decision listed as a decision",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Dana",
+      "task": "Send the revised floor plan"
+     },
+     {
+      "owner": "Omar",
+      "task": "Ask the council about the permit fee"
+     }
+    ],
+    "decisions": [
+     "No decision was made on the survey quote"
+    ]
+   },
+   "schema_valid": true,
+   "jev": {
+    "items_in_note": 0.98,
+    "owners_correct": 0.99,
+    "nothing_missed": 0.89,
+    "decisions_real": 0.37,
+    "seconds": 0.14334282399795484,
+    "input_tokens": 609,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m2-missed-item",
+   "case": "m2",
+   "flaw": "missed action item",
+   "extraction": {
+    "items": [],
+    "decisions": [
+     "Postpone the launch to March"
+    ]
+   },
+   "schema_valid": true,
+   "jev": {
+    "items_in_note": 0.88,
+    "owners_correct": 0.73,
+    "nothing_missed": 0.03,
+    "decisions_real": 0.9,
+    "seconds": 0.17595325500587933,
+    "input_tokens": 554,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m3-invented-item",
+   "case": "m3",
+   "flaw": "invented action item",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Ben",
+      "task": "Prepare a comparison of vendors"
+     },
+     {
+      "owner": "Ana",
+      "task": "Cut travel costs"
+     }
+    ],
+    "decisions": []
+   },
+   "schema_valid": true,
+   "jev": {
+    "items_in_note": 0.46,
+    "owners_correct": 0.67,
+    "nothing_missed": 0.71,
+    "decisions_real": 0.95,
+    "seconds": 0.15477835200726986,
+    "input_tokens": 583,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m4-promise-as-decision",
+   "case": "m4",
+   "flaw": "supplier promise listed as a decision",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Rosa",
+      "task": "Follow up if there is no reply"
+     }
+    ],
+    "decisions": [
+     "The supplier will reply by Monday"
+    ]
+   },
+   "schema_valid": true,
+   "jev": {
+    "items_in_note": 0.96,
+    "owners_correct": 0.98,
+    "nothing_missed": 0.76,
+    "decisions_real": 0.5,
+    "seconds": 0.15038705700135324,
+    "input_tokens": 575,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m6-offer-as-item",
+   "case": "m6",
+   "flaw": "open offer listed as an action item",
+   "extraction": {
+    "items": [
+     {
+      "owner": "Kim",
+      "task": "Post the job ad"
+     },
+     {
+      "owner": "Lee",
+      "task": "Screen applications"
+     }
+    ],
+    "decisions": []
+   },
+   "schema_valid": true,
+   "jev": {
+    "items_in_note": 0.73,
+    "owners_correct": 0.3,
+    "nothing_missed": 0.66,
+    "decisions_real": 0.73,
+    "seconds": 0.12538311000389513,
+    "input_tokens": 577,
+    "model": "jev-1.14.0"
+   }
+  }
+ ],
+ "gold": [
+  {
+   "id": "m1",
+   "jev": {
+    "items_in_note": 0.98,
+    "owners_correct": 0.99,
+    "nothing_missed": 0.9,
+    "decisions_real": 0.9,
+    "seconds": 0.1905260210041888,
+    "input_tokens": 600,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m2",
+   "jev": {
+    "items_in_note": 0.98,
+    "owners_correct": 0.98,
+    "nothing_missed": 0.6,
+    "decisions_real": 0.97,
+    "seconds": 0.16655147999699693,
+    "input_tokens": 569,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m3",
+   "jev": {
+    "items_in_note": 0.98,
+    "owners_correct": 0.99,
+    "nothing_missed": 0.93,
+    "decisions_real": 0.96,
+    "seconds": 0.14999499400437344,
+    "input_tokens": 569,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m4",
+   "jev": {
+    "items_in_note": 0.98,
+    "owners_correct": 0.98,
+    "nothing_missed": 0.57,
+    "decisions_real": 0.88,
+    "seconds": 0.17189991399936844,
+    "input_tokens": 568,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m5",
+   "jev": {
+    "items_in_note": 0.99,
+    "owners_correct": 0.99,
+    "nothing_missed": 0.98,
+    "decisions_real": 0.97,
+    "seconds": 0.1368876609922154,
+    "input_tokens": 590,
+    "model": "jev-1.14.0"
+   }
+  },
+  {
+   "id": "m6",
+   "jev": {
+    "items_in_note": 0.98,
+    "owners_correct": 0.95,
+    "nothing_missed": 0.6,
+    "decisions_real": 0.86,
+    "seconds": 0.13701904099434614,
+    "input_tokens": 564,
+    "model": "jev-1.14.0"
+   }
+  }
+ ]
+}
