@@ -56,10 +56,13 @@ def run(gap: int, *, window_k: float = 100, trigger: float = 0.7, turn_k: float 
     for arm in ARMS:
         depth = 1 + n if arm == "jaz" else 1
         r = {"squeezes": n, "depth": depth, "recall": None, "stopped": None, "stopped_at": None}
-        if budget is not None and gap > budget:
-            r["stopped"], r["stopped_at"] = "budget", budget
-        elif arm == "jaz" and max_depth is not None and depth > max_depth:
-            r["stopped"], r["stopped_at"] = "depth", max_depth * seg
+        budget_at = budget if budget is not None and gap > budget else None
+        depth_at = max_depth * seg if arm == "jaz" and max_depth is not None and depth > max_depth else None
+        # Depth blocks at the boundary; budget still permits a question at that call count.
+        if depth_at is not None and (budget_at is None or depth_at <= budget_at):
+            r["stopped"], r["stopped_at"] = "depth", depth_at
+        elif budget_at is not None:
+            r["stopped"], r["stopped_at"] = "budget", budget_at
         elif n == 0:
             r["recall"] = 1.0
         elif arm == "jaz":
@@ -80,6 +83,9 @@ def grid() -> list[dict]:
                     for budget in (None, 500):
                         p = dict(DEFAULTS, gap=gap, keep=keep, search=search, max_depth=max_depth, budget=budget)
                         cases.append({"params": p, "result": run(**p)})
+    for gap, budget in ((1200, 1000), (1200, 250), (1200, 350), (350, 350), (349, 350)):
+        p = dict(DEFAULTS, gap=gap, max_depth=5, budget=budget)
+        cases.append({"params": p, "result": run(**p)})
     return cases
 
 
