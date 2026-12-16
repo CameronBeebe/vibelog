@@ -89,14 +89,23 @@ class HostBoundaryTests(unittest.TestCase):
             self.assertIsNone(r[arm]["recall"])
         self.assertIsNone(jaz_toy.run(500, budget=500)["preset"]["stopped"])
 
-    def test_budget_wins_over_depth(self):
-        self.assertEqual(jaz_toy.run(4550, max_depth=3, budget=100)["jaz"]["stopped"], "budget")
+    def test_first_host_limit_stops_jaz(self):
+        for gap, budget, reason, turn in (
+            (1200, 1000, "depth", 350),
+            (1200, 250, "budget", 250),
+            (1200, 350, "depth", 350),
+            (350, 350, "depth", 350),
+            (349, 350, None, None),
+        ):
+            with self.subTest(gap=gap, budget=budget):
+                r = jaz_toy.run(gap, max_depth=5, budget=budget)["jaz"]
+                self.assertEqual((r["stopped"], r["stopped_at"]), (reason, turn))
 
 
 class GridAndCliTests(unittest.TestCase):
     def test_grid_is_json_serialisable_and_matches_run(self):
         g = jaz_toy.grid()
-        self.assertEqual(len(g), 4 * 2 * 2 * 2 * 2)
+        self.assertEqual(len(g), 4 * 2 * 2 * 2 * 2 + 5)
         for case in g:
             p = {k: v for k, v in case["params"].items() if k != "gap"}
             self.assertEqual(jaz_toy.run(case["params"]["gap"], **p), case["result"])
