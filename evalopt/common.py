@@ -13,8 +13,8 @@ os.makedirs(CACHE_DIR, exist_ok=True)
 JEV_URL = "https://api.typesafe.ai/v1/systemone"
 JEV_MODEL = "jev-latest"          # alias; the resolved id is stored with every cached answer
 # Cheap generator/optimizer. Reached through OpenRouter with data_collection=deny so providers
-# that train on prompts are excluded. No first-party OpenAI models are used anywhere.
-LLM_MODEL = "anthropic/claude-haiku-5.5"
+# that train on prompts are excluded. gpt-5.4-nano rejects a temperature field, so llm() omits it.
+LLM_MODEL = "openai/gpt-5.4-nano"
 
 _lock = threading.Lock()
 STATS = {"jev_calls": 0, "jev_input_tokens": 0, "llm_calls": 0, "llm_cost_usd": 0.0, "jev_models": set()}
@@ -111,8 +111,9 @@ def llm(prompt: str, system: str = "", temperature: float = 0.7, max_tokens: int
     if v is not None:
         return v
     msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
+    # openai/gpt-5.4-nano on OpenRouter does not accept temperature; keep the argument for callers/cache keys only.
     r = _post("https://openrouter.ai/api/v1/chat/completions",
-              {"model": LLM_MODEL, "messages": msgs, "temperature": temperature, "max_tokens": max_tokens,
+              {"model": LLM_MODEL, "messages": msgs, "max_tokens": max_tokens,
                "provider": {"data_collection": "deny"}}, os.environ["OPENROUTER_API_KEY"])
     text = (r["choices"][0]["message"].get("content") or "").strip()
     if not text:  # empty completion (rare): retry once with a different cache tag
